@@ -9,5 +9,30 @@
         "Tools": "Tools",
         "Treasure": "Treasure",
         "Weapons": "Weapons"
+    },
+    "entries": {
+        "Drake Scales": {
+            "name": "Drake Scales",
+            "description": {
+                "public": "<p>A rough hide of thick, interlocking scales, pale white-green and tough as boiled leather. Prized by armorers as a material for scaled armor.</p>"
+            }
+        },
+        "V'mar Antlers": {
+            "name": "V'mar Antlers",
+            "description": {
+                "public": "<p>The hardened antlers of a V'mar, infused with magical energy that makes them resistant to physical harm.</p>"
+            }
+        }
+    },
+    "mapping": {
+        "description": {
+            "path": "system.description",
+            "converter": "structured",
+            "cardinality": "one",
+            "mapping": {
+                "public": "public",
+                "private": "private"
+            }
+        }
     }
 }

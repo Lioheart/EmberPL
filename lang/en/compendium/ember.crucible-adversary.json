@@ -3,8 +3,9 @@
     "folders": {
         "Fey": "Fey",
         "Oozes": "Oozes",
-        "Beasts": "Beasts",
         "Undead": "Undead",
+        "Plant": "Plant",
+        "Beasts": "Beasts",
         "Elemental": "Elemental",
         "Archetypes": "Archetypes",
         "Constructs": "Constructs",
@@ -100,6 +101,10 @@
             "name": "Afflicted Pallid Drake",
             "description": "<p>These creatures have only recently been encountered on Ember, and their origins are wholly unknown. Despite their close resemblance to Vile Dragons, they do not possess the same abilities, and only limited biological similarities. They appear to be a chimerical blend of snake and dragon, perhaps indicating they are of magical origin. This newfound presence has stirred considerable intrigue and concern among researchers and adventurers alike, as these new creatures could indicate a change in the norm, and a rise of new, dangerous, draconic foes.</p>"
         },
+        "Agrimage": {
+            "name": "Agrimage",
+            "description": "<p>Agrimages use magic to support the tending and farming of the land by local communities, from helping crops grow faster and more productively to attracting and corralling livestock to making towns safer from the dangers of the wilderness around them. The scale of this work varies from one agrimage to the next; while the Agrimage Consortium focuses on massive agricultural endeavors, traveling agrimages serve the farms, towns, and small cities of the Arctus Plateau, helping a variety of Arcturians survive and thrive on the land around them.</p>"
+        },
         "Alchemical Recharge": {
             "name": "Alchemical Recharge",
             "description": "<p>The @ref[actor.name] interfaces with an Alchemical Charging Station to recover its supply of internal alchemical fluid.</p>",
@@ -175,6 +180,10 @@
             "name": "Corrupted Cadrithor",
             "description": "<p>Colloquially known as a Dusk Hound, the Corrupted Cadrithor is a vicious spectral predator made of pure shadow. These loathsome, four-eyed creatures bear resemblance to a decayed canine with wicked horns, wreathed in a terrible shroud of black flame.</p>"
         },
+        "Corrupted Jellyfish": {
+            "name": "Corrupted Jellyfish",
+            "description": "<p>Invertebrate sea creatures known for their amorphous, translucent bodies. These creatures have been corrupted by some otherworldly force that has fundamentally altered their behavior and composition.</p>"
+        },
         "Crevvet": {
             "name": "Crevvet",
             "description": "<section class=\"block readaloud\"><p>This tiny, six-legged rodent is covered in light gray fur and has four beady eyes the color of glittering emeralds. Its front limbs end in rather prodigious claws (especially for its size), which it uses to burrow to and fro through the crumbling earth.</p></section>"
@@ -193,7 +202,12 @@
             "actions": {
                 "Electrified Pseudopod": {
                     "name": "Electrified Pseudopod",
-                    "description": "<p>A Strike which targets <strong>Fortitude</strong> and arcs between up to three targets that are within 3 feet of each other. This attack deals <strong>Electricity</strong> damage to <strong>Morale</strong>.</p><p>On a Critical Hit it inflicts the <strong>Shocked</strong> condition for 2 Turns.</p>"
+                    "description": "<p>A Strike which targets <strong>Fortitude</strong> and arcs between up to three targets that are within 3 feet of each other. This <strong>Weakened</strong> attack deals <strong>Electricity</strong> damage to <strong>Morale</strong>.</p><p>On a Critical Hit it inflicts the <strong>Shocked</strong> condition for 2 Turns.</p>",
+                    "effects": [
+                        {
+                            "name": "Electrified Pseudopod"
+                        }
+                    ]
                 }
             }
         },
@@ -313,6 +327,10 @@
                 }
             }
         },
+        "Gumtoad": {
+            "name": "Gumtoad",
+            "description": "<p>Brightly-colored large amphibians that use their tongues to reach out and attach themselves to larger or flying prey, forcing it down with their weight or by impeding its movement.</p>"
+        },
         "Horrendor": {
             "name": "Horrendor",
             "description": "<p>Horrendor, a type of @UUID[Compendium.crucible.taxonomy.Item.ghoul00000000000]{Ghoul}, are cruel undying creatures brought to life by wicked abstruse magic. No mere animated skeleton or shambling zombie, a Horrendor is driven by a ceaseless desire to wreak fearful havoc, and its very existence seems like an affront to life on Ember. Indeed, a Horrendor's malicious words can often be as deadly as its toothy bite or prodigious claws.</p>"
@@ -332,6 +350,10 @@
         "Jurtak": {
             "name": "Jurtak",
             "description": "<p>Saurian humanoids that have become horribly warped by abyssal energies. They possess six eyes perfectly attuned to darkness, and their slender bodies are covered in scales that allow them to easily blend into the shadows of their surroundings.</p>"
+        },
+        "Ketral": {
+            "name": "Ketral",
+            "description": "<p>These vicious predators use their affinity for and attunement to the earth moon Cora as a weapon – they can pass through rock as if it barely exists, lurking in the tiniest crevices within rocky walls as they wait for an opportunity to strike, as if the rock itself had grown teeth and claws. </p>"
         },
         "Magnetic Disarm": {
             "name": "Magnetic Disarm",
@@ -439,6 +461,10 @@
                 }
             }
         },
+        "Sarracenias": {
+            "name": "Sarracenias",
+            "description": "<p>Though often mistaken for a mound of vegetation or the rotting stump of a large tree when motionless, the Sarracenias waits patiently for unsuspecting creatures to walk within the grasp of the vines concealed within its large mass, which grab onto prey and drag them into the sack-like chambers within its body. Once within, escape is nearly impossible; whatever is captured within the Sarracenias is slowly dissolved and digested to feed its growing mass.</p>"
+        },
         "Searing Stare": {
             "name": "Searing Stare",
             "description": "<p>The @ref[actor.name] channels the mysterious power of its singular eye into a penetrating beam which damages and temporarily blinds its prey.</p>",
@@ -453,6 +479,10 @@
                     ]
                 }
             }
+        },
+        "Shard God": {
+            "name": "Shard God",
+            "description": "<p>Shard Gods are mortal ascendants, having communed with a Heart Crystal to ascend. Some Shard Gods are ancient, while others are far younger and have arisen recently. All are distinct personalities with complex goals, motivations, and flaws. Shard Gods embody mortal concepts (War, Love, Trade)</p><p>@UUID[JournalEntry.emberDeities0000.JournalEntryPage.39KjcVdySqOz1oSU]{The Deities}</p>"
         },
         "Sight Without": {
             "name": "Sight Without",
@@ -513,6 +543,10 @@
             "name": "Tyraphic Asset",
             "description": "<p>The @ref[actor.name] contains control runes and symbols integrated into its innermost parts, making it susceptible to control. Celestial creatures from Luxarum that can speak or otherwise communicate with the construct can give it orders which it will follow to the best of its ability.</p><p>If it must choose between multiple conflicting orders, it always sides with orders that it perceives as originating from Luxarum or wielding greater authority among them.</p>"
         },
+        "V'mar": {
+            "name": "V'mar",
+            "description": "<p>Permanently warped by an unending curse, V'mar exist in near-perpetual rage and pain. Trapped between humanoid intellect and predatory thirst, they keep their distance from civilized lands, trying to resist their uncontrollable bloodlust. When they do encounter ordinary mortals, however, they stalk their prey from above before striking with brutal, frenzied malice.</p>"
+        },
         "Vanexis": {
             "name": "Vanexis",
             "description": "<p>Offshoots of the Casia of Primordis, these guardians were created to be the ultimate protectors of knowledge. Among the beings of Primordis, they are broadly considered to have the keenest minds, sharpest senses, and most sound of judgement. While less openly inquisitive and prone to flights of fancy as other Casia, they are no less hungry for knowledge, and often learn all they can about whatever place they are asked to protect, becoming an expert in the site's layout and history.</p>"
@@ -534,7 +568,7 @@
         "description": "system.description",
         "effects": {
             "path": "effects",
-            "converter": "embeddedEffectsConverter"
+            "converter": "itemEffectsConverter"
         },
         "actions": {
             "path": "system.actions",

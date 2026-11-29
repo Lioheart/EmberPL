@@ -16,13 +16,15 @@
 "TYPES.RegionBehavior.ember.trapTrigger": "Trap Trigger",
 "TYPES.RegionBehavior.ember.areaEffect": "Area Effect",
 "TYPES.RegionBehavior.ember.footstepSurface": "Footstep Surface",
+"TYPES.RegionBehavior.ember.suppressEnvironmentFilter": "Suppress Environment Filter",
 
 "TABLE.ACTIONS.Draw": "Result",
 
 "ACTOR": {
   "CONTROLS": {
     "EmberToken": "Ember Dynamic Token",
-    "EmberFlags": "Ember Actor Flags "
+    "EmberFlags": "Ember Actor Flags ",
+    "EmberRebuildBackground": "Rebuild Background"
   }
 },
 
@@ -97,10 +99,62 @@
 "EMBER.ADVENTURE": {
   "WARNINGS": {
     "IMPORT_REQUIRED": "The Ember module is active, but its content is not yet imported. Import the Ember adventure to continue.",
+    "CAMPAIGN_IMPORT_REQUIRED": "The {campaign} campaign is active, but its adventure is not yet imported. Import the adventure to continue.",
+    "SETTING_IMPORT_REQUIRED": "The {campaign} campaign is active, but it requires the Ember Setting, which is not yet imported. Import the Ember Setting to continue.",
     "IMPORT_UNDERWAY": "Ember import in progress, please wait patiently. When complete, the game will automatically reload.",
     "REIMPORT_REQUIRED": "You must reimport the Ember adventure to include critical updates in Ember version {version}.",
     "EVENT_ACTIVE": "You must conclude or cancel your currently active Ember game event before importing the adventure.",
     "SETUP_FAILED": "Ember failed to initialize. Please report the full browser console error to the Ember team so we can diagnose the issue."
+  }
+},
+
+"EMBER.BACKGROUND": {
+  "Rebuild": "Rebuild Background",
+  "FIELDS": {
+    "cultureId": {
+      "label": "Culture",
+      "hint": "The cultural upbringing which forms half of this character's Background."
+    },
+    "pathId": {
+      "label": "Path",
+      "hint": "The vocation or calling which forms the other half of this character's Background."
+    },
+    "originStory": {
+      "label": "Origin Story",
+      "hint": "An optional backstory seed offered by the chosen Path, whose text is added to the Background."
+    }
+  }
+},
+
+"EMBER.STRIKE_BARGAIN": {
+  "NoItems": "You have no unequipped items of value to sell.",
+  "NoneChosen": "No item was chosen to sell.",
+  "Offer": "{percent}% of list price ({price})",
+  "OfferEach": "{percent}% of list price ({offer} each)",
+  "DISPOSITIONS": {
+    "Friendly": "Friendly",
+    "Neutral": "Neutral",
+    "Unfriendly": "Unfriendly"
+  },
+  "SIZES": {
+    "Village": "Village",
+    "Town": "Town",
+    "City": "City",
+    "Metropolis": "Metropolis"
+  },
+  "FIELDS": {
+    "itemId": {
+      "label": "Item",
+      "hint": "The item you are trying to sell. Rarer items are harder to sell at a good price."
+    },
+    "size": {
+      "label": "Settlement Size",
+      "hint": "Larger settlements have more buyers. Ask the Gamemaster."
+    },
+    "disposition": {
+      "label": "Disposition",
+      "hint": "How the settlement regards you. Ask the Gamemaster."
+    }
   }
 },
 
@@ -131,6 +185,19 @@
   "CODEX": "Codex",
   "TIME_FORMAT_12": "12-Hour (e.g. 4:00pm)",
   "TIME_FORMAT_24": "24-Hour (e.g. 16:00)",
+  "HUD_SETTING": {
+    "NAME": "Standalone Calendar HUD",
+    "HINT": "Display the Ember calendar HUD to view and control the World time when no Ember campaign is active. The HUD is always displayed while an Ember campaign is active."
+  },
+  "TRAVEL": {
+    "SinceRest": "Since Last Rest",
+    "Traveled": "Time Traveled",
+    "Hexes": "Hexes Crossed",
+    "RestedAt": "Rested At",
+    "Unknown": "Not Recorded",
+    "Hours": "{hours}h",
+    "DaysHours": "{days}d {hours}h"
+  },
   "SEASONS": {
     "STILLING": "Stilling",
     "SEEDING": "Seeding",
@@ -174,6 +241,20 @@
   "TABS": "Character Creation Tab Navigation",
   "MESSAGES": {
     "CompleteAddParty": "{userName} has finished character creation of {actorLink}! Add them to the Party?"
+  }
+},
+
+"EMBER.FOOTFALLS": {
+  "Legend": "Footfalls",
+  "FIELDS": {
+    "material": {
+      "label": "Material",
+      "hint": "What this surface is made of, which determines how footfalls on it sound."
+    },
+    "materialVolume": {
+      "label": "Material Fills Volume",
+      "hint": "The material fills the Region's whole elevation range, like a body of water, rather than lying only on its surfaces."
+    }
   }
 },
 
@@ -223,6 +304,27 @@
 "EMBER.SoundscapeMoodCalm": "Calm",
 "EMBER.SoundscapeMoodTension": "Tension",
 "EMBER.SoundscapeMoodCombat": "Combat",
+"EMBER.SOUNDSCAPE": {
+  "Default": "Ember Default",
+  "None": "Ember Default (None)",
+  "Reset": "Reset to Default"
+},
+"EMBER.SCENE_CONFIG": {
+  "Legend": "Ember",
+  "FIELDS": {
+    "music": {
+      "label": "Music Theme",
+      "hint": "The Ember music theme which plays by default while this Scene is viewed and the Ember Soundscape is playing."
+    },
+    "environment": {
+      "label": "Environment Theme",
+      "hint": "The Ember environment theme which plays by default while this Scene is viewed and the Ember Soundscape is playing."
+    }
+  }
+},
+"EMBER.STATE": {
+  "ValidationFailure": "Ember found a problem with this World's saved campaign state. Please open the browser console (F12), copy the full error which begins \"Ember World State Report\", and share it with the Ember team."
+},
 
 "EMBER.EventTagExploration": "Exploration Event",
 "EMBER.EventTagCombat": "Combat Event",
@@ -249,12 +351,20 @@
 "EMBER.EVENTS.Active": "Active",
 "EMBER.EVENTS.Repeating": "Repeating",
 "EMBER.EVENTS.Completed": "Completed",
+"EMBER.EVENTS.Locked": "Locked: no longer possible",
 "EMBER.EVENTS.Milestone": "Awards Milestone",
 "EMBER.EVENTS.NoExposition": "No Exposition text is defined for this event!",
 "EMBER.EVENTS.NoOverview": "No Overview text is defined for this event!",
 "EMBER.EVENTS.NoSummary": "No Journal Summary text is defined for this event!",
 "EMBER.EVENTS.QuestEvent": "Quest Event",
 "EMBER.EVENTS.StandaloneEvent": "Standalone Event",
+"EMBER.EVENTS.Unrecognized": "Event {eventId} is not a recognized gameplay event. This likely indicates some issue with the Ember module installation.",
+"EMBER.EVENTS.ResetTitle": "Reset Event",
+"EMBER.EVENTS.ResetDownstream": "<p>There are downstream events of {event} which have been started or completed.</p><p>Resetting the event step for this event may introduce critical errors into your Ember game state. Are you sure you wish to proceed?</p>",
+"EMBER.EVENTS.InitiateTitle": "Initiate Event",
+"EMBER.EVENTS.InitiateUnmet": "<p>The {event} event is not currently available because its prerequisites are not satisfied.</p>",
+"EMBER.EVENTS.InitiateLocked": "<p>The {event} event is not currently available because its quest is locked: the party committed to {quest} by completing the {lockEvent} event.</p>",
+"EMBER.EVENTS.InitiateWarning": "<p>Beginning this event may introduce critical errors into your Ember game state. Are you sure you wish to proceed?</p>",
 
 "EMBER.ANCESTRY": {
   "FIELDS": {
@@ -858,6 +968,10 @@
   }
 },
 
+"EMBER.CAMPAIGNS": {
+  "SHARD_OF_FEAR": "Ember: Shard of Fear"
+},
+
 "EMBER.CHAPTERS": {
   "PROLOGUE": "Prologue",
   "CHAPTER": "Chapter {n}",
@@ -874,8 +988,27 @@
   "MENU_HINT": "Choose which quests are enabled for this campaign. Disabled quests and their events are removed from gameplay until re-enabled.",
   "HINT": "Customize which Ember quests are currently active. All quests are active by default, but the user may selectively disable quests in order to play a specific subset of the campaign as a more limited experience.",
   "ALL_QUESTS": "All Quests",
+  "NO_CAMPAIGN": "No Active Campaign",
+  "UNAVAILABLE": "This World's campaign \"{campaign}\" is not available. Activate the module which provides it, or choose another campaign.",
+  "NOT_IMPORTED": "The selected campaign's adventure must be imported into this World before its content can be configured.",
+  "IMPORT": "Import Adventure",
+  "SETTING_NOT_IMPORTED": "Without an Ember campaign, import the Ember Setting to use Ember's world and cosmos maps, soundscapes, setting journals, and character creation alongside your own adventure.",
+  "IMPORT_SETTING": "Import Ember Setting",
   "SAVE": "Save Configuration",
-  "RESET": "Reset"
+  "RESET": "Reset",
+  "FIELDS": {
+    "campaign": {
+      "label": "Campaign",
+      "hint": "The Ember campaign which is being played in this World. Without an active campaign, Ember quests, events, and region gameplay are disabled."
+    }
+  }
+},
+
+"EMBER.SETTINGS": {
+  "REQUIRES": {
+    "hasSetting": "Requires the Ember Setting or \"A Shard of Fear\" to be imported.",
+    "hasSOF": "Requires \"A Shard of Fear\" to be imported and selected as the active campaign."
+  }
 },
 
 "EMBER.CONST": {
@@ -941,6 +1074,48 @@
 },
 
 "EMBER.VISTA": {
+  "FIRE": {
+    "Title": "Fire",
+    "Mode": "Fire Effect",
+    "ModeHint": "Enable fire animation for this placement, or inherit the asset's setup. Fire replaces Sprite FX. Disabled keeps an illustration still and hides procedural fire.",
+    "Inherit": "Inherit from Asset",
+    "Enabled": "Enabled",
+    "Disabled": "Disabled",
+    "Profile": "Profile",
+    "PROFILES": {
+      "torch": "Torch",
+      "campfire": "Campfire",
+      "wall": "Fire Wall"
+    },
+    "Speed": "Speed",
+    "Strength": "Motion Strength",
+    "FeatureSize": "Flame Size",
+    "Detail": "Fine Motion",
+    "Erosion": "Tip Breakup",
+    "Flicker": "Brightness Variation",
+    "Attachment": "Base and Direction",
+    "AttachmentHint": "Position the base within the original image: X runs left to right and Y runs top to bottom, from 0 to 1. Reference Height uses the original image height. A direction of 90 degrees points up.",
+    "Origin": "Base Position",
+    "Height": "Reference Height",
+    "Direction": "Direction",
+    "MotionMask": "Motion Mask Asset",
+    "MotionMaskHint": "Optional atlas asset. Its red channel allows animation; black protects fixed parts of the illustration.",
+    "WindVariation": "Wind and Variation",
+    "FollowWind": "Follow Wind",
+    "WindResponse": "Wind Bend",
+    "Seed": "Variation Seed",
+    "SeedHint": "Leave blank to use this placement's automatic variation. Use the same number to match another fire.",
+    "Width": "Fire Width",
+    "CanvasHeight": "Fire Height",
+    "ShapePalette": "Shape and Colors",
+    "Shape": "Shape",
+    "Plume": "Single Plume",
+    "Ribbon": "Flame Ribbon",
+    "BaseWidth": "Base Width",
+    "PaletteEdge": "Edge Color",
+    "PaletteBody": "Flame Color",
+    "PaletteCore": "Core Color"
+  },
   "COMPOSITIONS": {
     "core": "Core Compositions",
     "custom": "Custom Compositions",
@@ -948,6 +1123,7 @@
   },
   "TABS": {
     "placements": "Assets",
+    "vignettes": "Effects",
     "scene": "Scene"
   }
 },
@@ -961,12 +1137,22 @@
       "Hint": "Gain knowledge based on origin.",
       "Title": "Knowledge"
     }
+  },
+  "REST": {
+    "Interrupted": "Completing interrupted rest: {hours} hours remaining."
+  },
+  "TRAVEL": {
+    "Exertion": {
+      "Prompt": "The party has been travelling for {hours} hours and is becoming fatigued."
+    }
   }
 },
 
 "SPELL.INFLECTIONS": {
   "Glyphspeak": "Glyphspeak",
   "GlyphspeakAdj": "Glyphspoken",
+  "Drakonfire": "Drakonfire",
+  "DrakonfireAdj": "Drakonic",
   "Abyss": "Abyss",
   "AbyssAdj": "Abyssal",
   "Akon": "Akon",
