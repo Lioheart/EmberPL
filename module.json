@@ -1,11 +1,11 @@
 {
   "id": "lang-pl-ember",
-  "title": "Polskia wersja Ember",
-  "description": "Polskie tłumaczenie do Ember",
+  "title": "Polska wersja Ember",
+  "description": "Polskie tłumaczenie Ember dla systemu Crucible",
   "version": "vDev",
   "compatibility": {
-    "minimum": "14",
-    "verified": "14",
+    "minimum": "14.370",
+    "verified": "14.371",
     "maximum": "14"
   },
   "esmodules": [
@@ -15,11 +15,32 @@
     "styles/lang-pl-ember.css"
   ],
   "relationships": {
+    "systems": [
+      {
+        "id": "crucible",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.11.3",
+          "verified": "0.11.3"
+        }
+      }
+    ],
     "requires": [
+      {
+        "id": "ember",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.6.4",
+          "verified": "0.6.4"
+        }
+      },
       {
         "id": "babele",
         "type": "module",
-        "compatibility": {}
+        "compatibility": {
+          "minimum": "2.9.1",
+          "verified": "2.9.1"
+        }
       }
     ]
   },

@@ -1,0 +1,3309 @@
+{
+  "wydania": {
+    "ember": "0.6.4",
+    "crucible": "0.11.3",
+    "foundry": "14.371",
+    "babele": "2.9.1"
+  },
+  "zakres": "Porównanie polskich kompendiów Ember z dokumentami zainstalowanych wydań Ember i Crucible.",
+  "wynik": {
+    "użycia z celem w Ember lub Crucible": 15197,
+    "użycia ze zmienionym adresem": 42,
+    "użycia bez ustalonego celu": 216,
+    "unikalne brakujące cele": 101,
+    "użycia rozpoznane w wydaniu D&D 5e": 679,
+    "użycia w zewnętrznych kompendiach": 1285
+  },
+  "zachowane kotwice": 357,
+  "kotwice renderowane przez Ember": [
+    {
+      "dziennik": "Chapter 4 Events",
+      "strona": "Over Troubled Waters",
+      "kotwice": [
+        "setting-the-scene"
+      ],
+      "podstawa": "Widok wydarzenia Ember dodaje nagłówek Setting the Scene przed polem exposition.",
+      "potwierdzono w widoku wydarzenia Foundry": true
+    },
+    {
+      "dziennik": "The Flood and the Flame",
+      "strona": "Trial by Fire",
+      "kotwice": [
+        "setting-the-scene"
+      ],
+      "podstawa": "Widok wydarzenia Ember dodaje nagłówek Setting the Scene przed polem exposition.",
+      "potwierdzono w widoku wydarzenia Foundry": true
+    }
+  ],
+  "poprawione odsyłacze": [
+    {
+      "źródło": ".0LXzxGaXrMFhFREp#entrance-bridge",
+      "cel": ".0LXzxGaXrMFhFREp",
+      "uzasadnienie": "Strona w całości dotyczy mostu przy wejściu. Pierwsze akapity opisują jego uszkodzenie i możliwości drużyny.",
+      "użycia": 1
+    },
+    {
+      "źródło": ".KupUqJcPbk68xGIE#lore",
+      "cel": "JournalEntry.emberArctusGazet.JournalEntryPage.CS82h91RP59553vr#lore",
+      "uzasadnienie": "Nagłówek Wiedza znajduje się na źródłowej osadzonej stronie o Mrocznym Archiwum.",
+      "użycia": 1
+    },
+    {
+      "źródło": ".T7maxaxoH8IvgWqC#attunement",
+      "cel": ".T7maxaxoH8IvgWqC#path",
+      "uzasadnienie": "Odsyłacz ma etykietę Path i prowadzi do obecnej sekcji Path.",
+      "użycia": 2
+    },
+    {
+      "źródło": ".ppRgVipHC64dnBOV#approaching-the-elemental",
+      "cel": ".ppRgVipHC64dnBOV#the-bound-elemental",
+      "uzasadnienie": "Sekcja otwierająca opis uwięzionego Sathyra w kalderze.",
+      "użycia": 1
+    },
+    {
+      "źródło": ".qwl1wP5cuWdhiNP8#sound",
+      "cel": "JournalEntry.emberToothbrkWlk.JournalEntryPage.deP0JDRcNslO4yCB#alarm-bells",
+      "uzasadnienie": "Przywołana sekcja o dzwonach alarmowych jest na stronie przeglądu kryjówki.",
+      "użycia": 2
+    },
+    {
+      "źródło": ".uNR6VO1qT5yvdD92#locations",
+      "cel": "JournalEntry.emberPlayerGuide.JournalEntryPage.BVb0EMYNoOk3FPYc#locations",
+      "uzasadnienie": "Nagłówek znajduje się w źródłowej stronie osadzonej w przewodniku mistrza gry.",
+      "użycia": 1
+    },
+    {
+      "źródło": "Actor.oannEhbJhuyf19Qd.Item.lightWeaponTrain",
+      "cel": "Actor.oannEhbJhuyf19Qd.Item.lunge00000000000",
+      "uzasadnienie": "Tekst wskazuje talent Lunge. W wydaniu Crucible tej przygody ma go ten sam aktor, Jurtak Hunter, pod aktualnym identyfikatorem przedmiotu.",
+      "użycia": 1
+    },
+    {
+      "źródło": "Item.7HAtpZN663UP1KBN",
+      "cel": "Item.kGLzkTnugkKVr1Fw",
+      "uzasadnienie": "Herbaciarnia odsyła do czerwonego specyfiku Ruby z Talei. Wydanie zawiera samodzielny przedmiot Ruby, którego opis potwierdza pochodzenie i działanie tego specyfiku.",
+      "użycia": 1
+    },
+    {
+      "źródło": "Item.814JOWQ3N4ycDGC5",
+      "cel": "Item.CIha88j0QaJvF247",
+      "uzasadnienie": "W zdarzeniu Bastion Wreckage przedmiot ma nazwę Skull of Merliota. To jedyny przedmiot przygody o tej nazwie.",
+      "użycia": 1
+    },
+    {
+      "źródło": "Item.pxMykCdHh9T8RNpf",
+      "cel": "Actor.e9BgOyoZXvr4HNFZ.Item.o3QnhcDj2IZRN9Tj",
+      "uzasadnienie": "Pollen Cartridge odsyła do futerału na naboje u tego samego aktora, Arcturian Pollenwright.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.1qs2re1V3s3hDDrn.JournalEntryPage.ndbokyeEFn2XBDSf#recharge-station",
+      "cel": "JournalEntry.1qs2re1V3s3hDDrn.JournalEntryPage.WoToQ2QSKdq7CEGp#recharging-generator-cells",
+      "uzasadnienie": "Nagłówek wyjaśnia ładowanie ogniw generatora w tej części posterunku.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.1qs2re1V3s3hDDrn.JournalEntryPage.rmlW0jNwmDevov5W#fighting-the-suarrok",
+      "cel": "JournalEntry.1qs2re1V3s3hDDrn.JournalEntryPage.cPN7U5tgjolpGpvy#fighting-the-suarrok",
+      "uzasadnienie": "Walka z młodym Suarrokiem ma dokładnie wskazany nagłówek na stronie gniazda.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.2VWM10rDUxHwr1vM.JournalEntryPage.ywwOllvSStBFQBaB",
+      "cel": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.WA0f1FgKpas0Ycc4",
+      "uzasadnienie": "Odsyłacz opisuje geografię i handel Płaskowyżu Arctus. Pakiet zawiera stronę geograficzną o dokładnie tej nazwie.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.CHLiPiU0Bx9Pdevu.JournalEntryPage.nEGURPRHh6stkdPW#investigating-the-poisoned-brew",
+      "cel": "JournalEntry.CHLiPiU0Bx9Pdevu.JournalEntryPage.nEGURPRHh6stkdPW#investigating-the-bad-brew",
+      "uzasadnienie": "Obecny nagłówek rozmowy o zatrutym piwie.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.CHLiPiU0Bx9Pdevu.JournalEntryPage.niW0x73bUCnjmHqn#do-n0t-enter",
+      "cel": "JournalEntry.CHLiPiU0Bx9Pdevu.JournalEntryPage.niW0x73bUCnjmHqn#do-not-enter",
+      "uzasadnienie": "Literówka z cyfrą zero w nazwie nagłówka.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.CHLiPiU0Bx9Pdevu.JournalEntryPage.niW0x73bUCnjmHqn#investigating-in-the-distillery",
+      "cel": "JournalEntry.CHLiPiU0Bx9Pdevu.JournalEntryPage.niW0x73bUCnjmHqn#investigating-the-distillery",
+      "uzasadnienie": "Obecny nagłówek opisujący badanie gorzelni.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.Exq8U5xEyk6B5JKv.JournalEntryPage.Xi8DSOxh18XVrkep#activating-alerts",
+      "cel": "JournalEntry.Exq8U5xEyk6B5JKv.JournalEntryPage.Xi8DSOxh18XVrkep#raising-the-alarm",
+      "uzasadnienie": "Obecna sekcja o uruchamianiu alarmu w siedzibie konsorcjum.",
+      "użycia": 4
+    },
+    {
+      "źródło": "JournalEntry.JMfEjsAuL2w9g7w5.JournalEntryPage.jK1PXextPwuJuSnr",
+      "cel": "JournalEntry.emberPlayerGuide.JournalEntryPage.jK1PXextPwuJuSnr",
+      "uzasadnienie": "Ta sama strona Milestone Progression i ten sam identyfikator strony; obecnym dziennikiem nadrzędnym jest przewodnik gracza.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.eLmUxWgSzIAZFNiH.JournalEntryPage.QCNKCPXFKVkN1Xvs#fesira's-last-words",
+      "cel": "JournalEntry.eLmUxWgSzIAZFNiH.JournalEntryPage.QCNKCPXFKVkN1Xvs#fesiras-last-words",
+      "uzasadnienie": "Foundry pomija apostrof w kotwicy nagłówka.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberAnachrnArc1.JournalEntryPage.HAkKGbslLkfoFqNO#fulgurite-again",
+      "cel": "JournalEntry.emberAnachrnArc1.JournalEntryPage.HAkKGbslLkfoFqNO#reunited-parties",
+      "uzasadnienie": "Opisana scena to ponowne spotkanie z Fulgurytowymi Ostrzami.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberAnachrnArc1.JournalEntryPage.zgWKNYcDPuNbjPkw#depths-revealed",
+      "cel": "JournalEntry.emberAnachrnArc1.JournalEntryPage.zgWKNYcDPuNbjPkw#4.-depths-revealed",
+      "uzasadnienie": "Obecny nagłówek zawiera kolejny numer próby.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberAnachrnArc1.JournalEntryPage.zgWKNYcDPuNbjPkw#dragged-under",
+      "cel": "JournalEntry.emberAnachrnArc1.JournalEntryPage.zgWKNYcDPuNbjPkw#2.-dragged-under",
+      "uzasadnienie": "Obecny nagłówek zawiera kolejny numer próby.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberAnachrnArc1.JournalEntryPage.zgWKNYcDPuNbjPkw#legacy-of-destruction",
+      "cel": "JournalEntry.emberAnachrnArc1.JournalEntryPage.zgWKNYcDPuNbjPkw#1.-legacy-of-destruction",
+      "uzasadnienie": "Obecny nagłówek zawiera kolejny numer próby.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberEventsCh200.JournalEntryPage.spCqEKBrDKN3sOyD#climbing-hazards",
+      "cel": "RollTable.xtUlzhr0LusL2Xkc",
+      "uzasadnienie": "Przywołana w akapicie tabela zagrożeń przy wspinaczce jest już osadzona na tej stronie.",
+      "użycia": 3
+    },
+    {
+      "źródło": "JournalEntry.emberEventsCh300.JournalEntryPage.HP2pJLrWrktw9HJg#ordain-rumors-table",
+      "cel": "RollTable.XongzPrSbaj6dMFd",
+      "uzasadnienie": "Przywołana tabela pogłosek z Ordain jest już osadzona na tej stronie.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberOverTheMoon.JournalEntryPage.tJfhxYBC1weqR6K1#defeating-the-whisperer",
+      "cel": "JournalEntry.emberOverTheMoon.JournalEntryPage.tJfhxYBC1weqR6K1#the-whisperer-destroyed",
+      "uzasadnienie": "Sekcja z następstwami pokonania Szeptacza.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.emberOverTheMoon.JournalEntryPage.tJfhxYBC1weqR6K1#releasing-the-whisperer",
+      "cel": "JournalEntry.emberOverTheMoon.JournalEntryPage.tJfhxYBC1weqR6K1#the-whisperer-released",
+      "uzasadnienie": "Sekcja z następstwami uwolnienia Szeptacza.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.rycatIw6IR9KlRhK.JournalEntryPage.0LXzxGaXrMFhFREp#entrance-bridge",
+      "cel": "JournalEntry.rycatIw6IR9KlRhK.JournalEntryPage.0LXzxGaXrMFhFREp",
+      "uzasadnienie": "Strona w całości dotyczy mostu przy wejściu. Pierwsze akapity opisują jego uszkodzenie i możliwości drużyny.",
+      "użycia": 1
+    },
+    {
+      "źródło": "JournalEntry.umX2Xt1eMUC0ECgc.JournalEntryPage.TB9sbU2LNziZKZWD",
+      "cel": "JournalEntry.ForestStoneGazet",
+      "uzasadnienie": "Wszystkie wystąpienia odsyłają do opisu regionu Las Kamienia. W Ember 0.6.4 opisy tego regionu znajdują się w dzienniku Forest of Stone Gazetteer.",
+      "użycia": 7
+    }
+  ],
+  "brakujące cele": [
+    {
+      "uuid": ".Gsuf0M1B7acZ5DZQ",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Kadísos Gazetteer",
+          "pages",
+          "Region Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": ".Pk1UfvqZeFrAv4Bu",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Kadísos Gazetteer",
+          "pages",
+          "Region Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": ".sJTK66EK2TiEQPPD",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Kadísos Gazetteer",
+          "pages",
+          "Region Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": ".w1xbZAhwjCwHUsjd",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Kadísos Gazetteer",
+          "pages",
+          "Region Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.1JICRsqgz5uvbJSM.Item.CIi2mShg7SfH0Gt6",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Gamemaster's Guide",
+          "pages",
+          "Death and Soulbound",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Soulbound"
+      ]
+    },
+    {
+      "uuid": "Actor.4OrF9O1B8xcRJ0tG",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Bastilla",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Bastilla",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Darion the Soulthief"
+      ]
+    },
+    {
+      "uuid": "Actor.81MS4ioP1w4Z7yiZ.Item.CWklJRiS6xUWCmGS.Activity.W7gO8o1Zp9vG1NeM",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Lithovore",
+          "items",
+          "Voidfire Charge",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Voidfire"
+      ]
+    },
+    {
+      "uuid": "Actor.8f0lPTNdipyTDkX4",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Salva",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Salva",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Nix Salvar"
+      ]
+    },
+    {
+      "uuid": "Actor.97B8fnR4gxOgC7X2.Item.KnGLh4G5J5UMc6rz.Activity.3TJ0Y6p8g2qJbXeF",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Dreadmaw",
+          "items",
+          "Voidfire Whirlwind",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Voidfire"
+      ]
+    },
+    {
+      "uuid": "Actor.CHMpij2geo5pTwoy",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Xeyrith"
+      ]
+    },
+    {
+      "uuid": "Actor.CgyBkgjUKZaN83xj.Item.VvQBcqlDaKONHaIY",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Ooze Control",
+          "pages",
+          "Good Ooze, Bad Ooze",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Yakoshta Mine",
+          "pages",
+          "Glowing Ore Pit",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.DxLuKBTSF9dDzEbG",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Disgraced House",
+          "pages",
+          "The Marlstone Gala",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Ournesta Brel"
+      ]
+    },
+    {
+      "uuid": "Actor.MJfOzwa6uawHDhHA.Item.iCaiYRPxSxowvFJa",
+      "occurrences": 4,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Glitter in the Dark",
+          "pages",
+          "Scene of the Crime",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Book Of Tales",
+          "pages",
+          "The Crystal Quarryman",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Book Of Tales",
+          "pages",
+          "The Storyteller of Nain",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "To Fall and Fall Again",
+          "pages",
+          "Lightless Halls",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1,
+        "dnd5e": 3
+      },
+      "labels": [
+        "Detect Magic"
+      ]
+    },
+    {
+      "uuid": "Actor.N8NkRFQf752p2pWD",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Redrak Fields",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Grassrunners"
+      ]
+    },
+    {
+      "uuid": "Actor.NNbD3dEXMwk7AU8f",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Khar'koridax",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Bleak Seekers"
+      ]
+    },
+    {
+      "uuid": "Actor.OLsZf8P8VWj5eZhi.Item.vT8bBuYoSL8o9Ya8.Activity.q8LbDa1rNavsz0ve",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Voidfire Cinder",
+          "items",
+          "Detonate",
+          "description",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Voidfire Cinder",
+          "items",
+          "Detonate",
+          "description",
+          "private"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Voidfire"
+      ]
+    },
+    {
+      "uuid": "Actor.OOO380zs3xZYG9PI.Item.fJnM1WUb6KI3OjOP.Activity.7QkJeY0QLTiXP0gE",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Hephiss Wandren",
+          "items",
+          "Lightstep",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.OOO380zs3xZYG9PI.Item.fJnM1WUb6KI3OjOP.Activity.HDSq9YDpmmss8zCr",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Hephiss Wandren",
+          "items",
+          "Lightstep",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.Q3oQouScXmmHlE2I.Item.berserker0000000",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Crumbling Sanctuary",
+          "pages",
+          "Ambushed Refugees",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.Q3oQouScXmmHlE2I.Item.thickskin0000000",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Crumbling Sanctuary",
+          "pages",
+          "Ambushed Refugees",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.St4ia61vbEcS3TrC",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Salt Flats",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Salt Spiders"
+      ]
+    },
+    {
+      "uuid": "Actor.T0s8ttP4GO1morn3",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Otherhood of Fortune",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Otherhood of Fortune",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Grimclaw"
+      ]
+    },
+    {
+      "uuid": "Actor.TU4SxinE07hpdTwB",
+      "occurrences": 18,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Gamemaster's Guide",
+          "pages",
+          "The Villains",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "History",
+          "pages",
+          "Ordain",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "History",
+          "pages",
+          "Ordain",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "History",
+          "pages",
+          "Ordain",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Burnished Hand",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Cindaric Sages",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Bastilla",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Winding Trail",
+          "pages",
+          "Dusktide Rising",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Evesso",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Vinarith",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "History",
+          "pages",
+          "Ordain",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "History",
+          "pages",
+          "Ordain",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "History",
+          "pages",
+          "Ordain",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Burnished Hand",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Cindaric Sages",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Bastilla",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 18
+      },
+      "labels": [
+        "Zerranyss",
+        "Zerrnayss",
+        "Zerranyss'"
+      ]
+    },
+    {
+      "uuid": "Actor.TprbfwcD8fp17XWE.Item.5MFV1KPE5cWpeKEN",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Yakoshta Mine",
+          "pages",
+          "Loading Zone",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.VvGqzQaD39ft0SOV",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "items",
+          "Tidemoss",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Tidal Snail"
+      ]
+    },
+    {
+      "uuid": "Actor.bK1eaEnfIpCBB3GZ.Item.ys7I7hCSwsAJT5KF",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Flood and the Flame",
+          "pages",
+          "Spontaneous Combustion",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Flood and the Flame",
+          "pages",
+          "Spontaneous Combustion",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.dohbTGwgummsG9g7.Item.luminousTransit0",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Oldcraft Lodge",
+          "pages",
+          "The Mote Chase",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.e67w5IOBScYtJKXr.Item.rakingTalons0000",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Bleak Archive",
+          "pages",
+          "Study Chamber",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.ehBJkqqxoa7VEwSs.Item.spellblade000000",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Winding Trail",
+          "pages",
+          "Dusktide Rising",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.fNQpsNKKmLuYP6H7",
+      "occurrences": 4,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Hallows",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Ordinate",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Hallows",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Ordinate",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 4
+      },
+      "labels": [
+        "Calin Oren"
+      ]
+    },
+    {
+      "uuid": "Actor.fcK7WLaLCCcMP9oL",
+      "occurrences": 5,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Gamemaster's Guide",
+          "pages",
+          "The Villains",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Gamemaster's Guide",
+          "pages",
+          "The Villains",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Book Of Tales",
+          "pages",
+          "The Crystal Quarryman",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 5
+      },
+      "labels": [
+        "Pyix"
+      ]
+    },
+    {
+      "uuid": "Actor.fuL7YqC7eENDtHeJ.Item.BE6ec6v5AVnSxz2R",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Corpin Sanctuary",
+          "pages",
+          "Profane Altar",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "To Fall and Fall Again",
+          "pages",
+          "Lightless Halls",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "To Fall and Fall Again",
+          "pages",
+          "Lightless Halls",
+          "text"
+        ]
+      ],
+      "variants": {
+        "dnd5e": 2,
+        "crucible": 1
+      },
+      "labels": [
+        "Bless"
+      ]
+    },
+    {
+      "uuid": "Actor.lUtcCZ3fGrCDfIkE",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Sarin Strand",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Orvidrath"
+      ]
+    },
+    {
+      "uuid": "Actor.mziAGiva2J2ZTaAQ.Item.IZ4FO5zZwIioijSf",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Ooze Control",
+          "pages",
+          "Good Ooze, Bad Ooze",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Yakoshta Mine",
+          "pages",
+          "Glowing Ore Pit",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.nJwL6Gxdv9fU7Dh5.Item.rakingTalons0000",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Disgraced House",
+          "pages",
+          "To Copy a Key",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Winding Trail",
+          "pages",
+          "Ravine Outlet",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.ofF4ecHRubMFyeN4",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Opaline Eyrie",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Jei the Spirit Sage"
+      ]
+    },
+    {
+      "uuid": "Actor.phMxYDXQyw3udoTv",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Khar'koridax",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Varún Gravewalkers"
+      ]
+    },
+    {
+      "uuid": "Actor.q4ekelPqHPwteauF",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Bestiary",
+          "pages",
+          "Leviathans",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Bestiary",
+          "pages",
+          "Leviathans",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Krasarioc"
+      ]
+    },
+    {
+      "uuid": "Actor.qIvuaK5p0319oWko",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Mutagists",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Viviae Starsworn"
+      ]
+    },
+    {
+      "uuid": "Actor.uwkC8q5jaZirnE14.Item.sbuElZ85CrfTRADH",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Wandren Tracer",
+          "items",
+          "Multiattack",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Actor.vNN1EXVZkMWPcP8r",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Anachraenum",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Anachraenum",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Haruspex"
+      ]
+    },
+    {
+      "uuid": "Actor.yLwrlq7nzkFYkRYc",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Burnished Hand",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Burnished Hand",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Aldath"
+      ]
+    },
+    {
+      "uuid": "Actor.yUmnUZcCut8tTH5B",
+      "occurrences": 6,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Hallows",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Ordinate",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Ordinate",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Hallows",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Ordinate",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Ordinate",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 6
+      },
+      "labels": [
+        "Okia Tyrwar"
+      ]
+    },
+    {
+      "uuid": "Actor.z5Covcb509jE01ka",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Bastilla",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "House Bastilla",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Bortusk Flamebeard"
+      ]
+    },
+    {
+      "uuid": "Compendium.crucible.equipment.Item.amuletOfVeiledEy",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Book Of Tales",
+          "pages",
+          "The Storyteller of Nain",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Compendium.crucible.equipment.Item.repairKitSmith00",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Glitter in the Dark",
+          "pages",
+          "A Peculiar Encampment",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Glitter in the Dark",
+          "pages",
+          "Checkmate for Chessmen",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Vortest Tower",
+          "pages",
+          "Workshop",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 3
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Compendium.crucible.talent.Item.SoulProficiency0",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Bleak Archive",
+          "pages",
+          "Antechamber",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Bleak Archive",
+          "pages",
+          "Ossuary",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Folder.bwqg0gzPCUvQ4mJg",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "A Brush With Death",
+          "pages",
+          "Loose Ends",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "A Brush With Death",
+          "pages",
+          "The Bewilderment",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Winding Trail",
+          "pages",
+          "Giant Moonstone",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 3
+      },
+      "labels": [
+        "Ember"
+      ]
+    },
+    {
+      "uuid": "Item.gT8CtkBPcAAlmw3t",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Traveler's Rest",
+          "pages",
+          "Cold Storage",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Traveler's Rest",
+          "pages",
+          "Downstairs Vestibule",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Duskflame Powder"
+      ]
+    },
+    {
+      "uuid": "Item.hCglU3fIHaURmHOs",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Arcturian Pollenwright",
+          "items",
+          "Pollen Cartridge Pouch",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Pollen Cartridges"
+      ]
+    },
+    {
+      "uuid": "Item.mf8ERJ59m1Xzr04S",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Chapter 4 Events",
+          "pages",
+          "Get Off My Ruin!",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Chapter 4 Events",
+          "pages",
+          "Get Off My Ruin!",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Item.vilbysMagicStone",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Oldcraft Lodge",
+          "pages",
+          "The Group of Wagons",
+          "text"
+        ]
+      ],
+      "variants": {
+        "crucible": 1
+      },
+      "labels": [
+        "Magic Stone"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.98KNrGKYnmTiWuw5.JournalEntryPage.mLdpWlTaEh0nIV94",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "items",
+          "Blood Fever Cure",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Blood Fever"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.Bc5Jlt81pYpkMk5u.JournalEntryPage.SnwPpXCL3YaHzfx4",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "Troublemaking Duo",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Lowland"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.FYP2Af9bY4B9lSqi.JournalEntryPage.v6lXjfETDkrt0J7E",
+      "occurrences": 10,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Glitter in the Dark",
+          "pages",
+          "The Story So Far",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Silver Beam Consortium",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Afflicted Pallid Drake",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Afflicted Pallid Drakeling",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Mutated Ultra Drake",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Pallid Drake",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Pallid Drakeling",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Pallid Ultra Drake",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Radiant Ultra Drake",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Silver Beam Consortium",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 10
+      },
+      "labels": [
+        "Zerranyss"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.ePH4zKUCLQNMuvSJ.JournalEntryPage.G7gBFbVGhoPAy7fq",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "tables",
+          "Traversing the Bloodwoods",
+          "description"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.07VMloTs3A0HBaZ2",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "An Upcoming Challenge",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "An Upcoming Challenge",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "The Challenge Begins",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 3
+      },
+      "labels": [
+        "Pryor"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.CVV5b22IksTdg7hy",
+      "occurrences": 5,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Chapter 4 Events",
+          "pages",
+          "Proving Your Metal",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Crumbling Sanctuary",
+          "pages",
+          "Corpin Condemned",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Crumbling Sanctuary",
+          "pages",
+          "Corpin Condemned",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Burnished Hand Protector",
+          "biography",
+          "private"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "actors",
+          "Harrower",
+          "biography",
+          "private"
+        ]
+      ],
+      "variants": {
+        "wspólny": 5
+      },
+      "labels": [
+        "Bura Island",
+        "Rusted Fortress"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.ZBItrDrGoJXoX41x",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Elenain Delta",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Saundrine"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.b3WE7KCtxoJdPDzR",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Ordain Gazetteer",
+          "pages",
+          "Lower Ashvale",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Burnished Hand Fortress"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.eTAuQlg0tHFV4g3a",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Khar'keledor",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Sleeping Vault",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Throm's Pyre",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 3
+      },
+      "labels": [
+        "Grimhold"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.fMje6qlhxYMnAbZR",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Gamemaster's Guide",
+          "pages",
+          "Main Quest Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Caste"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberArctusGazet.JournalEntryPage.isjEWrS8Qv8gq8A2",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Organizations",
+          "pages",
+          "Burnished Hand",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Organizations",
+          "pages",
+          "Burnished Hand",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Nurk's Hollow"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberBestiary000.JournalEntryPage.KQqjkvomIqOkP9zZ",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Character Classes",
+          "pages",
+          "Warlock",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Character Classes",
+          "pages",
+          "Warlock",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Zaskryn"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberCindaricAr3",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Smoldering Cinders",
+          "pages",
+          "A Conflagration of Lumé",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Smoldering Cinders",
+          "pages",
+          "Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "JournalEntry.emberCindaricAr4",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Smoldering Cinders",
+          "pages",
+          "Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "JournalEntry.emberCosmos00000.JournalEntryPage.0DQdqtsLn3M1ZZA2",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Chapter 2 Events",
+          "pages",
+          "Arcane Maelstrom",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Character Classes",
+          "pages",
+          "Monk",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Character Classes",
+          "pages",
+          "Monk",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 3
+      },
+      "labels": [
+        "Magical Forces",
+        "Lifeforce"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberCrumblingSp",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "Closing Ceremonies",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "Closing Ceremonies",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Crumbling Spire"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberDeities0000.JournalEntryPage.TFTVtOdKymi0GQI3",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Zhaen"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberDeities0000.JournalEntryPage.ZTZ8d8E7BPE8S6zX",
+      "occurrences": 6,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "History",
+          "pages",
+          "Night of Swords",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "History",
+          "pages",
+          "Night of Swords",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 6
+      },
+      "labels": [
+        "Selai"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberDeities0000.JournalEntryPage.aRQpUyfhVUie1Jan",
+      "occurrences": 4,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 4
+      },
+      "labels": [
+        "Tirass"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberDeities0000.JournalEntryPage.mzlwOKmdwBeN3RdU",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Vastag"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberDeities0000.JournalEntryPage.ne6lFuJsytNGiyxK",
+      "occurrences": 4,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "The Tanir",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 4
+      },
+      "labels": [
+        "Orru"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.emberOtherhoodA3",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "An Old Friend",
+          "pages",
+          "Overview",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Disgraced House",
+          "pages",
+          "Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "JournalEntry.emberPathwaysGaz.JournalEntryPage.x7tCNcobl9JeE08w",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Khar'keledor",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Old Kortho Ruins"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.iw9aRpGjVc3iLv7E",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "An Old Friend",
+          "pages",
+          "Overview",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Disgraced House",
+          "pages",
+          "Overview",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": []
+    },
+    {
+      "uuid": "JournalEntry.umX2Xt1eMUC0ECgc.JournalEntryPage.7Mj0hT9XbQvMj8ZI",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Barrows",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Mourning War"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.umX2Xt1eMUC0ECgc.JournalEntryPage.GLjKDhOphB9yNW1n",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "History",
+          "pages",
+          "Abyssal Shear",
+          "contentGamemaster"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "History",
+          "pages",
+          "Abyssal Shear",
+          "contentGamemaster"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Kadisos"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.02ZsG2X7epHZGOcq",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Deities",
+          "pages",
+          "Lumé",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Deities",
+          "pages",
+          "Lumé",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Lumek Firelands"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.3k1PiJ9EXzMCox0M",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Ossarchate",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Ossarchate",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Elwin's Seat"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.654Xgg23ULcG04bO",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Lumek",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Lumek",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Hearth"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.AZTOp0G5w0lKUHfL",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Tayan",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Tayan",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Crossing Sea"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.AvHqypTJUqpXBP7z",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Nalvani",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Nalvani",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Oramar"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.IRN93J8zYGAnxP3W",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Oderita",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Oderita",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Oderita"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.JOQEUVlchjySDKzy",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Lorai",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Lorai",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Oneir"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.P6TRMP4ZhskQVJXa",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Waerd",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Waerd",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Wick"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.Pt3rDHmZDqfY6f9e",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Waerd",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Waerd",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Chimeras"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.STo5BdBzDmGZChCw",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Arcturian",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Arcturian",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Toraga"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.USnD05PQDlKzGowb",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Strider",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Strider",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Sirewood"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.YRvKJW3wtFPCg37H",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Kithil",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "Overview",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Kithil",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 3
+      },
+      "labels": [
+        "Luen"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.aMcq6g62RzqDF97Q",
+      "occurrences": 3,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Waerd",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "The Expedition Challenge",
+          "pages",
+          "Troublemaking Duo",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Waerd",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 3
+      },
+      "labels": [
+        "Oshclaw"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.eVJXxKGmHUutFYjo",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Cascilian",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Cascilian",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Hoist"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.iWPrQ1UOb32aZL1u",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Maziran",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Maziran",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Lunarai"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.pJzZDDC6dzjTgeqo",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Shent",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Shent",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "She'lu"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.v0ahUcYp5dHh6kvM",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Bejak",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Bejak",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Vellatagé"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.wlF44Ld4D2PqbR0v",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Wardcall",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Wardcall",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Ward'Kett"
+      ]
+    },
+    {
+      "uuid": "JournalEntry.xqx0clu8pT4kRxAz.JournalEntryPage.xi238vVZAOIsyqNr",
+      "occurrences": 2,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Cultures",
+          "pages",
+          "Moiran",
+          "text"
+        ],
+        [
+          "entries",
+          "Ember Setting",
+          "journals",
+          "Cultures",
+          "pages",
+          "Moiran",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 2
+      },
+      "labels": [
+        "Miris"
+      ]
+    },
+    {
+      "uuid": "RollTable.vlgtiHuuNBRvEOqz",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Glitter in the Dark",
+          "pages",
+          "Poolside Predicaments",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Mootap Nucleation"
+      ]
+    },
+    {
+      "uuid": "Scene.emberAmeraspGrov",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Arctus Plateau Gazetteer",
+          "pages",
+          "Amerasp Grove",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Amerasp Grove"
+      ]
+    },
+    {
+      "uuid": "Scene.emberLanternRoad.Token.hWRdeK6h9l9HnZn4.Actor.pxvrzj4uE4tVFzYL",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Lantern Roads",
+          "pages",
+          "Second Light",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": []
+    },
+    {
+      "uuid": "Scene.emberMythSpUpper",
+      "occurrences": 1,
+      "places": [
+        [
+          "entries",
+          "Ember Early Access",
+          "journals",
+          "Gamemaster's Guide",
+          "pages",
+          "Patch 0.2.0",
+          "text"
+        ]
+      ],
+      "variants": {
+        "wspólny": 1
+      },
+      "labels": [
+        "Mythspire Observatory - Upper"
+      ]
+    }
+  ]
+}

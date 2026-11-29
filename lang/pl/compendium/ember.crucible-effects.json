@@ -3,7 +3,10 @@
     "folders": {
         "Attunement": "Dostrajanie",
         "Blessings": "Błogosławieństwa",
-        "Curses": "Klątwy"
+        "Curses": "Klątwy",
+        "Kaleidoscope Caverns": "Kalejdoskopowe Pieczary",
+        "Gods": "Bogowie",
+        "Wards": "Glify"
     },
     "entries": {
         "Blessing of Abyss": {
@@ -57,9 +60,56 @@
         "The Bewilderment": {
             "name": "Zdezorientowanie",
             "description": "<p>Umysł dotkniętej istoty ogarnia @UUID[JournalEntry.pod4PApXHuZgXwHo.JournalEntryPage.jw0mOUcqhJPRajUY]{Zdezorientowanie} – pełzający, tajemniczy zamęt, który nie ustępuje.</p><ul><li><p>Osoba dotknięta klątwą cierpi na stan @Condition[disoriented] tak długo, jak długo trwa klątwa.</p></li><li><p>Maksymalne <strong>Morale</strong> dotkniętej istoty zostaje zmniejszona o połowę.</p></li><li><p>Osłabione mechanizmy obronne umysłu sprawiają, że dotknięta istota staje się <strong>Podatna</strong> na obrażenia od <strong>Zepsucia</strong>, tracąc -5 do odporności.</p></li></ul>"
+        },
+        "Blessing of Aythorn": {
+            "name": "Błogosławieństwo Aythorna",
+            "description": "<p>Aythorn obdarzył cię odrobiną szczęścia. Dopóki trwa to błogosławieństwo, otrzymujesz @Rule[dice.boon]{+1 Korzyść} do każdego wykonanego testu.</p><p>Błogosławieństwo trwa 24 godziny.</p>",
+            "changes": {
+                "system.rollBonuses.boons.blessAythorn.label": "Błogosławieństwo Aythorna"
+            }
+        },
+        "Kaleidoscopic Confusion": {
+            "name": "Kalejdoskopowe zagubienie",
+            "description": "<p>Kręci ci się w głowie, myśli masz zamglone, a słowa ci się plączą. Trudno ci mówić do rzeczy. Otrzymujesz stan @Condition[disoriented]{Zdezorientowany}.</p><p>Efekt trwa do zakończenia Odpoczynku przez dotkniętą nim postać. Można usunąć go wcześniej za pomocą [[/counterspell rune=control gesture=influence inflection=push dc=14]].</p>"
+        },
+        "Kaleidoscopic Fatigue": {
+            "name": "Kalejdoskopowe zmęczenie",
+            "description": "<p>Blask kryształu odbiera ci wszelką energię. Ogarnia cię nienaturalny letarg i otrzymujesz stan @Condition[exhausted]{Wyczerpany}.</p><p>Efekt trwa do zakończenia Odpoczynku przez dotkniętą nim postać. Można usunąć go wcześniej za pomocą [[/counterspell rune=control gesture=influence inflection=push dc=14]].</p>"
+        },
+        "Kaleidoscopic Focus": {
+            "name": "Kalejdoskopowe skupienie",
+            "description": "<p>Twój umysł się wyostrza i przestajesz się rozpraszać. Zyskujesz korzyści stanu @Condition[resolute]{Stanowczy}.</p><p>Efekt trwa do zakończenia Odpoczynku przez dotkniętą nim postać. Można usunąć go wcześniej za pomocą [[/counterspell rune=control gesture=influence inflection=push dc=14]].</p>"
+        },
+        "Kaleidoscopic Glare": {
+            "name": "Kalejdoskopowy blask",
+            "description": "<p>Każde światło razi cię nieznośnie w oczy. Odczuwasz skutki stanu @Condition[blinded]{Oślepiony}.</p><p>Efekt trwa do zakończenia Odpoczynku przez dotkniętą nim postać. Można usunąć go wcześniej za pomocą [[/counterspell rune=control gesture=influence inflection=push dc=14]].</p>"
+        },
+        "Kaleidoscopic Haunting": {
+            "name": "Kalejdoskopowe nawiedzenie",
+            "description": "<p>Z otaczających cię cieni dobiegają złowieszcze szepty. To jedyne głosy, które słyszysz. Odczuwasz skutki stanu @Condition[deafened]{Ogłuszony}.</p><p>Efekt trwa do zakończenia Odpoczynku przez dotkniętą nim postać. Można usunąć go wcześniej za pomocą [[/counterspell rune=control gesture=influence inflection=push dc=14]].</p>"
+        },
+        "Kaleidoscopic Intoxication": {
+            "name": "Kalejdoskopowe odurzenie",
+            "description": "<p>Chwiejesz się na nogach, kończyny ci ciążą, a umysł jest otępiały. Otrzymujesz stan @Condition[exposed]{Odsłonięty}.</p><p>Efekt trwa do zakończenia Odpoczynku przez dotkniętą nim postać. Można usunąć go wcześniej za pomocą [[/counterspell rune=control gesture=influence inflection=push dc=14]].</p>"
+        },
+        "Ward of Stabilization": {
+            "name": "Glif stabilizacji",
+            "description": "<p>Ten glif ochronny czerpie moc z ziemi, zapewniając +5 <strong>odporności</strong> na obrażenia od <strong>kwasu</strong>. Gdy chroniona osoba zostaje trafiona, potrzebne pierwiastki powstają samoczynnie i neutralizują żrącą ciecz.</p>"
+        },
+        "Ward of Thunder": {
+            "name": "Glif gromu",
+            "description": "<p>Glif odwetu przyzywa moc nieba. Grom rozlega się nad każdym wrogiem, który trafi chronioną postać atakiem wręcz.</p><p> [[/hazard 6 fortitude lightning morale]]{Grom odwetu}</p>"
         }
     },
     "mapping": {
-        "description": "description"
+        "adjective": "system.adjective",
+        "actions": {
+            "path": "system.actions",
+            "converter": "emberActions"
+        },
+        "changes": {
+            "path": "system.changes",
+            "converter": "emberEffectLabels"
+        }
     }
 }

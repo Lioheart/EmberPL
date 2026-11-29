@@ -4,7 +4,7 @@
 "TYPES.JournalEntryPage.ember.characterClass": "Klasa postaci Ember",
 "TYPES.JournalEntryPage.ember.culture": "Kultura Ember",
 "TYPES.JournalEntryPage.ember.cosmos": "Kosmos Ember",
-"TYPES.JournalEntryPage.ember.deity": "Wiara Ember",
+"TYPES.JournalEntryPage.ember.deity": "Bóstwo Ember",
 "TYPES.JournalEntryPage.ember.location": "Lokalizacja Ember",
 "TYPES.JournalEntryPage.ember.lore": "Wiedza Ember",
 "TYPES.JournalEntryPage.ember.organization": "Organizacja Ember",
@@ -12,20 +12,18 @@
 "TYPES.JournalEntryPage.ember.questEvent": "Wydarzenie specjalne Ember",
 "TYPES.JournalEntryPage.ember.questFlowchart": "Schemat przebiegu zadania Ember",
 "TYPES.JournalEntryPage.ember.standaloneEvent": "Wydarzenie niezależne Ember",
-
 "TYPES.RegionBehavior.ember.trapTrigger": "Wyzwalacz pułapki",
 "TYPES.RegionBehavior.ember.areaEffect": "Obszar działania",
-"TYPES.RegionBehavior.ember.footstepSurface": "Powierzchnia do chodzenia",
-
+"TYPES.RegionBehavior.ember.footstepSurface": "Nawierzchnia odgłosu kroków",
+"TYPES.RegionBehavior.ember.suppressEnvironmentFilter": "Wyłącz filtr środowiskowy",
 "TABLE.ACTIONS.Draw": "Wynik",
-
 "ACTOR": {
   "CONTROLS": {
     "EmberToken": "Token dynamiczny Ember",
-    "EmberFlags": "Flagi aktora Ember"
+    "EmberFlags": "Flagi aktora Ember",
+    "EmberRebuildBackground": "Odtwórz przeszłość"
   }
 },
-
 "EMBER.ACTOR_FLAGS": {
   "FIELDS": {
     "discoverable": {
@@ -33,6 +31,10 @@
       "hint": "Czy tę postać można znaleźć w Kodeksie Ember jako stworzenie lub postać?",
       "creature": "Stworzenie",
       "character": "Postać"
+    },
+    "disableDynamicToken": {
+      "label": "Wyłącz token dynamiczny",
+      "hint": "Zapobiega zastępowaniu tokenu tego aktora dynamicznym tokenem Ember. Użyj tej opcji w przypadku własnych tokenów statycznych, żetonów lub dynamicznych pierścieni tokenów Foundry."
     },
     "character": {
       "ancestry": {
@@ -85,32 +87,83 @@
     "CHARACTER": "Postać",
     "COMBAT": "Starcie bojowe",
     "DISCOVERABLE": "Wyszukiwalny",
-    "PORTRAIT": "Portret"
+    "PORTRAIT": "Portret",
+    "TOKEN": "Token"
   }
 },
-
 "EMBER.ADVENTURE": {
   "WARNINGS": {
     "IMPORT_REQUIRED": "Moduł Ember jest aktywny, ale jego zawartość nie została jeszcze zaimportowana. Zaimportuj przygodę Ember, aby kontynuować.",
+    "CAMPAIGN_IMPORT_REQUIRED": "Kampania {campaign} jest aktywna, ale jej przygoda nie została jeszcze zaimportowana. Zaimportuj przygodę, aby kontynuować.",
+    "SETTING_IMPORT_REQUIRED": "Aktywna kampania {campaign} wymaga świata Ember, który nie został jeszcze zaimportowany. Zaimportuj świat Ember, aby kontynuować.",
     "IMPORT_UNDERWAY": "Trwa wczytywanie Ember, prosimy o cierpliwość. Po zakończeniu gra zostanie automatycznie odświeżona.",
     "REIMPORT_REQUIRED": "Należy ponownie zaimportować przygodę Ember, aby uwzględnić istotne aktualizacje w wersji Ember {version}.",
-    "EVENT_ACTIVE": "Przed zaimportowaniem przygody musisz zakończyć lub anulować aktualnie aktywne wydarzenie w grze Ember."
+    "EVENT_ACTIVE": "Przed zaimportowaniem przygody musisz zakończyć lub anulować aktualnie aktywne wydarzenie w grze Ember.",
+    "SETUP_FAILED": "Inicjalizacja Ember nie powiodła się. Zgłoś zespołowi Ember pełny komunikat błędu z konsoli przeglądarki, aby mógł ustalić jego przyczynę."
   }
 },
-
+"EMBER.BACKGROUND": {
+  "Rebuild": "Odtwórz przeszłość",
+  "FIELDS": {
+    "cultureId": {
+      "label": "Kultura",
+      "hint": "Kultura, w której wychowała się postać, stanowi połowę jej przeszłości."
+    },
+    "pathId": {
+      "label": "Ścieżka",
+      "hint": "Zawód lub powołanie stanowi drugą połowę przeszłości postaci."
+    },
+    "originStory": {
+      "label": "Historia postaci",
+      "hint": "Wybrana ścieżka proponuje wątek, który można dopisać do przeszłości postaci."
+    }
+  }
+},
+"EMBER.STRIKE_BARGAIN": {
+  "NoItems": "Nie masz na sprzedaż żadnych wartościowych przedmiotów poza założonym ekwipunkiem.",
+  "NoneChosen": "Nie wybrano przedmiotu do sprzedaży.",
+  "Offer": "{percent}% ceny katalogowej ({price})",
+  "OfferEach": "{percent}% ceny katalogowej (po {offer} za sztukę)",
+  "DISPOSITIONS": {
+    "Friendly": "Przyjazne",
+    "Neutral": "Obojętne",
+    "Unfriendly": "Nieprzyjazne"
+  },
+  "SIZES": {
+    "Village": "Wieś",
+    "Town": "Miasteczko",
+    "City": "Miasto",
+    "Metropolis": "Metropolia"
+  },
+  "FIELDS": {
+    "itemId": {
+      "label": "Przedmiot",
+      "hint": "Przedmiot, który chcesz sprzedać. Im rzadszy przedmiot, tym trudniej uzyskać za niego dobrą cenę."
+    },
+    "size": {
+      "label": "Wielkość osady",
+      "hint": "W większych osadach jest więcej kupców. Zapytaj Mistrza Gry."
+    },
+    "disposition": {
+      "label": "Nastawienie",
+      "hint": "Jak mieszkańcy osady cię postrzegają. Zapytaj Mistrza Gry."
+    }
+  }
+},
 "EMBER.ATTUNEMENT": {
   "Attunement": "Dostrajanie",
   "Amount": "Ilość",
   "Identifier": "Identyfikator nagrody",
   "IdentifierHint": "Unikalny ciąg znaków identyfikujący tę konkretną nagrodę za osiągnięcie poziomu.",
   "Progress": "Postęp",
+  "ProgressionTitle": "Rozwój dostrojenia",
   "Tab": "Dostrojenia",
   "Type": "Rodzaj dostrojenia",
   "Rank": "Ranga",
+  "BoostChangeType": "Wzmocnienie dostrojenia",
   "CurrentTooltip": "Zdobyte punkty dostrojenia",
   "NextTooltip": "Wymagane do awansu na następną rangę"
 },
-
 "EMBER.CALENDAR": {
   "ADVANCE": "Naprzód",
   "REWIND": "Wstecz",
@@ -121,6 +174,21 @@
   "COLLAPSE": "Zwiń kalendarz",
   "PARTY": "Karta drużyny",
   "CODEX": "Kodeks",
+  "TIME_FORMAT_12": "Format 12-godzinny (np. 4:00 PM)",
+  "TIME_FORMAT_24": "Format 24-godzinny (np. 16:00)",
+  "HUD_SETTING": {
+    "NAME": "Samodzielny panel kalendarza",
+    "HINT": "Panel kalendarza Ember pozwala sprawdzać i zmieniać czas w świecie bez aktywnej kampanii Ember. Gdy kampania jest aktywna, panel wyświetla się zawsze."
+  },
+  "TRAVEL": {
+    "SinceRest": "Od ostatniego odpoczynku",
+    "Traveled": "Czas podróży",
+    "Hexes": "Przebyte heksy",
+    "RestedAt": "Miejsce odpoczynku",
+    "Unknown": "Brak zapisu",
+    "Hours": "{hours} godz.",
+    "DaysHours": "{days} d. {hours} godz."
+  },
   "SEASONS": {
     "STILLING": "Zastój",
     "SEEDING": "Siew",
@@ -130,7 +198,6 @@
     "WITHERING": "Więdnięcie"
   }
 },
-
 "EMBER.CODEX": {
   "TABS": "Nawigacja po zakładkach Kodeksu",
   "JOURNAL": "Dziennik",
@@ -145,7 +212,6 @@
   "DISCOVERY_RECORD": "Zanotuj Odkrycie",
   "DISCOVERY_RESET": "Zresetuj Odkrycie"
 },
-
 "EMBER.CONTROLS": {
   "CycleSlice": "Poziom wysokości cyklu",
   "TerrainToggle": "Przełącz nakładkę terenu",
@@ -159,23 +225,32 @@
   "VistaConfig": "Konfiguracja Perspektywy",
   "VistaComposition": "Zmiana kompozycji"
 },
-
 "EMBER.CREATION": {
   "TABS": "Nawigacja po zakładkach tworzenia postaci",
   "MESSAGES": {
     "CompleteAddParty": "{userName} zakończył tworzenie postaci {actorLink}! Czy chcesz dodać tę postać do drużyny?"
   }
 },
-
+"EMBER.FOOTFALLS": {
+  "Legend": "Odgłosy kroków",
+  "FIELDS": {
+    "material": {
+      "label": "Materiał",
+      "hint": "Materiał nawierzchni określa brzmienie kroków na niej."
+    },
+    "materialVolume": {
+      "label": "Materiał wypełnia region",
+      "hint": "Materiał wypełnia region na całej jego wysokości, jak woda w zbiorniku, zamiast pokrywać tylko jego powierzchnie."
+    }
+  }
+},
 "EMBER.ManagerTitle": "Menedżer kampanii Ember",
 "EMBER.ManagerTabObjectives": "Cele",
 "EMBER.ManagerTabDiscoveries": "Odkrycia",
 "EMBER.ManagerTabEvents": "Wydarzenia",
 "EMBER.ManagerTabChoices": "Wybory",
 "EMBER.ManagerTabFactions": "Frakcje",
-
 "EMBER.MovementMiles": "W grze Ember prędkość ruchu grupy musi być podana w milach.",
-
 "EMBER.MILESTONE": {
   "Award": {
     "NewLevel": "Dzięki tej nagrodzie za osiągnięcie kolejnego etapu drużyna awansowała na poziom {level}!",
@@ -209,17 +284,35 @@
     "Warning": "Próbowano cofnąć nagrodę za kamień milowy dotyczący nieistniejącego zdarzenia '{id}'."
   }
 },
-
 "EMBER.SoundscapeMoodCalm": "Spokój",
 "EMBER.SoundscapeMoodTension": "Napięcie",
 "EMBER.SoundscapeMoodCombat": "Starcie bojowe",
-
+"EMBER.SOUNDSCAPE": {
+  "Default": "Domyślne dla Ember",
+  "None": "Domyślne dla Ember (brak)",
+  "Reset": "Przywróć ustawienie domyślne"
+},
+"EMBER.SCENE_CONFIG": {
+  "Legend": "Ember",
+  "FIELDS": {
+    "music": {
+      "label": "Motyw muzyczny",
+      "hint": "Domyślny motyw muzyczny Ember odtwarzany podczas wyświetlania tej sceny, gdy działa tło dźwiękowe Ember."
+    },
+    "environment": {
+      "label": "Motyw otoczenia",
+      "hint": "Domyślne odgłosy otoczenia odtwarzane podczas wyświetlania tej sceny, gdy działa tło dźwiękowe Ember."
+    }
+  }
+},
+"EMBER.STATE": {
+  "ValidationFailure": "Ember wykrył problem z zapisanym stanem kampanii. Otwórz konsolę przeglądarki (F12), skopiuj cały komunikat zaczynający się od „Ember World State Report” i przekaż go zespołowi Ember."
+},
 "EMBER.EventTagExploration": "Wydarzenie eksploracyjne",
 "EMBER.EventTagCombat": "Wydarzenie bojowe",
 "EMBER.EventTagSocial": "Wydarzenie społeczne",
 "EMBER.EventTagGlobal": "Wydarzenie o zasięgu globalnym",
 "EMBER.EventTagUnique": "Wyjątkowe wydarzenie",
-
 "EMBER.EventActionBegin": "Rozpocznij wydarzenie",
 "EMBER.EventActionCancel": "Anuluj wydarzenie",
 "EMBER.EventActionDecline": "Odrzucenie wydarzenia",
@@ -227,24 +320,30 @@
 "EMBER.EventActionComplete": "Zakończ wydarzenie",
 "EMBER.EventActionDiscoveryComplete": "Zakończ odkrycie",
 "EMBER.EventActionDiscoveryDecline": "Odrzucenie odkrycia",
-
+"EMBER.ReadaloudSendToChat": "Wyślij na czat",
 "EMBER.EmberStorylineLegend.Title": "Wątki fabularne",
 "EMBER.EmberStorylineLegend.StateNone": "Ukryte",
 "EMBER.EmberStorylineLegend.StateOpen": "Otwórz wydarzenia",
 "EMBER.EmberStorylineLegend.StateAll": "Wszystkie wydarzenia",
-
 "EMBER.EVENTS.Undiscovered": "Nie napotkano",
 "EMBER.EVENTS.Available": "Nie rozpoczęto",
 "EMBER.EVENTS.Active": "Aktywne",
 "EMBER.EVENTS.Repeating": "Powtórzenie",
 "EMBER.EVENTS.Completed": "Zakończono",
+"EMBER.EVENTS.Locked": "Zablokowane (już niedostępne)",
 "EMBER.EVENTS.Milestone": "Nagrody kamieni milowych",
 "EMBER.EVENTS.NoExposition": "Nie określono prezentacji dla tego wydarzenia!",
 "EMBER.EVENTS.NoOverview": "Nie określono przeglądu dla tego wydarzenia!",
 "EMBER.EVENTS.NoSummary": "Nie określono podsumowania dziennika dla tego wydarzenia!",
 "EMBER.EVENTS.QuestEvent": "Wydarzenie specjalne",
 "EMBER.EVENTS.StandaloneEvent": "Wydarzenie niezależne",
-
+"EMBER.EVENTS.Unrecognized": "Ember nie rozpoznaje wydarzenia {eventId}. Może to wskazywać na problem z instalacją modułu.",
+"EMBER.EVENTS.ResetTitle": "Zresetuj wydarzenie",
+"EMBER.EVENTS.ResetDownstream": "<p>Co najmniej jedno wydarzenie zależne od {event} już się rozpoczęło lub zakończyło.</p><p>Zresetowanie etapu tego wydarzenia może poważnie uszkodzić stan gry Ember. Czy na pewno chcesz kontynuować?</p>",
+"EMBER.EVENTS.InitiateTitle": "Rozpocznij wydarzenie",
+"EMBER.EVENTS.InitiateUnmet": "<p>Wydarzenie {event} jest teraz niedostępne, ponieważ jego warunki wstępne nie zostały spełnione.</p>",
+"EMBER.EVENTS.InitiateLocked": "<p>Wydarzenie {event} jest teraz niedostępne, ponieważ jego zadanie jest zablokowane. Kończąc wydarzenie {lockEvent}, drużyna zobowiązała się wykonać zadanie {quest}.</p>",
+"EMBER.EVENTS.InitiateWarning": "<p>Rozpoczęcie tego wydarzenia może poważnie uszkodzić stan gry Ember. Czy na pewno chcesz kontynuować?</p>",
 "EMBER.ANCESTRY": {
   "FIELDS": {
     "color": {
@@ -284,7 +383,6 @@
     "gameplay": "Cechy rozgrywki"
   }
 },
-
 "EMBER.BIOME": {
   "SECTIONS": {
     "basic": "Konfiguracja podstawowa",
@@ -381,13 +479,12 @@
         "label": "Odległość"
       },
       "limit": {
-        "label": "Limit",
+        "label": "Ograniczenie",
         "hint": "W jaki sposób widoczność ulega ograniczeniu po wejściu na pola tego biomu?"
       }
     }
   }
 },
-
 "EMBER.CHARACTER_CLASS": {
   "FIELDS": {
     "color": {
@@ -404,7 +501,6 @@
     }
   }
 },
-
 "EMBER.CULTURE": {
   "FIELDS": {
     "color": {
@@ -421,7 +517,6 @@
     }
   }
 },
-
 "EMBER.COSMOS": {
   "FIELDS": {
     "color": {
@@ -445,7 +540,6 @@
     "gameplay": "Integracja rozgrywki"
   }
 },
-
 "EMBER.DEITY": {
   "SECTIONS": {
     "magic": "Magia i metafizyka",
@@ -503,7 +597,6 @@
     }
   }
 },
-
 "EMBER.DEVELOPMENT": {
   "FIELDS": {
     "development": {
@@ -522,7 +615,6 @@
     }
   }
 },
-
 "EMBER.EVENT": {
   "SECTIONS": {
     "basic": "Konfiguracja podstawowa",
@@ -623,7 +715,6 @@
     "NotRegistered": "Wydarzenie o identyfikatorze \"{eventId}\" nie zostało jeszcze zarejestrowane jako aktywne wydarzenie w grze. Wynika to albo z tego, że zostało ono dopiero co utworzone, albo z tego, że należy do nadrzędnego wpisu dziennika, który nie jest zarejestrowany jako źródło wydarzeń niezależnych. Ponowne załadowanie gry (klawisz F5) może rozwiązać ten problem."
   }
 },
-
 "EMBER.LOCATION": {
   "SECTIONS": {
     "basic": "Konfiguracja podstawowa",
@@ -724,13 +815,12 @@
         "label": "Odległość"
       },
       "limit": {
-        "label": "Limit",
+        "label": "Ograniczenie",
         "hint": "W jaki sposób ograniczana jest widoczność heksów w tej lokacji?"
       }
     }
   }
 },
-
 "EMBER.LORE": {
   "SECTIONS": {
     "basic": "Konfiguracja podstawowa",
@@ -779,7 +869,6 @@
     }
   }
 },
-
 "EMBER.ORGANIZATION": {
   "FIELDS": {
     "banner": {
@@ -816,12 +905,15 @@
     }
   }
 },
-
 "EMBER.QUEST": {
   "FIELDS": {
     "questId": {
       "label": "ID zadania",
       "hint": "Wymagany unikalny identyfikator zadania. Identyfikator zadania powinien być alfanumeryczny, zapisany w stylu camel case i zaczynać się małą literą. Na przykład \"specjalneZadanie3\"."
+    },
+    "chapter": {
+      "label": "Rozdział kampanii",
+      "hint": "Wskaż rozdział kampanii, do którego należy to zadanie."
     },
     "regionId": {
       "label": "ID regionu",
@@ -840,7 +932,45 @@
     "basic": "Konfiguracja podstawowa"
   }
 },
-
+"EMBER.CAMPAIGNS": {
+  "SHARD_OF_FEAR": "Ember. Odłamek strachu"
+},
+"EMBER.CHAPTERS": {
+  "PROLOGUE": "Prolog",
+  "CHAPTER": "Rozdział {n}",
+  "LEVEL": "Poziom {x}",
+  "LEVELS": "Poziomy {x}–{y}",
+  "LEVEL_PLUS": "Poziom {x}+",
+  "UNASSIGNED": "Bez przydziału"
+},
+"EMBER.CONTENT_CONFIG": {
+  "TITLE": "Ustawienia zawartości kampanii",
+  "MENU_NAME": "Zawartość kampanii",
+  "MENU_LABEL": "Skonfiguruj zawartość",
+  "MENU_HINT": "Wybierz zadania dostępne w tej kampanii. Wyłączone zadania i ich wydarzenia znikną z gry do czasu ponownego włączenia.",
+  "HINT": "Domyślnie wszystkie zadania Ember są aktywne. Możesz wyłączyć wybrane zadania, aby rozegrać krótszą wersję kampanii.",
+  "ALL_QUESTS": "Wszystkie zadania",
+  "NO_CAMPAIGN": "Brak aktywnej kampanii",
+  "UNAVAILABLE": "Kampania „{campaign}” w tym świecie jest niedostępna. Włącz moduł udostępniający tę kampanię lub wybierz inną.",
+  "NOT_IMPORTED": "Zaimportuj przygodę wybranej kampanii do tego świata, aby skonfigurować jej zawartość.",
+  "IMPORT": "Zaimportuj przygodę",
+  "SETTING_NOT_IMPORTED": "Zaimportuj świat Ember, aby w swojej własnej przygodzie korzystać z map świata i kosmosu, tła dźwiękowego, dzienników i kreatora postaci Ember bez aktywnej kampanii.",
+  "IMPORT_SETTING": "Zaimportuj świat Ember",
+  "SAVE": "Zapisz konfigurację",
+  "RESET": "Zresetuj",
+  "FIELDS": {
+    "campaign": {
+      "label": "Kampania",
+      "hint": "Kampania Ember rozgrywana w tym świecie. Bez aktywnej kampanii zadania, wydarzenia i mechanika regionów Ember są wyłączone."
+    }
+  }
+},
+"EMBER.SETTINGS": {
+  "REQUIRES": {
+    "hasSetting": "Wymaga zaimportowania świata Ember lub kampanii „Odłamek strachu”.",
+    "hasSOF": "Wymaga zaimportowania „Odłamka strachu” i wybrania go jako aktywnej kampanii."
+  }
+},
 "EMBER.CONST": {
   "TRAVEL": {
     "fast": "Szybko",
@@ -855,19 +985,16 @@
     "NONE": "Brak"
   }
 },
-
 "EMBER.JournalEventPageSheet": "Wydarzenie fabularne Ember",
 "EMBER.JournalEventPageSheetContent": "Treść strony",
 "EMBER.JournalEventPageSheetConfig": "Konfiguracja wydarzenia",
 "EMBER.JournalEventPageSheetOutcomes": "Wyniki wyboru",
-
 "EMBER.SHEETS": {
   "GazetteerSheet": "Katalog geograficzny Ember",
   "JournalEntrySheet": "Wpis do dziennika Ember",
   "QuestSheet": "Karta zadania Ember",
   "TextSheet": "Tekst Ember"
 },
-
 "EMBER.JOURNAL_ENTRY_PAGE": {
   "TABS": {
     "content": "Treść",
@@ -878,7 +1005,6 @@
     "outcomes": "Wyniki"
   }
 },
-
 "EMBER.MOON.PHASES": {
   "NONE": "Nów",
   "WAXING": "Przybywający",
@@ -891,7 +1017,6 @@
   "DAY": "Dzień",
   "DUSK": "Zmierzch"
 },
-
 "EMBER.REGION": {
   "MOVEMENT": {
     "Impossible": "Niemożliwe",
@@ -902,8 +1027,49 @@
     }
   }
 },
-
 "EMBER.VISTA": {
+  "FIRE": {
+    "Title": "Ogień",
+    "Mode": "Efekt ognia",
+    "ModeHint": "Włącz animację ognia dla tego obiektu lub użyj ustawień zasobu. Ogień zastępuje efekty grafiki. Wyłączenie opcji pozostawia nieruchomy obraz i ukrywa ogień proceduralny.",
+    "Inherit": "Użyj ustawień zasobu",
+    "Enabled": "Włączony",
+    "Disabled": "Wyłączony",
+    "Profile": "Profil",
+    "PROFILES": {
+      "torch": "Pochodnia",
+      "campfire": "Ognisko",
+      "wall": "Ściana ognia"
+    },
+    "Speed": "Prędkość",
+    "Strength": "Intensywność ruchu",
+    "FeatureSize": "Rozmiar płomienia",
+    "Detail": "Drobne ruchy płomienia",
+    "Erosion": "Rozczłonkowanie wierzchołków",
+    "Flicker": "Wahania jasności",
+    "Attachment": "Podstawa i kierunek",
+    "AttachmentHint": "Położenie podstawy odnosi się do oryginalnego obrazu. Oś X biegnie od lewej do prawej, a oś Y z góry na dół. Obie mają zakres od 0 do 1. Wysokość odniesienia wykorzystuje wysokość oryginalnego obrazu. Kierunek 90 stopni wskazuje górę.",
+    "Origin": "Położenie podstawy",
+    "Height": "Wysokość odniesienia",
+    "Direction": "Kierunek",
+    "MotionMask": "Zasób maski ruchu",
+    "MotionMaskHint": "Opcjonalny zasób atlasu. Kanał czerwony dopuszcza animację, a czarne obszary maski unieruchamiają fragmenty ilustracji.",
+    "WindVariation": "Wiatr i zmienność",
+    "FollowWind": "Uwzględniaj wiatr",
+    "WindResponse": "Odchylenie pod wpływem wiatru",
+    "Seed": "Ziarno losowania",
+    "SeedHint": "Pozostaw puste pole, aby użyć automatycznego ziarna dla tego obiektu. Wpisz tę samą liczbę, aby dopasować animację do innego ognia.",
+    "Width": "Szerokość ognia",
+    "CanvasHeight": "Wysokość ognia",
+    "ShapePalette": "Kształt i kolory",
+    "Shape": "Kształt",
+    "Plume": "Pojedyncza kolumna ognia",
+    "Ribbon": "Wstęga płomieni",
+    "BaseWidth": "Szerokość podstawy",
+    "PaletteEdge": "Kolor krawędzi",
+    "PaletteBody": "Kolor płomienia",
+    "PaletteCore": "Kolor rdzenia"
+  },
   "COMPOSITIONS": {
     "core": "Główna kompozycja",
     "custom": "Indywidualne kompozycje",
@@ -911,12 +1077,11 @@
   },
   "TABS": {
     "placements": "Zasoby",
+    "vignettes": "Efekty",
     "scene": "Scena"
   }
 },
-
 "EMBER.ThermalVision": "Termowizja",
-
 "DND5E": {
   "ADVANCEMENT": {
     "EmberKnowledge": {
@@ -924,11 +1089,42 @@
       "Hint": "Zdobądź wiedzę w oparciu o źródło.",
       "Title": "Wiedza"
     }
+  },
+  "REST": {
+    "Interrupted": "Wznowienie przerwanego odpoczynku. Pozostało {hours} godz."
+  },
+  "TRAVEL": {
+    "Exertion": {
+      "Prompt": "Drużyna podróżuje od {hours} godz. i zaczyna odczuwać zmęczenie."
+    }
   }
 },
-
 "SPELL.INFLECTIONS": {
   "Glyphspeak": "Język glifów",
-  "GlyphspeakAdj": "Mowa glifów"
+  "GlyphspeakAdj": "Mowa glifów",
+  "Drakonfire": "Ogień Drakona",
+  "DrakonfireAdj": "Drakoniczny",
+  "Abyss": "Otchłań",
+  "AbyssAdj": "Otchłanny",
+  "Akon": "Akon",
+  "AkonAdj": "Akonicki",
+  "Aura": "Aura",
+  "AuraAdj": "Auryczny",
+  "Cora": "Cora",
+  "CoraAdj": "Corański",
+  "Heart": "Serce",
+  "HeartAdj": "Emberycki",
+  "Luxarum": "Luxarum",
+  "LuxarumAdj": "Luxarański",
+  "Mayis": "Mayis",
+  "MayisAdj": "Mayiski",
+  "Orbis": "Orbis",
+  "OrbisAdj": "Orbiski",
+  "Primordis": "Primordis",
+  "PrimordisAdj": "Pierwotny",
+  "Ragen": "Ragen",
+  "RagenAdj": "Rageński",
+  "Signara": "Signara",
+  "SignaraAdj": "Signarski"
 }
 }

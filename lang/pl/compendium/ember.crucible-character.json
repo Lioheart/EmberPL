@@ -11,47 +11,37 @@
     },
     "entries": {
         "Abyss Attunement": {
-            "name": "Dostrajanie Otchłani",
-            "description": "<p>Twoja dusza jest pozbawiona rezonansu z kosmologicznymi siłami Ember; zamiast tego jesteś dostrojony do niepokojącego przyciągania @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.06I8t0GPggrMVnGV]{Otchłani} i jej filozoficznego ideału <strong>Nihilizmu</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Pustki</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberAbyssAttune abyssMarkUnmaking], która pozwala ci odzyskać <strong>Skupienie</strong>, gdy pokonasz oznaczonego wroga.</p></li><li><p><strong>Ranga 3</strong>: Twoje maksymalne Skupienie wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Otchłanną</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Nicości</strong>. Przy trafieniu krytycznym odzyskujesz koszt skupienia zaklęcia oraz 2 dodatkowe punkty Skupienia, raz na turę.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberAbyssAttune abyssUntethering], która wydaje Heroizm, aby zadać pojedynczemu celowi ogromne obrażenia od Pustki.</p></li></ul>",
+            "name": "Dostrojenie do Otchłani",
+            "description": "<p>Twoja dusza jest pozbawiona rezonansu z kosmologicznymi siłami Ember; zamiast tego jesteś dostrojony do niepokojącego przyciągania @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.06I8t0GPggrMVnGV]{Otchłań} i jej filozoficznego ideału <strong>Nihilizmu</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Pustki</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberAbyssAttune abyssMarkUnmaking], która pozwala ci odzyskać <strong>Skupienie</strong>, gdy pokonasz oznaczonego wroga.</p></li><li><p><strong>Ranga 3</strong>: Twoje maksymalne Skupienie wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Otchłanną</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Nicości</strong>. Przy trafieniu krytycznym odzyskujesz koszt skupienia zaklęcia oraz 2 dodatkowe punkty Skupienia, raz na turę.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberAbyssAttune abyssUntethering], która wydaje Heroizm, aby zadać pojedynczemu celowi ogromne obrażenia od Pustki.</p></li></ul>",
             "actions": {
-                "Mark of Unmaking": {
+                "abyssMarkUnmaking": {
                     "name": "Znak zniszczenia",
-                    "condition": "Zadajesz przeciwnikowi trafienie krytyczne.",
                     "description": "<p>Nałóż znak Otchłani na cel, który właśnie trafiłeś krytycznie w promieniu 60 stóp. Jeśli następnie sprawisz, że istota znajdzie się w stanie @Condition[weakened], @Condition[broken] lub @Condition[dead], zyskujesz <strong>+2 punkty skupienia</strong>. Znak utrzymuje się do momentu jego wykorzystania lub nałożenia nowego znaku na inny cel.</p>",
-                    "effects": [
-                        {
-                            "name": "Znak zniszczenia"
-                        }
-                    ]
+                    "condition": "Zadajesz przeciwnikowi trafienie krytyczne."
                 },
-                "Untethering": {
+                "abyssUntethering": {
                     "name": "Uniezależnienie",
-                    "description": "<p>Atakujesz <strong>Wytrwałość</strong> pojedynczego stworzenia, zadając mu ogromne obrażenia od <strong>pustki</strong>. W przypadku powodzenia <strong>Morale</strong> stworzenia zostaje natychmiast zredukowane do zera, a wszystkie zadane obrażenia są bezpośrednio zaliczane do <strong>Obłędu</strong>. Dodatkowo cel otrzymuje stan @Condition[entropy] na 10 rund. Działanie to skaluje się z twoją najwyższą wartością <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Zręczności</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Uniezależnienie"
-                        }
-                    ]
+                    "description": "<p>Atakujesz <strong>Wytrwałość</strong> pojedynczego stworzenia, zadając mu ogromne obrażenia od <strong>pustki</strong>. W przypadku powodzenia <strong>Morale</strong> stworzenia zostaje natychmiast zredukowane do zera, a wszystkie zadane obrażenia są bezpośrednio zaliczane do <strong>Obłędu</strong>. Dodatkowo cel otrzymuje stan @Condition[entropy] na 10 rund. Działanie to skaluje się z twoją najwyższą wartością <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Zręczności</strong>.</p>"
                 }
             }
         },
         "Academy Dropout": {
             "name": "Wyrzutek z akademii",
-            "description": "<p>Gwiezdna Akademia w Rhivanie przyjmuje studentów z całego świata, a dostaniesz się tam nawet z najmniejszym przebłyskiem magicznego potencjału. Niektórzy jednak nie są w stanie znieść surowego i nieustępliwego trybu nauki i pozostają tam tylko przez krótki czas, po czym odchodzą, by szukać szczęścia gdzie indziej. Prawdopodobnie nauczyłeś się kilku rzeczy – wystarczająco dużo, by poradzić sobie w każdej sytuacji wymagającej wiedzy magicznej. </p><p>Jesteś zdolnym adeptem magii, przynajmniej jeśli chodzi o wiedzę, i znasz wiele teorii oraz zjawisk magicznych.</p>"
+            "description": "<p>Star Academy of the Rhivan przyjmuje studentów z całego świata, a można być dopuszczonym nawet z najsłabszym błyskotliwym magicznym potencjałem. Niektórzy jednak uważają, że surowe, nieustępliwe studium nie do zniesienia i trwa tylko chwilę przed wyjazdem, aby znaleźć ich fortuny gdzie indziej. Prawdopodobnie podniósł kilka rzeczy, ucząc się tylko tyle, aby przejść w każdej sytuacji, która wymaga magicznej wiedzy.</p><p>Jesteś zdolnym magicznym adeptem, przynajmniej pod względem wiedzy, i znasz wiele magicznych teorii i zjawisk.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findPatron\"><p><strong>Znajdź patrona.</strong> Życie Akademii nie pasowało do Ciebie, a ty byłeś delikatnie \"zachęcany\" do rezygnacji z studiów i powrotu do domu. Jesteś nadal zdeterminowany, aby kontynuować swoje eksperymenty i badania niezależnie, ale będzie to wymagać patrona znacznych środków i zasobów.</p></div><div class=\"origin-story\" data-origin-story=\"reclaimYourName\"><p><strong>Przypomnij sobie swoje imię.</strong> Pochodzisz z długiej linii dumnych absolwentów Star Academy i pełnoprawnych członków, ale zmarnowałeś to dziedzictwo w mniej niż rok. Poprzez słabe samoaplikację i gorszą frekwencję, uznano za prawdziwe i bezceremonialnie usunięte z rejestru. Teraz musisz znaleźć sposób, aby przywrócić swój honor i żyć zgodnie z dziedzictwem rodziny.</p></div><div class=\"origin-story\" data-origin-story=\"protectSecret\"><p><strong>Chronić tajemnicę.</strong> Byłeś doskonałym studentem w Akademii Star, w pobliżu górnej klasy, aż skandal zmusił cię do opuszczenia spokojnie w drugim roku. Administratorzy akademii dał prosty wybór: opuścić własną wolę, lub mieć prawdę upublicznione. Wybrałeś pierwszy, ale nadal jesteś nawiedzony przez to, co zrobiłeś.</p></div></section>"
         },
         "Akon Attunement": {
             "name": "Dostrajanie Akona",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.3Oywe0peo57dQT9j]{Akona}, Roztrzaskanego Księżyca, i jego filozoficznego ideału <strong>Dyscypliny</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia <strong>Kłute</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberAkonAttunem akonForesight], która pozwala ci przewidzieć wynik rzutu i odzyskać <strong>Skupienie</strong>, jeśli masz rację.</p></li><li><p><strong>Ranga 3</strong>: Twoja obrona <strong>Parowanie</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Akońską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Kinetyki</strong>. Zaklęcie automatycznie zadaje ten typ obrażeń fizycznych, na który wróg jest najbardziej podatny.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberAkonAttunem akonInevitability], która oznacza wroga i wymusza ujawnienie jego strategii na początku każdej Rundy.</p></li></ul>",
             "actions": {
-                "Foresight": {
+                "akonForesight": {
                     "name": "Przewidywanie",
-                    "condition": "Stworzenie wykonuje akcję, którą wcześniej zadeklarowałeś.",
-                    "description": "<p>Zanim jakakolwiek postać wykona akcję w rundzie walki, ogłoś na głos konkretną prognozę: określona postać wykona określoną akcję i osiągnie jeden z dwóch wyników: <strong>Sukces</strong> lub <strong>Porażka</strong>. Jeśli prognoza się sprawdzi, możesz wykorzystać tę reakcję, aby odzyskać <strong>+1 punkt skupienia</strong>.</p>"
+                    "description": "<p>Zanim jakakolwiek postać wykona akcję w rundzie walki, ogłoś na głos konkretną prognozę: określona postać wykona określoną akcję i osiągnie jeden z dwóch wyników: <strong>Sukces</strong> lub <strong>Porażka</strong>. Jeśli prognoza się sprawdzi, możesz wykorzystać tę reakcję, aby odzyskać <strong>+1 punkt skupienia</strong>.</p>",
+                    "condition": "Stworzenie wykonuje akcję, którą wcześniej zadeklarowałeś."
                 },
-                "Inevitability": {
+                "akonInevitability": {
                     "name": "Nieuchronność",
-                    "condition": "Na początku rundy walki, zanim jakakolwiek istota wykona swoją akcję.",
                     "description": "<p>Na początku rundy walki, zanim jakakolwiek istota wykona swoją akcję, ogłaszasz los jednego widocznego wroga, który ma zginąć. Na początku każdej kolejnej rundy, zanim ogłosisz swoją przepowiednię <strong>Przewidywania</strong>, Mistrz Gry musi publicznie ogłosić strategię, jaką ta istota będzie realizować w swojej turze, i trzymać się jej, o ile nie stanie się to niemożliwe.</p>",
+                    "condition": "Na początku rundy walki, zanim jakakolwiek istota wykona swoją akcję.",
                     "effects": [
                         {
                             "name": "Nieuchronność"
@@ -66,11 +56,11 @@
         },
         "Altyra Lineage": {
             "name": "Rodowód Altyry",
-            "description": "<p>Jesteś odporny na stan <strong>Zarażony</strong>, który w innym przypadku uniemożliwiałby ci odzyskanie <strong>Zdrowia</strong>.</p>",
+            "description": "<p>Jesteś odporny na @Condition[diseased], co w przeciwnym razie uniemożliwia odzyskanie @Rule[resource.health].</p>",
             "actions": {
-                "Tyraphic Transformation": {
+                "tyraphicTransformation": {
                     "name": "Transformacja tyraficzna",
-                    "description": "<p>Możesz przybrać tymczasowy wygląd i zdolności Tyrafema, przyjmując nieziemską postać. Podczas przemiany zyskujesz następujące korzyści.</p><ul><li><p>Zyskujesz odporność na <strong>obrażenia świetliste</strong> równą dwukrotności twojego poziomu.</p></li><li><p>Twoje ataki zadają dodatkowe <strong>świetliste</strong> obrażenia równe połowie twojej <strong>prezencji</strong>.</p></li><li><p>Zyskujesz <strong>+2 korzyści</strong> do użycia umiejętności <strong>zastraszania</strong>.</p></li></ul><p>Możesz zakończyć tę przemianę przed upływem pełnego czasu trwania w swojej turze bez żadnych kosztów.</p>",
+                    "description": "<p>Możesz przybrać tymczasowy wygląd i zdolności Tyrafema, przyjmując nieziemską postać. Podczas przemiany zyskujesz następujące korzyści.</p><ul><li><p>Zyskujesz odporność na <strong>Radiant</strong> uszkodzenia równe 2 razy twój poziom.</p></li><li><p>Twoje ataki dają dodatkowe <strong>Radiant</strong> szkody równe połowie @Rule[ability.presence].</p></li><li><p>Zyskujesz <strong>+2 Boons</strong> do korzystania z @Rule[skill.intimidation] umiejętności.</p></li></ul><p>Możesz zakończyć tę przemianę przed upływem pełnego czasu trwania w swojej turze bez żadnych kosztów.</p>",
                     "effects": [
                         {
                             "name": "Transformacja tyraficzna"
@@ -81,10 +71,10 @@
         },
         "Anchorite Marine": {
             "name": "Morski pustelnik",
-            "description": "<p>Przeszedłeś szkolenie jako marynarz lub żołnierz piechoty morskiej w Marynarce Wojennej Republiki Kaskilijskiej. Dzięki temu zdobyłeś dogłębną wiedzę na temat statków i żeglugi po rozległych morzach i oceanach Emberu, a także posiadasz bogatą wiedzę z zakresu nawigacji i map morskich. W razie potrzeby potrafisz samodzielnie naprawić, a nawet zbudować niewielką łódź, która – przy wystarczającej ilości czasu – pozwoli ci przepłynąć przez mniejsze akweny, takie jak rzeki czy jeziora. Podczas służby być może walczyłeś z nieumarłymi próbującymi dokonać inwazji przez Złotą Zatokę.</p><p>Wiesz, jak w ograniczonym zakresie obsługiwać statki oceaniczne różnej wielkości, a także jak nawigować po morzach przy użyciu map. Być może posiadasz również pewną wiedzę na temat różnych rodzajów nieumarłych i ich słabości<br /></p>"
+            "description": "<p>Wytrenowałeś się jako marynarz lub marynarz w Marynarce Wojennej Republiki Kaskyjskiej. To dało ci głębokie zrozumienie statków i żeglowanie przez rozległe morza i oceany Embera, i wiesz wiele o nawigacji i wykresy. W szczypty, można również naprawić lub nawet zbudować mały statek, aby przejść małe części wody, takie jak rzeki lub jeziora. Podczas służby, może być zaangażowany Nieumarłych próbuje inwazji przez Golden Bay.</p><p>Rozumiesz, jak obsługiwać oceaniczne statki o różnych rozmiarach w ograniczonym stylu, a także jak poruszać się po morzach za pomocą map. Możesz również mieć pewną wiedzę na temat różnych typów Nieumarłych i ich słabości.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"proveMortalStrength\"><p><strong>Udowodnić śmiertelną siłę.</strong> Podczas służby z flotą kasoryjską, nauczyłeś się ufać stali i rozumu nad cudami. Solidny kadłub, ostre ostrze i załoga, która wykonuje swój obowiązek są warte tysiąca modlitw. Teraz podróżujesz wśród ludzi, którzy zginają kolana do Shard Bogowie i władzy zaufania nie mogą zrozumieć. Masz na myśli, aby udowodnić, że świat obraca się na siłę śmiertelników, a nie kaprysy eldritch istot.</p></div><div class=\"origin-story\" data-origin-story=\"earnYourSalt\"><p><strong>Zarabiaj swoje sole.</strong> Wszystkie kascylijskie nastolatki muszą przejść \"Salt- Trial\", żeglując małym statkiem przez niebezpieczne wody tylko. Chociaż służył w kascylijskiej marynarki, nigdy nie ukończył swój. Być może zawiodłeś, oszukany lub przyszedł z innej kultury i nigdy nie podjął. Tak czy inaczej, twoi towarzysze nigdy w pełni zaufali tobie. Przybyłeś szukać procesu, coś, nie prawdziwe Cascilian urodzony może zaprzeczyć. </p></div><div class=\"origin-story\" data-origin-story=\"recoverWreckage\"><p><strong>Wrak Recover.</strong> Currents z Golden Bay czasami przeciągnij połamane kadłuby i cenne, tajne Ochanic technologii od Kaskalijskiej Marynarki Wojennej do odległych ziem, gdzie one się myją na brzeg. Przybyłeś tutaj szukając tego, co morze porzuciło. Być może szukasz wartościowego ratunku, zaginionej pamiątki towarzysza statku, Ochanic komponentów, lub ostatnich śladów statku, który opuścił Sunward od Golden Bay i nigdy nie wrócił do domu.</p></div></section>"
         },
         "Arcturian": {
-            "name": "Arkturianin",
+            "name": "Arcturianin",
             "description": "<p>@embed[JournalEntry.emberCultures000.JournalEntryPage.8cGPxMRewkagoIvc inline overview]</p>"
         },
         "Ashka": {
@@ -103,17 +93,17 @@
             "name": "Dostrajanie Aury",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.smc0OuMxsxfcSdhR]{Aury}, Pustego Księżyca, i jej filozoficznego ideału <strong>Indywidualizmu</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Elektryczności</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberAuraAttunem auraSlipstream], która po ruchu otacza cię powietrznym przemieszczeniem.</p></li><li><p><strong>Ranga 3</strong>: Twój <strong>Bieg</strong> wzrasta o 2 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Auryczną</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Burzy</strong>. Po rzuceniu zaklęcia odzyskujesz swój <strong>Darmowy Ruch</strong>.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberAuraAttunem auraBoundless], która zapewnia lot oraz niewrażliwość na szereg stanów ograniczających ruch.</p></li> </ul>",
             "actions": {
-                "Slipstream": {
+                "auraSlipstream": {
                     "name": "Struga powietrza",
-                    "condition": "W tej turze wykonałeś akcję Ruchu.",
                     "description": "<p>Tworzysz strumień powietrza, który sprawia, że twoja postać mieni się, jakby unosiła się w powietrzu. Twoje <strong>Uniki</strong> i <strong>Refleks</strong> wzrastają o +1 do początku twojej następnej tury. Strumień powietrza znika, gdy tylko otrzymasz obrażenia z dowolnego źródła.</p>",
+                    "condition": "W tej turze wykonałeś akcję Ruchu.",
                     "effects": [
                         {
                             "name": "Struga powietrza"
                         }
                     ]
                 },
-                "Boundless": {
+                "auraBoundless": {
                     "name": "Bezgraniczny",
                     "description": "<p>Przez 6 rund możesz latać i nie podlegasz stanom @Condition[slowed], @Condition[prone], @Condition[restrained], @Condition[staggered], @Condition[stunned] ani @Condition[paralyzed]. Gdy zdolność Bezgraniczny jest aktywna, wszystkie zaklęcia rzucane z użyciem runy <strong>Burzy</strong> są <strong>Wzmocnione</strong>.</p>",
                     "effects": [
@@ -130,15 +120,15 @@
         },
         "Caravanner": {
             "name": "Karawaniarz",
-            "description": "<p>Handel między licznymi miastami Ember oraz między jego różnorodnymi i rozproszonymi kulturami często odbywa się dzięki nieustannemu przemarszowi różnorodnych karawan lądowych. Być może w przeszłości przemierzałeś z karawaną długie odległości, ucząc się, jak żonglować monetą w dłoni lub jak zabawiać grupę opowieściami. Prawdopodobnie masz też bystre oko, a po latach wypatrywania zagrożeń na horyzoncie potrafisz wyczuć kłopoty z daleka. </p><p>Masz bystre oko i potrafisz dostrzec ukryte zagrożenia wokół siebie, zarówno te bliskie, jak i dalekie. Masz silny instynkt przetrwania i potrafisz utrzymać się przy życiu podczas podróży po dzikich terenach.</p>"
+            "description": "<p>Handel między wieloma miastami Ember i jego różnorodne i rozproszone kultury jest często podejmowane przez niekończący się marsz różnych i różnych lądowych przyczep kempingowych. Być może podróżowałeś na długie odległości z karawanem w przeszłości, ucząc się wirować monetę w dłoni lub ponownie grupy z opowieścią. Jesteś również prawdopodobnie keen- eyes, a po latach skanowania horyzontu na niebezpieczeństwo, można wyczuć kłopoty z odległości mili.</p><p>Masz bystre oko i potrafisz dostrzec ukryte zagrożenia wokół siebie, zarówno te bliskie, jak i dalekie. Masz silny instynkt przetrwania i potrafisz utrzymać się przy życiu podczas podróży po dzikich terenach.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findMissingCaravan\"><p><strong>Znajdź zaginioną karawanę.</strong> Karawana, z którą kiedyś podróżowałeś nigdy nie dotarł do miejsca przeznaczenia. Może to mieć ze sobą przyjaciela, ważną paczkę, lub coś innego cennego dla Ciebie. Podążasz szlakiem do niekontrolowanej granicy, często wrogo nastawiony dla podróżników - jednak pomimo niebezpieczeństwa, czułeś się zmuszony przyjść tutaj i zbadać zniknięcie. Z szczęściem, można odzyskać coś z tego, co zostało utracone.</p></div><div class=\"origin-story\" data-origin-story=\"openNewRoute\"><p><strong>Otwórz nową trasę.</strong> Pochodzisz z odległej ziemi, jednej geograficznie odłączonej od Płaskowyż Arctus i bogactwo Humain. W imieniu obcej władzy, merkantylnej gildii lub ambitnego patrona, masz zamiar stworzyć nową formalną trasę handlową z jednym z wielkich domów handlowych.</p></div><div class=\"origin-story\" data-origin-story=\"deliverLastParcel\"><p><strong>Dostarczenie Ostatniej Parcel.</strong> Przed rozstaniem się z starym karawanem, zostały powierzone z paczki, która nie została dostarczona. Być może jego właściciel zmarł, cel zmienił ręce, lub to, co wewnątrz okazało się więcej kłopotów niż było warte. Nadal nosić go, owinięte i zapieczętowane, czekając na właściwą osobę... lub właściwej ceny. </p></div></section>"
         },
         "Cascilian": {
-            "name": "Kaskijczyk",
+            "name": "Kaskilijczyk",
             "description": "<p>@embed[JournalEntry.emberCultures000.JournalEntryPage.Ed7ttdIwKm95IdUG inline overview]</p>"
         },
         "Cindaric Initiate": {
             "name": "Adept z Cindaru",
-            "description": "<p>Mędrcy z Cindaru w Ordain słyną z tego, że wysyłają swoich członków w świat, by nauczali innych o Sercu Ember i jego cudownej, ożywczej energii. Być może jako dziecko w swojej ojczyźnie uczył cię wędrowny mędrzec i zawsze marzyłeś o odwiedzeniu samej świątyni w Cindaru, a może twoja rodzina pochodzi z Ordain i dzięki wychowaniu masz bliskie powiązania z mędrcami. Prawdopodobnie dobrze znasz idee religijne i głęboko wierzysz, że Serce Ember jest siłą dobra, nadającą wszystkim stworzeniom życie i cel.</p><p>Twoja wiara obdarzyła cię wiedzą o Sercu Ember, o energii Życiodajnej, która tchnie życie, a być może masz również silną więź z naturą oraz cyklami życia i śmierci.<br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Kindaryczne Mędrce z Ezerbejdżanu są dobrze znane z wysyłania swoich członków na świat, aby uczyć innych o Sercu Embera i jego cudownej, życiodajnej energii. Być może zostałeś nauczony przez wędrowną szałwię jako dziecko w swojej ojczyźnie i zawsze marzył o odwiedzeniu Świątyni Cindarin, lub być może twoja rodzina pochodzi z Ezerbejdżanu i ma bliski związek z mędrcami poprzez swoje wychowanie. Jesteś prawdopodobnie dobrze przemyślany w religijnych ideach i mocno wierzysz, że Serce Embera jest siłą dla dobra, nadając wszystkim stworzeniom życie i cel. </p><p>Twoja wiara obdarzyła cię wiedzą o Sercu Ember, o energii Życiodajnej, która tchnie życie, a być może masz również silną więź z naturą oraz cyklami życia i śmierci.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"journeyToTemple\"><p><strong>Podróż do Świątyni.</strong> Po raz pierwszy dowiedziałeś się o Sercu Embera od podróżującego Mędrca Cindarica, którego nauki rezonowały w tobie. W miesiącach od tego czasu, zachowałeś wiarę jak najlepiej można, studiując nikłe informacje, które dotarły do twojej ojczyzny i dzieląc się dobrodziejstwem Serca z tymi, którzy chcą słuchać. Teraz podróżujesz do Świątyni Cindarin, aby być oficjalnie rozpoznanym, potwierdzić swoje oddanie przed Mędrcami, i zrobić pierwszy krok w kierunku stania się mędrcem.</p></div><div class=\"origin-story\" data-origin-story=\"seekOutSanguinaries\"><p><strong>Poszukaj Krwawnicy.</strong> Od kiedy dowiedziałeś się o Krwawnicy - heretycki siostrzany porządek Mędrców Kindarycznych, mówiony w szemranych szeptach - głęboki niepokój osiedlił się w twoim sercu. To nie wydaje się właściwe dla braci i sióstr w wierze, aby pozostać nieporównywalne do świątyni Cindarin. Mędrcy nazywają ich kłamcami i bluźniercami, ale jesteś zdeterminowany, aby szukać ich i dowiedzieć się ich przekonań.</p></div><div class=\"origin-story\" data-origin-story=\"honorYourMentor\"><p><strong>Honor Twój Mentor.</strong> Podróżujący Mędrzec, który pierwszy nauczył cię o Sercu Embera jest martwy, a ich misja przeszła do Ciebie. Dopiero zaczął ekstrapolować przekonania porządku Cindaric, ale musisz skorzystać z każdej okazji, aby nauczyć innych o dobroci Serca Embera i Siła Życia, które łączy wszystkie żywe rzeczy razem. Wykonuj swój obowiązek, szerzyć wiarę, a może jeszcze okazać godne zaufania twój mentor umieszczony w tobie.</p></div></section>"
         },
         "Cleansing Flame": {
             "name": "Oczyszczający płomień",
@@ -148,7 +138,7 @@
             "name": "Sztuczny towarzysz",
             "description": "<p>Możesz poświęcić 1 godzinę na stworzenie niewielkiego @UUID[Actor.oLu6qs3AYUu8eitR] z naturalnego materiału pochodzącego z ziemi lub na niej rosnącego, na przykład z gliny, kamienia, drewna lub słomy. Sztuczny towarzysz to ożywiona konstrukcja, która staje się stworzeniem pod twoją kontrolą i przetrwa przez 8 godzin lub do momentu, gdy jego zdrowie lub morale spadną do 0. </p><p>Gdy Sztuczny Towarzysz jest ożywiony, możesz udzielać mu podstawowych instrukcji słownych, wydając proste polecenia, takie jak „przynieś klucz”, „stój na straży” lub „ułóż kilka książek w stos”. Jeśli nie wydasz żadnych poleceń, Sztuczny Towarzysz nie będzie robił nic poza obroną przed wrogimi stworzeniami, wykonując akcję Obrona, gdy tylko będzie to stosowne. Po otrzymaniu rozkazu Towarzysz będzie go wykonywał, dopóki zadanie nie zostanie wykonane lub nie zostaną wydane inne instrukcje.</p><p>W danym momencie możesz mieć aktywnego tylko jednego Sztucznego Towarzysza; stworzenie drugiego spowoduje natychmiastowe zaniknięcie magii, która ożywiła twojego poprzedniego Sztucznego Towarzysza.</p>",
             "actions": {
-                "Construct Companion": {
+                "constructedCompanion": {
                     "name": "Stworzenie towarzysza",
                     "description": "<p>Poświęcasz 1 godzinę na stworzenie Sztucznego Towarzysza, który wykonuje twoje podstawowe polecenia słowne.</p>"
                 }
@@ -160,12 +150,12 @@
         },
         "Cor'ak Lineage": {
             "name": "Rodowód Cor'ak",
-            "description": "<p>Twoja gruba i częściowo metaliczna skóra zapewnia naturalną ochronę przed uderzeniami. Gdy nie nosisz zbroi, zyskujesz premię do <strong>Pancerza</strong> równą wartości twojej cechy <strong>Wytrzymałości</strong>.</p>",
+            "description": "<p>Twoja gęsta i częściowo metaliczna skóra zapewnia naturalną ochronę przed uderzeniami. Podczas gdy jesteś bez pancernych, otrzymasz @Rule[defense.armor] bonus równy połowie swojego @Rule[ability.toughness] ocena umiejętności.</p>",
             "actions": {
-                "Crystalize Wounds": {
+                "crystalizeWounds": {
                     "name": "Krystalizacja ran",
+                    "description": "<p>Kiedy stajesz się @Condition[weakened] lub doznajesz uszkodzeń podczas @Condition[weakened], krystaliczny karapac tworzy się nad ciałem. Przez krótki okres czasu zyskujesz odporność na <strong>Bludgeoning</strong>, <strong>Piercing</strong> i <strong>Slashing</strong> uszkodzenia równe @Rule[ability.toughness] modyfikator. Ty również natychmiast zdobyć kwotę @Rule[resource.health] równe dwa razy <strong>Poziom</strong>.</p>",
                     "condition": "Zostajesz osłabiony lub otrzymujesz obrażenia, gdy jesteś osłabiony.",
-                    "description": "<p>Gdy znajdziesz się w stanie <strong>osłabienia</strong> lub otrzymasz obrażenia, będąc w stanie <strong>osłabienia</strong>, na twoim ciele tworzy się krystaliczna skorupa. Przez krótki czas zyskujesz odporność na obrażenia <strong>obuchowe</strong>, <strong>kłute</strong> i <strong>cięte</strong> równą twojemu modyfikatorowi <strong>wytrzymałości</strong>. Natychmiast zyskujesz również <strong>Punkty Zdrowia</strong> równe dwukrotności twojego <strong>Poziomu</strong>.</p>",
                     "effects": [
                         {
                             "name": "Krystalizacja ran"
@@ -178,29 +168,24 @@
             "name": "Dostrajanie Kory",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.5pD8lxiilJJXOgoa]{Cory}, Spustoszonego Księżyca, i jej filozoficznego ideału <strong>Pragmatyzmu</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Kwasu</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberCoraAttunem coraAftershock], która odrzuca atakującego, gdy skutecznie obronisz się przed atakiem wręcz.</p></li><li><p><strong>Ranga 3</strong>: Twoja obrona <strong>Blok</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Coryjską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Ziemi</strong>. Przy trafieniu krytycznym wszyscy zranieni wrogowie stają się @Condition[restrained] na 1 turę.</p></li> <li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberCoraAttunem coraGraviturgicCrush], która tworzy wir grawitacyjny przyciągający wrogów do środka.</p></li></ul>",
             "actions": {
-                "Aftershock": {
+                "coraAftershock": {
                     "name": "Wstrząs wtórny",
-                    "condition": "Pomyślnie odeprąłeś nadchodzące uderzenie wręcz dzięki pancerzowi lub blokowi.",
-                    "description": "<p>Odpowiadasz wstrząsającą falą uderzeniową, która odrzuca napastnika o 3 stopy do tyłu. Odległość odrzucenia podwaja się, jeśli cel znajduje się w stanie @Condition[restrained] lub @Condition[staggered].</p>"
+                    "description": "<p>Odpowiadasz wstrząsającą falą uderzeniową, która odrzuca napastnika o 3 stopy do tyłu. Odległość odrzucenia podwaja się, jeśli cel znajduje się w stanie @Condition[restrained] lub @Condition[staggered].</p>",
+                    "condition": "Pomyślnie odeprąłeś nadchodzące uderzenie wręcz dzięki pancerzowi lub blokowi."
                 },
-                "Graviturgic Crush": {
+                "coraGraviturgicCrush": {
                     "name": "Zmiażdżenie grawitacyjne",
-                    "description": "<p>Tworzysz wir grawitacyjny, który atakuje <strong>Wytrwałość</strong> wszystkich istot znajdujących się w jego zasięgu. Ci, którym nie powiedzie się, zostają wciągnięci do środka, otrzymują <strong>Wzmocnione</strong> <strong>Obuchowe</strong> obrażenia i otrzymują stan @Condition[staggered]. Ta akcja skaluje się z twoją najwyższą wartością <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Intelektu</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Zmiażdżenie grawitacyjne"
-                        }
-                    ]
+                    "description": "<p>Tworzysz wir grawitacyjny, który atakuje <strong>Wytrwałość</strong> wszystkich istot znajdujących się w jego zasięgu. Ci, którym nie powiedzie się, zostają wciągnięci do środka, otrzymują <strong>Wzmocnione</strong> <strong>Obuchowe</strong> obrażenia i otrzymują stan @Condition[staggered]. Ta akcja skaluje się z twoją najwyższą wartością <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Intelektu</strong>.</p>"
                 }
             }
         },
         "Cosmopolitan Fashionista": {
             "name": "Kosmopolityczny stylista",
-            "description": "<p>Spędziłeś trochę czasu we wspaniałym mieście Ordain i choć nie urodziłeś się tu, to przyzwyczaiłeś się już do jego tętniącego życiem, kosmopolitycznego klimatu i panujących tu trendów. Być może łatwiej przychodzi ci zbieranie informacji i masz doskonałą pamięć wzrokową, jeśli chodzi o otaczających cię ludzi. Masz nienaganny gust i potrafisz dostrzec najdrobniejsze szczegóły dotyczące danej osoby, po prostu obserwując ją przez chwilę. Być może chętnie angażujesz się w wydarzenia towarzyskie i wykorzystujesz zdobytą wiedzę na swoją korzyść.</p><p>Rozumiesz modę na tyle dobrze, że potrafisz odkryć osobiste szczegóły, po prostu analizując to, co ludzie mają na sobie. Być może masz talent do intryg, dyplomacji i nawiązywania kontaktów towarzyskich.</p>"
+            "description": "<p>Być może spędziłeś czas w wielkim mieście Restain, i choć nie może się tam urodzić, można aklimatyzować się do jego zgiełku, kosmopolityczne postawy i trendy. Możesz być w stanie zebrać informacje łatwiej i mieć wielką pamięć wizualną dla ludzi wokół ciebie. Twoje poczucie stylu jest nieskazitelne, i można rozpoznać szczegóły minute o osobie po prostu przez kilka chwil. Możesz być również chętny do zanurzenia się w wydarzeniach społecznych i korzystać z tego, czego się nauczyć do swojej korzyści. </p><p>Rozumiecie modę na tyle dobrze, by odkryć szczegóły osobiste, po prostu studiując co ludzie noszą. Być może macie talent do intryg, dyplomacji i tworzenia więzi społecznych. </p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"connectWithHouseSalva\"><p><strong>Connect Z House Salva.</strong> Spędziłeś czas za granicą studiując mody odległych ziem, i czekamy na powrót do Erendain, aby podzielić się swoimi odkryciami. House Salva zawsze twierdził, aby cenić nowe perspektywy; być może nadszedł czas, aby zaoferować swoje.</p></div><div class=\"origin-story\" data-origin-story=\"restoreYourReputation\"><p><strong>Przywrócenie Reputacji.</strong> Twoje imię oznaczało najgorętszą modę w Budapeszcie - na sezon. Tak szybko jak gwiazda wzrosła, przyćmił, i nagle zaproszenia partyjne przestały przybywać. Po krótkim, ale regenerujący urlop za granicą, czujesz się gotowy, aby wrócić, najlepiej w czymś, czego nikt inny nie widział wcześniej.</p></div><div class=\"origin-story\" data-origin-story=\"becomeHighSociety\"><p><strong>Zostań Wysokim Społeczeństwem.</strong> Twoja obowiązkowa frekwencja na łożu śmierci krewnego w odległym kraju, z radością dobiega końca. Jak pamięć (i zapach) podróży znika, oczekujesz, aby ponownie poznać się z wysokim społeczeństwem Etiopian: jego partie, jej mody, rywalizacji i jego wad.</p></div></section>"
         },
         "Crown Apothecary": {
-            "name": "Aptekarz z Korony",
-            "description": "<p>Spędziłeś czas, odwiedzając najlepszych alchemików z Ember w Koronie na południowej wyspie Vita'ri lub ucząc się od nich. Pobyt ten pozwolił ci pogłębić wiedzę na temat odczynników, naparów i esencji niezbędnych do tworzenia silnych eliksirów alchemicznych. Twoja wiedza w tej dziedzinie pozwala ci łatwiej rozpoznawać składniki alchemiczne i ich właściwości oraz rozumieć działanie substancji wytworzonych alchemicznie.</p><p>Alchemicy z Korony słyną z nasycania swoich dzieł energią żywiołów, co potęguje i wzmacnia ich moc. Sztuka ta wymaga znacznej wiedzy na temat żywiołów i ich możliwości. Dzięki doświadczeniom zdobytym w Koronie posiadasz niezwykłą wiedzę na temat żywiołów, ich różnych rodzajów i nieodłącznych atrybutów.</p>"
+            "name": "Aptekarz Korony",
+            "description": "<p>Spędziłeś czas odwiedzając lub ucząc się od najlepszych alchemików Ember w mieście Korony na wyspie Vita 'ri. Twój czas tam dał Ci głębszą wiedzę o odczynników, natchnienia i esencje potrzebne do tworzenia silnych alchemicznych eliksirów. Ta wiedza pomaga rozpoznać składniki alchemiczne i ich właściwości łatwiej, i zrozumieć skutki substancji alchemicznie tworzonych.</p><p>Alchemicy Korony są znani z podawania kreacji z energii elementarnej, wzmożając i wzmacniając ich moc. Sztuka ta wymaga znaczącej wiedzy o elementach i ich możliwościach. Jako produkt uboczny swoich doświadczeń w Koronie, masz niezwykłą wiedzę o elementach, ich typach i ich nieodłącznych atrybutach.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findCure\"><p><strong>Znajdź Cure.</strong> Ktoś, na kim ci zależy, cierpi z powodu choroby, że zwykła medycyna nie może leczyć, a nawet twoi alchemiczni tutorzy w Koronie wyczerpały swoje wysiłki w poszukiwaniu lekarstwa. Przybyłeś do tego regionu goniąc rzadkie składniki, nawet jeśli zbieranie ich wymaga negocjacji z potworami, rozwarstwienie chorych, lub testowanie swojej pracy na siebie pierwszy.</p></div><div class=\"origin-story\" data-origin-story=\"bottleStorm\"><p><strong>Butelka Burza.</strong> W Koronie, studiował pod alchemikami, którzy wierzyli, że siły elementarne mogą być pojmowane, badane i wykorzystywane dla śmiertelnego zysku. Woskowanie i marnowanie Księżyców Elementalnych dotykają każdego zakątka Ember. Masz zamiar udowodnić swoje teorie tutors w dziedzinie.</p></div><div class=\"origin-story\" data-origin-story=\"findMutagen\"><p><strong>Znajdź Mutagen.</strong> Raporty dotarły do Korony kabal podłych alchemików na Płaskowyż Arctus, którzy opracowali rumpowane \"mutagenne\" rozwiązanie, które skręca ciało i choruje umysł. Twoi przełożeni wysłali cię do śledzenia tego mutagenu, odzyskać próbkę i zniszczyć to, co pozostaje.</p></div></section>"
         },
         "Drakon": {
             "name": "Drakon",
@@ -208,13 +193,7 @@
         },
         "Drakon Lineage": {
             "name": "Rodowód Drakona",
-            "description": "<p>Jesteś niezwykle odporny na wpływ nekromancji i magii śmierci. Zaklęcia wykorzystujące <strong>Runę Śmierci</strong> mają <strong>+2 zguby</strong> do rzutów na trafienie w twoim przypadku.</p><p>Instynktownie znasz <strong>Runę Płomienia</strong> i potrafisz jej używać do rzucania podstawowych zaklęć.</p>",
-            "actions": {
-                "Drakonfire": {
-                    "name": "Ogień Drakona",
-                    "description": "<p>W chwilach wielkiego zagrożenia możesz wykorzystać tę moc, by wyrzucić płomień w kształcie stożka, spalając wszystkie stworzenia na swojej drodze. Wyrzucasz smoczy płomień w obszarze o kształcie stożka.</p><p>Ten <strong>morderczy</strong> atak skaluje się w oparciu o twoją <strong>wytrzymałość</strong> i atakuje <strong>refleks</strong> dotkniętych stworzeń. Ta akcja liczy się jako <strong>naturalna</strong> broń, w której posługiwaniu się Drakon jest co najmniej wyszkolony.</p>"
-                }
-            }
+            "description": "<p>Jesteś niezwykle odporny na wpływ Necromancy i magii śmierci. Zaklęcia przy użyciu @UUID[Compendium.crucible.talent.Item.runeDeath0000000]{Runa śmierci} mają <strong>+2 Banes</strong> do ich zaklęcie atak rolls przeciwko tobie.</p><p>Znasz unikalne <strong>Drakonfire</strong> przegięcie, które można dodać do zaklęć za pomocą @UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Runa płomienia}. Zaklęcie rozszerzone Drakonfire kosztuje +1 @Rule[resource.heroism] do odlewania i jest @Rule[action.deadly]. Wykorzystuje swój @Rule[ability.toughness] bonus zdolności, jeśli to jest lepsze niż jego zwykłe skalowanie, i ignoruje ilość każdego celu <strong>Fire</strong> odporność do @Rule[ability.toughness] wynik.</p>"
         },
         "Exceptional Taste": {
             "name": "Wyjątkowy smak",
@@ -232,49 +211,40 @@
             "name": "Rodowód Fej",
             "description": "<p>Odporność twoich przodków na <strong>obrażenia od ognia</strong> jest dodatkowo zwiększana przez <strong>poziom</strong> twojej postaci. Jeśli przebywasz pod wodą dłużej niż 6 sekund lub rozpoczynasz swoją turę pod wodą, musisz sprawdzić swoją determinację, wykonując akcję <strong>Niechęć do wody</strong>.</p>",
             "actions": {
-                "Extreme Metabolism": {
+                "extremeMetabolism": {
                     "name": "Ekstremalny metabolizm",
-                    "description": "<p>Uruchamiasz swój ognisty metabolizm, aby osiągnąć nadnaturalną prędkość.</p><ul><li><p>Twój <strong>bieg</strong> wzrasta o +2.</p></li><li><p>Otrzymujesz premię do <strong>Uniku</strong> równą połowie twojej <strong>Zręczności</strong>.</p></li><li><p>Otrzymujesz +1 zarówno do aktualnej, jak i maksymalnej <strong>Akcji</strong>.</p></li></ul>",
+                    "description": "<p>Uruchamiasz swój ognisty metabolizm, aby osiągnąć nadnaturalną prędkość.</p><ul><li><p>Twój <strong>bieg</strong> wzrasta o +2.</p></li><li><p>Zyskujesz bonus na @Rule[defense.dodge], równy połowie twojego @Rule[ability.dexterity].</p></li><li><p>Zyskujesz +1 zarówno na obecnym, jak i maksymalnym @Rule[resource.action].</p></li></ul>",
                     "effects": [
                         {
                             "name": "Ekstremalny metabolizm"
                         }
                     ]
                 },
-                "Water Aversion": {
+                "waterAversion": {
                     "name": "Niechęć do wody",
-                    "condition": "Zanurzony w wodzie przez ponad 6 sekund.",
-                    "description": "<p>W przypadku zanurzenia w wodzie na dłużej niż 6 sekund lub rozpoczęcia ruchu w stanie zanurzenia w wodzie musisz sprawdzić swoją determinację.</p><p><strong>ALPHA ONE</strong>: Ta akcja wymaga dalszego dopracowania.</p>"
+                    "description": "<p>W przypadku zanurzenia w wodzie na dłużej niż 6 sekund lub rozpoczęcia ruchu w stanie zanurzenia w wodzie musisz sprawdzić swoją determinację.</p><p><strong>ALPHA ONE</strong>: Ta akcja wymaga dalszego dopracowania.</p>",
+                    "condition": "Zanurzony w wodzie przez ponad 6 sekund."
                 }
             }
         },
         "Flameguard Militia": {
             "name": "Milicja Straży Płomienia",
-            "description": "<p>Walka z nieumarłymi, którzy napływają z ziem Moiran i atakują Ojczyznę Lumeków, ma wpływ na cały świat. Narody z całego świata wysyłają zdolnych wojowników i żołnierzy, by pomóc oblężonej Straży Płomienia. Być może nigdy nie brałeś udziału w walce, skupiając się zamiast tego na organizowaniu obrony i szkoleniu. Prawdopodobnie jednak stawiałeś opór niekończącym się hordom nieumarłych na linii frontu, trzymając pochodnię w jednej ręce, a tarczę w drugiej.</p><p>Posiadasz pewną wiedzę na temat różnych rodzajów nieumarłych, ich słabości oraz ogólną umiejętność sprawnego poruszania się w walce. Ze względu na kontakt z nieśmiertelnością prawdopodobnie masz również bardzo ograniczoną świadomość istnienia Otchłani.</p>"
+            "description": "<p>Walka z nieumarłymi wylewającymi się z ziem Moiran i atakującymi Homelandy Lumek wpływa na cały świat. Narody na całym świecie wysyłają zdolnych bojowników i żołnierzy, aby pomóc w pomocy Beleagued Straż Płomienia. Być może nigdy nie widziałeś walki, zamiast koncentrować się na organizowaniu obrony i szkolenia. Jest jednak prawdopodobne, że stanąłeś na ziemi przed niekończącymi się hordami nieumarłych na frontowych liniach z pochodnią w jednej ręce i tarczą w drugiej.</p><p>Znasz niektóre z różnych rodzajów Nieumarłych, ich słabości, i ogólnie możesz dobrze się zachowywać w walce. Ze względu na swoje narażenie na nieumarłych, prawdopodobnie również mają bardzo ograniczoną świadomość Całunu.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"carryFire\"><p><strong>Przenieść ogień.</strong> Od opuszczenia Straż Płomienia, uczyniłeś to swoją misją, aby nieść Lumé oczyszczający ogień do odległych ziem i zaszczepić go w sercach zwykłych ludzi. Po niepokojących doniesieniach o rosnących odcieniach, Twoje podróże teraz zabrać cię do ziemi, której ludzie mają mało pojęcia o nieumarłych. Twoim obowiązkiem jest uczyć ich.</p></div><div class=\"origin-story\" data-origin-story=\"bringSteelHome\"><p><strong>Przyprowadź Stal Home.</strong> Broń wykonana ze stali Lumarin została stracona poza Domami Lumarina, przeniesiona przez uciekającego żołnierza, zabranego ze szczątków pola bitwy, lub sprzedana przez kogoś, kto nie rozumiał wartości tego, co mieli. Lumek, taka broń nie jest tylko cenna; prochy wiernych zmarłych są składane w stal, tak, że może ona nosić ich wspomnienia w przyszłości. Szukacie jej, aby zwrócić ją do domu lub wykorzystać ją do zamierzonego celu.</p></div><div class=\"origin-story\" data-origin-story=\"findDeserter\"><p><strong>Znajdź Deserter.</strong> Zostałeś przydzielony do odległej placówki z grupą surowych rekrutów. Kiedy nieumarli sondowali obronę placówki, jeden z rekrutów złamał szeregi i uciekł, pozostawiając innych na śmierć i ciężko ranny. Gdy prochy z upadłych zarzutów ostygły, przysiągłeś znaleźć dezertera. Plotki umieszczają je gdzieś daleko od Lumarin Homelands, gdzie wzięli nową tożsamość.</p></div></section>"
         },
         "Heart Attunement": {
             "name": "Dostrajanie Serca",
-            "description": "<p>Twoja dusza rezonuje z energią Siły Życiowej @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.0anKTKgOav9sXox1]{Serca Ember} i jego filozoficznym ideałem <strong>Witalizmu</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Zepsucia</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberHeartAttune heartHallow], która oznacza Nieumarłych i Przybyszów jako cele promienistej odpłaty.</p></li><li><p><strong>Ranga 3</strong>: Twoje maksymalne <strong>Zdrowie</strong> zwiększa się na każdym poziomie o 2 za każdą rangę dostrojenia powyżej 2 (+2 na Randze 3, +4 na Randze 4, +6 na Randze 5).</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Emberową</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Życia</strong>. Runa Życia zadaje wrogom obrażenia <strong>Promieniste</strong>, jednocześnie nadal zapewniając odnowę sojusznikom.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberHeartAttune heartSparkOfEmber], która może wskrzesić niedawno zmarłych albo wygnać Nieumarłych promienistym osądem.</p></li></ul>",
+            "description": "<p>Twoja dusza rezonuje z energią Siły Życiowej @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.0anKTKgOav9sXox1]{Serce Ember} i jego filozoficznym ideałem <strong>Witalizmu</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Zepsucia</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberHeartAttune heartHallow], która oznacza Nieumarłych i Przybyszów jako cele promienistej odpłaty.</p></li><li><p><strong>Ranga 3</strong>: Twoje maksymalne <strong>Zdrowie</strong> zwiększa się na każdym poziomie o 2 za każdą rangę dostrojenia powyżej 2 (+2 na Randze 3, +4 na Randze 4, +6 na Randze 5).</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Emberową</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Życia</strong>. Runa Życia zadaje wrogom obrażenia <strong>Promieniste</strong>, jednocześnie nadal zapewniając odnowę sojusznikom.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberHeartAttune heartSparkOfEmber], która może wskrzesić niedawno zmarłych albo wygnać Nieumarłych promienistym osądem.</p></li></ul>",
             "actions": {
-                "Hallow": {
+                "heartHallow": {
                     "name": "Uświęcenie",
-                    "condition": "Udało ci się trafić nieumarłego lub istotę z innego wymiaru uderzeniem lub zaklęciem.",
                     "description": "<p>Na dotkniętym stworzeniu pozostawiasz ślad siły życiowej Ember, powodując, że przez 1 rundę znajduje się ono w stanie @Condition[exposed].</p>",
-                    "effects": [
-                        {
-                            "name": "Uświęcenie"
-                        }
-                    ]
+                    "condition": "Udało ci się trafić nieumarłego lub istotę z innego wymiaru uderzeniem lub zaklęciem."
                 },
-                "Spark of Ember": {
+                "heartSparkOfEmber": {
                     "name": "Iskra żaru",
                     "description": "<p>Dotykasz istoty, która niedawno zginęła lub jest nieumarłą. Cel, który znajduje się w stanie @Condition[dead] i zginął w ciągu ostatnich 24 godzin, ożywa, odzyskując pełne zdrowie zarówno w zakresie <strong>Ran</strong>, jak i <strong>Zdrowia</strong>. Jeśli użyjesz tej zdolności przeciwko nieumarłemu, wykonujesz atak <strong>Morderczy</strong>, który zyskuje +6 <strong>Korzyści</strong> przeciwko jego <strong>Wytrzymałości</strong>, zadając <strong>promieniujące</strong> obrażenia.</p>"
                 }
             }
-        },
-        "Hot Tempered": {
-            "name": "Wybuchowy",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
         },
         "Hulg'run": {
             "name": "Hulg'run",
@@ -282,11 +252,11 @@
         },
         "Hulg'run Lineage": {
             "name": "Rodowód Hulg'run",
-            "description": "<p>Jesteś odporny na stan <strong>Zasypiania</strong>. </p><p>Podczas <strong>Odpoczynku</strong> możesz połączyć się z esencją Ember. Jeśli odpoczywasz na twardym podłożu, nie potrzebujesz snu i możesz pozostać przytomny. Aby czerpać korzyści z odpoczynku, nie możesz wykonywać żadnych forsownych czynności.</p>",
+            "description": "<p>Jesteś odporny na @Condition[asleep].</p><p>Możesz połączyć się z esencją Ember, gdy @Rule[actions.rest]. Jeśli odpoczywasz na solidnej ziemi, nie potrzebujesz snu i może pozostać świadomy. Możesz nie angażować się w żadną intensywną aktywność w celu uzyskania korzyści z reszty.</p>",
             "actions": {
-                "Living Stone": {
+                "livingStone": {
                     "name": "Żywy Kamień",
-                    "description": "<p>Twoja postać ulega chwilowemu zwapnieniu, co zapewnia zwiększoną ochronę przed ciosami fizycznymi.</p><ul><li><p>Zyskujesz odporność na obrażenia <strong>obuchowe</strong>, <strong>kłute</strong> i <strong>cięte</strong> równą twojemu <strong>poziomowi + 1</strong>.</p></li><li><p>Twój <strong>bieg</strong> zmniejsza się o -2. </p></li><li><p>Jesteś odporny na stan <strong>Przewrócony</strong> i nie można cię przemieścić wbrew twojej woli.</p></li></ul>",
+                    "description": "<p>Twoja postać ulega chwilowemu zwapnieniu, co zapewnia zwiększoną ochronę przed ciosami fizycznymi.</p><ul><li><p>Zyskujesz odporność na obrażenia <strong>obuchowe</strong>, <strong>kłute</strong> i <strong>cięte</strong> równą twojemu <strong>poziomowi + 1</strong>.</p></li><li><p>Twój <strong>bieg</strong> zmniejsza się o -2.</p></li><li><p>Jesteś odporny na @Condition[prone] i nie może być mimowolnie przeniesiony.</p></li></ul>",
                     "effects": [
                         {
                             "name": "Żywy Kamień"
@@ -301,30 +271,47 @@
         },
         "Human Lineage": {
             "name": "Rodowód Człowieka",
-            "description": "<p>Kiedy wykonujesz <strong>Reakcję</strong>, która wiąże się z kosztem <strong>Skupienia</strong>, otrzymujesz <strong>+1 korzyści</strong> przy każdym powiązanym rzucie.</p>",
+            "description": "<p>Gdy wykonujesz @Rule[action.reaction], która kosztuje @Rule[resource.focus], otrzymujesz <strong>+1 dobrodziejstwa</strong> do każdego rzutu związanego z tą akcją.</p>",
             "actions": {
-                "Ember Blaze": {
+                "emberBlaze": {
                     "name": "Płomień Ember",
-                    "condition": "Zostajesz osłabiony lub otrzymujesz obrażenia, gdy jesteś osłabiony.",
-                    "description": "<p>Gdy znajdziesz się w stanie <strong>osłabienia</strong> lub otrzymasz obrażenia, będąc w stanie <strong>osłabienia</strong>, możesz aktywować przypływ niezwykłej adrenaliny zwany Płomieniem. Natychmiast uzupełniasz swoje zasoby <strong>akcji</strong> i <strong>skupienia</strong> do maksymalnej wartości.</p>"
+                    "description": "<p>Gdy otrzymasz stan @Condition[weakened] lub doznasz obrażeń w stanie @Condition[weakened], możesz wywołać nagły przypływ adrenaliny zwany Płomieniem. Natychmiast odnawiasz zasoby @Rule[resource.action] i @Rule[resource.focus] do pełna.</p>",
+                    "condition": "Zostajesz osłabiony lub otrzymujesz obrażenia, gdy jesteś osłabiony."
                 }
             }
         },
         "Impassioned Revelry": {
             "name": "Pasjonująca zabawa",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Lumek żyje w cieniu nadchodzącej zagłady, i spotykają się z nią z piosenką. Podczas @Rule[actions.rest] można prowadzić swoją imprezę w @Action[Compendium.ember.crucible-character.Item.emberImpassioned impassionedRevelry].</p>",
+            "actions": {
+                "impassionedRevelry": {
+                    "name": "Hulanka",
+                    "description": "<p>Spędzasz dwie godziny prowadząc swoją imprezę w muzyce, tańcu i buntowniczej uroczystości, przedłużając swój wypoczynek o 2 godzin. Przez następne 24 godziny, każdy członek swojej drużyny zmniejsza swoje @Rule[defense.wounds] i @Rule[defense.madness] progi o 1.</p>",
+                    "effects": [
+                        {
+                            "name": "Hulanka"
+                        }
+                    ]
+                }
+            }
         },
         "Imperial Ambition": {
             "name": "Imperialne ambicje",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Jesteś nieustępliwy w dążeniu do postępu, i wiesz, jak pracować na sojuszników i przeciwników zarówno do osiągnięcia swoich celów. Podczas @Rule[actions.rest] można wykreślić swój @Action[Compendium.ember.crucible-character.Item.emberImperialAmb imperialAmbition] w kierunku określonego charakteru.</p>",
+            "actions": {
+                "imperialAmbition": {
+                    "name": "Imperialne ambicje",
+                    "description": "<p>Rozważasz, jak najlepiej kołysać specyficzną postać wiesz. Raz w ciągu najbliższych 24 godzin, można uzyskać @Rule[dice.boon]{+3 Korzyści} na jeden @Rule[skill.deception], @Rule[skill.diplomacy] lub @Rule[skill.intimidation] czek wykonany przeciwko tej postaci.</p>"
+                }
+            }
         },
         "Imperial Conscript": {
             "name": "Żołnierz cesarski",
-            "description": "<p>Wizyta lub pobyt w Imperium Tayan może być niebezpieczny, ponieważ władze tego kraju nie zwracają uwagi na pochodzenie swoich poborowych. Być może zostałeś przymusowo wcielony do wojska lub odbyłeś szkolenie wojskowe, po czym uciekłeś i jako dezerter przepłynąłeś ocean, a może zostałeś ranny i zwolniony ze służby po zaciętej bitwie. Posiadasz całą podstawową wiedzę rekruta lub żołnierza: wiesz, jak posługiwać się bronią, opracowywać strategie i przetrwać okropności pola bitwy. Być może masz również ograniczoną wiedzę na temat smoków, wynikającą z krótkich spotkań z jednym lub kilkoma tajanowskimi jeźdźcami smoków, takimi jak sama Cesarzowa lub jeden z nielicznych Rycerzy Kirargy, którym udało się nawiązać więź ze smokiem. </p><p>Posiadasz głęboką wiedzę na temat sztuki wojennej, potrafisz szybko rozpoznać problemy logistyczne i organizacyjne oraz opracowywać strategie i plany na różne sytuacje. Ponadto masz pewną wiedzę na temat smoków i znasz różne ich rodzaje oraz cechy charakterystyczne.</p>"
+            "description": "<p>Wizyta lub mieszkanie w Imperium Tayan może być niebezpieczne, ponieważ troszczą się o to, skąd pochodzą ich poborcy. Być może został pan przymusowo powołany do służby lub spędził czas na szkoleniu z wojskiem tylko po to, aby uciec i przekroczyć oceany jako dezerter, lub być może został pan ranny i zwolniony z służby po intensywnej bitwie. Posiadasz podstawową wiedzę o poborowym lub żołnierzu: jak posługiwać się bronią, strategicznie i przetrwać horror pola bitwy. Możesz również mieć ograniczoną wiedzę o Smokach z krótkich spotkań z jednym lub więcej Tayan Dragon jeźdźców, takich jak Cesarzowa sama lub jeden z innych rzadkich Knights Kirargy, którzy związali się z jednym.</p><p>Masz głęboką wiedzę na temat wojny, można szybko rozpoznać problemy logistyczne i organizacyjne, i można strategizować i planować w różnych sytuacjach. Wiesz również trochę o smoki i są świadomi różnych typów i ich cech.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"fleeDirectorate\"><p><strong>Ucieczka Dyrektoriatu.</strong> Zostałeś oznaczony jako zdrajca Imperium. Być może opuściłeś niezwyciężoną bitwę lub publicznie wyraził krytyczną opinię Cesarzowej. Niezależnie od powodu, byłeś zmuszony do ucieczki przez morze, a teraz znaleźć się daleko od domu, mając nadzieję na zbudowanie nowego życia. Musisz jednak zachować czujność; Agenci Dyrektoriatu mają długi zasięg, a nawet dłuższe wspomnienia.</p></div><div class=\"origin-story\" data-origin-story=\"breakMachine\"><p><strong>Zniszcz maszynę.</strong> Zostałeś siłą wciągnięty w wojnę, której nie wybrałeś, a w trakcie służby byłeś świadkiem setek żyć karmionych do maszyny wojennej Imperium. Chociaż cudownie przeżyłeś, jesteś nawiedzony przez twarze tych, którzy nie. Starasz się szerzyć niezgodę przeciwko Imperium Tajańskiego i zakłócać ich plany tam, gdzie to możliwe; nikt nie powinien być zmuszony do cierpienia, jak ty.</p></div><div class=\"origin-story\" data-origin-story=\"chasingDragons\"><p><strong>Goniąc Smoki.</strong> Raz, na polu bitwy zakrztuszony krwią i pary Aetyrycznej, myślałeś, że jesteś pewien, aby spełnić swój koniec - dopóki jeździec smoka przeszedł nad głową i oczyścił linię z powietrzem ognia. Czy to była Cesarzowa sama lub jeden z jej rycerzy Kirargy, nie można zapomnieć straszliwy majestat widziałeś. Śledzisz pogłoski o smokach: starożytne szczątki, spalone dowody ich odejścia, a nawet żywe stworzenie, aby dowiedzieć się więcej o nich i zapisać wiedzę dla innych.</p></div></section>"
         },
         "Intrepid Sailor": {
             "name": "Nieustraszony żeglarz",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Wychowany na sztorm-wracked wybrzeża, można poruszać się przez squall i mgły, jak na pewno na pokładzie wrzosowiska. Podczas gdy jesteś narażony na deszcz lub mgła cięższa niż mżawka lub mgła, lub do gale, ataki na ciebie cierpi @Rule[dice.bane]{+1 Zguba}, lub @Rule[dice.bane]{+2 Zguby} w burzy, burzy, gęstej mgły lub squall. Ochraniacz z nieba zaprzecza tej korzyści.</p>"
         },
         "Kelmezian": {
             "name": "Kelmezianin",
@@ -340,11 +327,11 @@
         },
         "Keth Lineage": {
             "name": "Rodowód Keth",
-            "description": "<p>Czerpiesz radość z nieprzewidywalności i masz talent do przekształcania niekorzystnych sytuacji w korzystne.</p><ul><li><p>Jeśli nie uda ci się wykonać akcji <strong>Umiejętności</strong>, twoja następna akcja zyskuje korzyść w postaci <strong>+1 Korzyści</strong>do początku twojej następnej <strong>Tury</strong>.</p></li><li><p>Jeśli nie trafisz podczas akcji <strong>Ataku</strong>, twoja następna akcja zyskuje <strong>+1 Korzyści</strong> do początku twojej następnej <strong>Tury</strong>.</p></li></ul>",
+            "description": "<p>Czerpiesz radość z nieprzewidywalności i masz talent do przekształcania niekorzystnych sytuacji w korzystne.</p><ul><li><p>Jeśli nie używasz <strong>Umiejętności</strong> działania, Twoja następna akcja zyskuje korzyść <strong>+1 Boon</strong> do rozpoczęcia następnego <strong>Turn</strong>.</p></li><li><p>Jeśli nie trafisz podczas akcji <strong>Ataku</strong>, twoja następna akcja zyskuje <strong>+1 Korzyści</strong> do początku twojej następnej <strong>Tury</strong>.</p></li></ul>",
             "actions": {
-                "Sudden Bite": {
+                "suddenBite": {
                     "name": "Nagłe ugryzienie",
-                    "description": "<p>W wyjątkowych lub desperackich sytuacjach możesz wykonać zaciekły atak swoimi ostrymi zębami. Zgrzytasz zębami, wysuwając szczękę pełną ostrych zębów, i wykonujesz <strong>Naturalny</strong> atak bronią o właściwości <strong>Morderczy</strong>, który zadaje <strong>Obrażenia kłute</strong>.</p>"
+                    "description": "<p>W nadzwyczajnych lub desperackich okolicznościach, można dokonać okrutnego ataku ostrymi zębami. Gniazdo złośliwie z rozszerzoną szczęki ostrych zębów, co @Rule[action.natural] atak broni z @Rule[action.deadly] nieruchomości, która zajmuje <strong>Piercing</strong> uszkodzenia.</p>"
                 }
             }
         },
@@ -354,9 +341,9 @@
         },
         "Kiska Lineage": {
             "name": "Rodowód Kiski",
-            "description": "<p>Z łatwością wtapiasz się w ciemność. Stojąc w słabym świetle lub w ciemności, zyskujesz <strong>+2 korzyści</strong> do każdego użycia umiejętności <strong>Skradania</strong>.</p><p>Instynktownie znasz <strong>Runę Iluzji</strong> i możesz jej używać do rzucania zaklęć.</p>",
+            "description": "<p>Wtapiasz się bez wysiłku w ciemność. Podczas gdy stoisz w ciemnościach lub ciemnościach, otrzymujesz <strong>+2 Boons</strong> do @Rule[skill.stealth] czeki, w tym te wykonane do @UUID[Compendium.crucible.talent.Item.hide000000000000]{Ukrycie} lub @UUID[Compendium.crucible.talent.Item.sneak00000000000]{Przekradanie}.</p>",
             "actions": {
-                "Nimble Leap": {
+                "nimbleLeap": {
                     "name": "Zwinny skok",
                     "description": "<p>Wykorzystujesz ograniczony zapas energii, by wykonać spektakularny skok. Możesz natychmiast <strong>Skoczyć</strong> na odległość do trzech razy większą od twojego <strong>Biegu</strong>. Ruch ten jest tak gwałtowny, że nie daje przeciwnikom szansy na <strong>wycofanie się</strong>.</p>"
                 }
@@ -372,11 +359,11 @@
         },
         "Kivahr Lineage": {
             "name": "Rodowód Kivahr",
-            "description": "<p>Twoje ciało wzmacnia się dzięki dziedzictwu gigantów. Twój umysł i ciało działają w harmonii, pomagając ci rozwiązywać problemy i wytrzymywać fizyczne obciążenia.</p><p>Otrzymujesz premię do obrony <strong>Wytrzymałości</strong> i <strong>Woli</strong> równą twojej <strong>Poziomowi</strong> podzielonemu przez 4.</p>",
+            "description": "<p>Twoje ciało wzmacnia się dzięki dziedzictwu gigantów. Twój umysł i ciało działają w harmonii, pomagając ci rozwiązywać problemy i wytrzymywać fizyczne obciążenia. </p><p>Zyskujesz bonus do swoich @Rule[defense.fortitude] i @Rule[defense.willpower] obrony równa <strong>Poziom</strong> podzielone przez 4.</p>",
             "actions": {
-                "Regulated Rhythm": {
+                "regulatedRhythm": {
                     "name": "Rytm regulowany",
-                    "description": "<p>Wykorzystujesz swoją nadprzyrodzoną zdolność, by zharmonizować umysł i ciało. Wchodzisz w stan podobny do transu, który zapewnia następujące korzyści na początku twojej <strong>Tury</strong>.</p><ul><li><p>Zyskujesz +1 do <strong>Skupienia</strong>.</p></li><li><p>Jeśli twoja Morale jest wyższa niż twoje Zdrowie, przenosisz wartość równą twojej <strong>Prezencji</strong>, zmniejszając <strong>Morale</strong> i zyskując <strong>Zdrowie</strong>.</p></li><li><p>Jeśli twoje Zdrowie jest wyższe niż twoja Morale, przenosisz do <strong>Wytrzymałości</strong>wartość cechy, zmniejszając <strong>Zdrowie</strong> i zyskując <strong>Morale</strong>.</p></li></ul><p>Te przeniesienia nie spowodują, że jakakolwiek wartość przekroczy swoją maksymalną wartość.</p>",
+                    "description": "<p>Wykorzystujesz swoją nadprzyrodzoną zdolność, by zharmonizować umysł i ciało. Wchodzisz w stan podobny do transu, który zapewnia następujące korzyści na początku twojej <strong>Tury</strong>.</p><ul><li><p>Zyskujesz +1 @Rule[resource.focus].</p></li><li><p>Jeśli morale jest wyższe niż zdrowie, można przenieść się do @Rule[ability.presence] wynik umiejętności redukując @Rule[resource.morale] i zyskując @Rule[resource.health].</p></li><li><p>Jeśli Twoje zdrowie jest wyższe niż morale, można przenieść się do @Rule[ability.toughness] wynik umiejętności, redukując @Rule[resource.health] i zyskując @Rule[resource.morale].</p></li></ul><p>Te przeniesienia nie spowodują, że jakakolwiek wartość przekroczy swoją maksymalną wartość.</p>",
                     "effects": [
                         {
                             "name": "Rytm regulowany"
@@ -387,7 +374,7 @@
         },
         "Lightsworn": {
             "name": "Światłoprzysiężony",
-            "description": "<p>Od dzieciństwa promienne światło Luxarum wypełniało twoją duszę wspaniałymi pieśniami i być może przysiągłeś sobie, że odkryjesz jego tajemnice. Być może spotkałeś nawet jedną z lśniących istot znanych jako Tyraphem z Luxarum podczas rzadkiego, ale oślepiającego wydarzenia, które wprawiło cię w zachwyt i skłoniło do przysięgi, że będziesz im bezpośrednio służył. Po śmierci w tym śmiertelnym świecie, po spełnieniu pragnień swojego pana lub pani albo po zgłębieniu wiedzy o świetle, masz absolutną pewność, że zostaniesz nagrodzony wiecznym życiem w Złotej Krainie w niebie.</p><p>Masz ograniczoną wiedzę na temat Wewnętrznej Krainy Luxarum, rządzących nią Tyraphemów i ich sług, niebiańskich istot. Wiedza ta może być zniekształcona przez twoje własne postrzeganie lub gorliwość i może różnić się od prawdy, którą odkryjesz w świecie.</p>"
+            "description": "<p>Świecące odległe światło Luxarum wypełniło twoją duszę chwalebnymi piosenkami, odkąd byłaś dzieckiem, i przysięgałeś odkryć jego sekrety. Wierzysz, że nawet spotkałeś jedną z lśniących istot znanych jako Tyraphem z Luxarum w rzadkim, ale oślepiającym zdarzeniu, które pozostawiło cię w niesławie, i przysięgałeś im służyć. Po śmierci w tym śmiertelnym królestwie, po służeniu pragnieniom swojego mistrza lub kochanki, lub ucząc się więcej o światłości, wiesz z absolutną pewnością, że zostaniesz nagrodzony życiem wiecznym w Golden Realm powyżej.</p><p>Masz ograniczoną wiedzę na temat Wewnętrznego Królestwa Luxarum, Tyraphem, który rządzi nim, i ich sług, celebrytów. Ta wiedza może być wypaczona przez własne postrzeganie lub gorliwość i może różnić się od prawdy, którą znajdziesz na świecie.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findFallenLight\"><p><strong>Znajdź Upadłe Światło.</strong> Fragment złotego światła spadł na świat powierzchni, lub tak twoje marzenia nalegają. Fragment ten może być relikt, zraniony niebiański stworzenie, miejsce dotknięte światłem Luxarum, lub próba wiary postawiona przed tobą przez moce poza twoim zrozumieniem. Cokolwiek to jest, podążasz za jego błyskotliwością do tej pory, i nie wrócisz, dopóki nie znajdziesz go.</p></div><div class=\"origin-story\" data-origin-story=\"overwhelmingRadiance\"><p><strong>Przytłaczające Promieniowanie.</strong> Twoja interakcja z promiennym Tyraphem pozostawiła cię oddanego i fanatycznego, aby rozprzestrzenić światło na każdy zakątek świata. Ty nawet brzydzisz się najsłabszym błyskiem zła i trzymaj się sztywnej, nieustępliwej filozofii: tylko ci, którzy są naprawdę dobrzy zasługują na życie. Teraz szukasz możliwości, aby udowodnić się godnym Złotego Królestwa i skonfrontować się z wszystkimi, którzy sprzeciwiają się chwalebne światło Luxarum.</p></div><div class=\"origin-story\" data-origin-story=\"confrontShroud\"><p><strong>Confront Całun.</strong> Ty widziałeś korupcję prawdziwej ciemności i są dalece świadomi horrorów czai się za Weave. Pomimo tego niejasne zrozumienie, masz wzmocnione swój umysł z pomocą światła, i sprzeciwiasz się szaleństwu z każdym włóknem swojej istoty. Starasz się zniszczyć całą wiedzę Całunu, w każdej książce, ruiny, lub w tych już uszkodzonych przez jego wpływ. Musisz zniszczyć potwory lub stworzenia eldritch horror napotkać z promieniującym ogniem.</p></div></section>"
         },
         "Lumek": {
             "name": "Lumekczyk",
@@ -395,7 +382,7 @@
         },
         "Lunar Empath": {
             "name": "Księżycowy empata",
-            "description": "<p>Jesteś głęboko związany z otaczającymi cię ludźmi i potrafisz wyczuć nastrój lub emocje danej osoby już na pierwszy rzut oka. Masz tak niezwykłą umiejętność odczytywania ludzi, że niektórzy uważają, iż potrafisz odgadnąć ich najskrytsze myśli. Być może wykorzystałeś swoje zdolności, by stać się kimś w rodzaju lokalnego mistyka, na przykład wróżąc z dłoni lub kart.</p><p>Rozumiesz innych śmiertelników z empatią, potrafisz postawić się bezpośrednio w sytuacji innych ludzi i spojrzeć ich oczami. Posiadasz również pewną wiedzę na temat księżyców żywiołów oraz wpływu ich cykli i orbit na świat na powierzchni.</p>"
+            "description": "<p>Jesteś głęboko połączony z ludźmi wokół ciebie i można wyczuć nastrój lub emocje osoby z zaledwie spojrzeniem. Masz tak niezwykłą zdolność do czytania ludzi, że niektórzy wierzą, że można przeczytać ich najbardziej innermost myśli. Możesz również użyć swoje umiejętności, aby stać się podobny do lokalnego mistyku, być może czytania palm lub talii kart, aby powiedzieć ludziom los.</p><p>Rozumiesz innych śmiertelników z empatią, potrafisz postawić się bezpośrednio w sytuacji innych ludzi i spojrzeć ich oczami. Posiadasz również pewną wiedzę na temat księżyców żywiołów oraz wpływu ich cykli i orbit na świat na powierzchni.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findSilentMind\"><p><strong>Znajdź Cichy Umysł.</strong> Większość ludzi są łatwe do odczytania, ale ktoś, kogo spotkałeś był inny: ich emocje były nieobecne, ukryte za pustą pustką w twoim umyśle, że nigdy nie zapomniałaś. Poszedłeś na drogę, aby znaleźć je ponownie, i dowiedzieć się, czy ich stan jest coś do zrozumienia... lub bać.</p></div><div class=\"origin-story\" data-origin-story=\"sootheLands\"><p><strong>Soothe Lands.</strong> Świat powierzchni jest krajem napiętych emocji, głębokie rany, i stare smutki, że jego społeczności nigdy nie nauczyły się uśpić. Czujesz te obciążenia, jakby były własne, i wierzyć, że dar może pomóc ludziom poruszać się po brzegu i przepływu strachu i gniewu, że Księżyce Elemental tak często ciągnąć na powierzchnię. Jesteś ciągnięty do obszarów elementarnych i lodestones władzy, próbując je uciszyć i przywrócić je do pokoju.</p></div><div class=\"origin-story\" data-origin-story=\"lonelyPilgrimage\"><p><strong>Samotna Pielgrzymka.</strong> Twój umysł zawsze czuł się inny niż tych wokół Ciebie, i choć rozpaczliwie szukać połączenia, nie można pomóc, ale nieść obciążenia tych, którzy blisko Ciebie. Szukałeś świętego miejsca przez jakiś czas, miejsce, gdzie można wykonać Ryt odbicia bladego, zanurzony w niezakłóconej czcionki energii księżycowej, aby oczyścić nagromadzone emocjonalne detritus.</p></div></section>"
         },
         "Lunar Tattoos": {
             "name": "Tatuaże księżycowe",
@@ -405,17 +392,12 @@
             "name": "Dostrajanie Luksarum",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.pPU6VZV7WFubtcSR]{Luxarum}, Krainy Niekończącej się Wojny, i jej filozoficznego ideału <strong>Ambicji</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia <strong>Promieniste</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberLuxarumAttu luxarumEternalVengeance], która napełnia cię prawym zapałem, gdy otrzymasz trafienie krytyczne.</p></li><li><p><strong>Ranga 3</strong>: Twoja obrona <strong>Wytrwałości</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Luksarańską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Iluminacji</strong>. Każdy trafiony wróg zostaje rozświetlony i staje się @Condition[exposed] na 1 turę.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberLuxarumAttu luxarumTyraphicCrusade], która wyrzuca cię w niebo, aby wyzwolić promienisty wybuch i zwrócić akcje za każdy cel, który otrzyma obrażenia.</p></li> </ul>",
             "actions": {
-                "Eternal Vengeance": {
+                "luxarumEternalVengeance": {
                     "name": "Wieczna zemsta",
-                    "condition": "Uderzenie lub zaklęcie skierowane przeciwko tobie kończy się trafieniem krytycznym.",
                     "description": "<p>Gdy otrzymasz trafienie krytyczne w wyniku uderzenia lub zaklęcia, ogarnia cię słuszny zapał i zyskujesz stan @Condition[hastened] do końca swojej następnej tury.</p>",
-                    "effects": [
-                        {
-                            "name": "Wieczna zemsta"
-                        }
-                    ]
+                    "condition": "Uderzenie lub zaklęcie skierowane przeciwko tobie kończy się trafieniem krytycznym."
                 },
-                "Tyraphic Crusade": {
+                "luxarumTyraphicCrusade": {
                     "name": "Tyraficzna krucjata",
                     "description": "<p>Wyskakujesz w powietrze i lądujesz w widocznym miejscu w promieniu 120 stóp. Wszystkie istoty znajdujące się w obszarze o promieniu 10 stóp stają w obliczu <strong>wzmocnionego</strong> ataku na ich <strong>Refleks</strong>, zadającego <strong>promieniste</strong> obrażenia. Zyskujesz <strong>+1 akcję</strong> za każdy cel, który poniósł obrażenia. Cele, które otrzymały obrażenia i były już w stanie @Condition[exposed], przechodzą w stan @Condition[stunned] na 1 rundę. Ta akcja skaluje się z twoją najwyższą cechą spośród <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Zręczności</strong>.</p>"
                 }
@@ -425,12 +407,12 @@
             "name": "Dostrajanie Mayis",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.RkdBtFQk7STvMbV2]{Mayis}, Burzowego Księżyca, i jego filozoficznego ideału <strong>Cierpliwości</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Zimna</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberMayisAttune mayisRestorativeRedirection], która przekierowuje energię odpartego zaklęcia, aby uleczyć pobliskiego sojusznika.</p></li> <li><p><strong>Ranga 3</strong>: Twój <strong>Próg Leczenia</strong> zostaje zmniejszony o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Mayiską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Mrozu</strong>. Runa Mrozu zapewnia Odnowę sojusznikom, jednocześnie nadal zadając wrogom obrażenia od <strong>Zimna</strong>.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberMayisAttune mayisRestorationOfTheDeep], która leczy sojuszników łukowym przypływem i oczyszcza z trwających szkodliwych efektów.</p></li> </ul>",
             "actions": {
-                "Restorative Redirection": {
+                "mayisRestorativeRedirection": {
                     "name": "Reorientacja regeneracyjna",
-                    "condition": "Odparłeś rzucane na ciebie zaklęcie.",
-                    "description": "<p>Kiedy odpierasz nadchodzące <strong>Zaklęcie</strong>, przekierowujesz część energii tego zaklęcia na sojusznika, którego widzisz w promieniu 30 stóp, zapewniając mu <strong>Osłabione</strong> przywrócenie, na które działało pierwotne zaklęcie. Siła tej akcji zależy od twojej najwyższej wartości <strong>Mądrości</strong>, <strong>Charyzmy</strong> lub <strong>Intelektu</strong>.</p>"
+                    "description": "<p>Kiedy odpierasz nadchodzące <strong>Zaklęcie</strong>, przekierowujesz część energii tego zaklęcia na sojusznika, którego widzisz w promieniu 30 stóp, zapewniając mu <strong>Osłabione</strong> przywrócenie, na które działało pierwotne zaklęcie. Siła tej akcji zależy od twojej najwyższej wartości <strong>Mądrości</strong>, <strong>Charyzmy</strong> lub <strong>Intelektu</strong>.</p>",
+                    "condition": "Odparłeś rzucane na ciebie zaklęcie."
                 },
-                "Restoration of the Deep": {
+                "mayisRestorationOfTheDeep": {
                     "name": "Odnowa z głębin",
                     "description": "<p>Wypuszczasz strumień oczyszczającej wody w promieniu 30 stóp i szerokości 20 stóp. Sojusznicy w tym obszarze odzyskują <strong>Wzmocnione</strong> punkty <strong>Zdrowia</strong> i natychmiast zostają oczyszczeni z wszelkich efektów zadających obrażenia w czasie. Siła tej akcji zależy od twojej najwyższej wartości <strong>Mądrości</strong>, <strong>Prezencji</strong> lub <strong>Intelektu</strong>.</p>"
                 }
@@ -442,19 +424,30 @@
         },
         "Mistrust of Magic": {
             "name": "Nieufność wobec magii",
-            "description": "<p>Twoja czujność wobec wpływów magicznych pozwala ci lepiej oprzeć się złowrogim skutkom. Ataki zaklęciami skierowane przeciwko tobie, które mają na cel twoją obronę <strong>Wolę</strong>, ponoszą karę <strong>+2 Zgub</strong>.</p>"
+            "description": "<p>Kaskalijczycy są notorycznie nieufni magii, i uczą swoich towarzyszy, aby strzegli swoich umysłów przed nią. Podczas @Rule[actions.rest] można zachować @Action[Compendium.ember.crucible-character.Item.emberMistrustOfM mistrustOfMagic] nad swoją drużyną.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Bane nie jest jeszcze zautomatyzowany. Każdy członek drużyny otrzymuje efekt Nieufności Magii, który śledzi jego czas trwania; Mistrz Gry stosuje Bane, gdy zaklęcie ma na celu tego członka @Rule[defense.willpower].</p>",
+            "actions": {
+                "mistrustOfMagic": {
+                    "name": "Czujna warta",
+                    "description": "<p>Spędzasz dwie godziny ucząc swoją drużynę znaków magicznego wpływu i nawyków strzeżonego umysłu. Przez następne 24 godzin, czary, które mają na celu @Rule[defense.willpower] członka Twojej drużyny cierpi @Rule[dice.bane]{+1 Zguba}.</p>",
+                    "effects": [
+                        {
+                            "name": "Nieufność wobec magii"
+                        }
+                    ]
+                }
+            }
         },
         "Monster Hunter": {
             "name": "Łowca potworów",
-            "description": "<p>Być może kiedyś prowadziłeś proste życie, ale wszystko się zmieniło, gdy potwory z mroku przedarły się przez obronę twojej społeczności i zniszczyły wszystko, co było ci drogie. Być może teraz nienawidzisz potworów z Ember z płonącą wściekłością i polujesz na nie po całym świecie. A może od najmłodszych lat uczono cię, jak polować na potwory, i doskonale wiesz, jak je tropić i niszczyć, gdziekolwiek się pojawią. </p><p>Jesteś zdolnym specjalistą od przetrwania, spędzającym dni, a nawet tygodnie na przemierzaniu dzikich terenów i rozumiesz ślady wielu różnych stworzeń i potworów. Potrafisz rozpoznać Aberracje łatwiej niż inni, a może nawet znasz niektóre z ich słabości. </p><p><br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Być może kiedyś prowadził proste życie, ale wszystko zmieniło się, gdy potwory w ciemności zaatakowały i przełamał się przez obrony społeczności. Teraz nienawidzisz aberracje Ember i potwory z płonącą wściekłość i polować na nich na całym świecie. Alternatywnie, można było nauczyć się od wczesnego wieku, jak polować na potwory i wiedzieć dokładnie, jak śledzić i zniszczyć je, gdziekolwiek mogą się pojawić.</p><p>Jesteś zdolnym survivalist, dni spędzania, a nawet tygodnie szorowania dziczy, i można przeczytać subtelne ślady wielu różnych stworzeń i potworów. Możesz zidentyfikować potwory łatwiej niż inne i może nawet znać niektóre z ich słabości. </p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"huntMonster\"><p><strong>Hunt a Monster.</strong> Słyszałeś historie o wielu strasznych potworów wyłaniających się na powierzchnię świata po serii trzęsienia ziemi, pozostawiając zgniecione gospodarstwa, złamane wzgórza, i przerażonych świadków w ich ślad. Śledziłeś plotki przez jakiś czas, i cieszysz się szansą, aby śledzić największy, najbardziej okrutny potwór można znaleźć i wziąć jego głowę jako trofeum.</p></div><div class=\"origin-story\" data-origin-story=\"monstersInPlateau\"><p><strong>Potwory w Plateau.</strong> Dziwne, zmutowane potwory zaczęły pojawiać się w Płaskowyż Arctus, rzeczy, które wydają się złe i zniekształcone. Te stworzenia mogą wydawać się przypadkowe do przestraszonych mieszkańców, ale wiesz lepiej: gdzie jest wzór, jest przyczyna, i masz na myśli dowiedzieć się, co to jest.</p></div><div class=\"origin-story\" data-origin-story=\"cursedMark\"><p><strong>Przeklęty Mark.</strong> Potwór przyszedł w nocy, a do rana twoje stare życie zniknęło, twoja rodzina umarła, a twój umysł załamany poczuciem winy i niekończącą się zemstą. Nigdy nie widziałeś, co to było, ale jego pazury i zęby pozostawiły głębokie blizny w skórze. Od tego czasu, podążasz za oznakami jego przejścia po całym świecie. Ślad ponownie się podniósł, a gdzieś w pobliżu, twój kamieniołom czeka.</p></div></section>"
         },
         "Natural Artisan": {
             "name": "Naturalny artysta",
-            "description": "<p>W znanym świecie żyje wielu utalentowanych i doświadczonych rzemieślników, ale nikt nie cieszy się większym uznaniem za swoje oddanie i dziedzictwo niż Arkturianie z Płaskowyżu Arktus. Spędziłeś wiele lat, ucząc się od nich technik i tradycyjnej wiedzy. Wiesz, jak ręcznie wytwarzać przedmioty z drewna i innych naturalnych materiałów, takich jak włókna i glina, tworząc praktyczne, a jednocześnie piękne formy; ponadto rozumiesz zasady konstrukcji i sposób montażu budynków.</p><p>Wiesz, jak budować i wytwarzać przedmioty w tradycyjny sposób, wykorzystując drewno i naturalne materiały pochodzące z ziemi. Posiadasz również pewną wiedzę na temat roślin i świata przyrody.</p>"
+            "description": "<p>Wielu wykwalifikowanych i doświadczonych rzemieślników pracuje na całym znanym świecie, ale nikt nie jest bardziej znany z ich poświęcenia i spuścizny niż Arcturians Płaskowyż Arctus. Spędziłeś wiele lat ucząc się z ich technik i tradycyjnej wiedzy. Wiesz, jak rzemiosło z drewna i innych materiałów naturalnych, takich jak włókna i loam do tworzenia praktycznych, ale pięknych form; również zrozumieć budownictwo i jak budynki są montowane.</p><p>Wiesz, jak budować i wytwarzać przedmioty w tradycyjny sposób, wykorzystując drewno i naturalne materiały pochodzące z ziemi. Posiadasz również pewną wiedzę na temat roślin i świata przyrody.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"livingHelper\"><p><strong>A Living Helper.</strong> Od dawna fascynowały Cię arkturyjska tradycja tworzenia małych, autonomicznych towarzyszy z drewna, włókna, polędwicy i magii. Większość rzemieślników delegat tych stworzeń do przyziemnych zadań, ale starasz się stworzyć coś większego: w pełni świadomego towarzysza zdolny do myśli, wyobraźni i celu.</p></div><div class=\"origin-story\" data-origin-story=\"studyAgrimagic\"><p><strong>Study Agrimagic.</strong> Arcturians stworzył Agrimagic poprzez zastosowanie pisowni do potrzeb ziemi i jej ludzi. Przybyłeś na Płaskowyż Arctus studiować tę tradycję, czy jako chętny magiczny uczeń, sceptyczny outsider, lub lay craftsperson mając nadzieję przynieść agrimagic z powrotem do domu.</p></div><div class=\"origin-story\" data-origin-story=\"catalogArchitecture\"><p><strong>Architektura katalogowa.</strong> Płaskowyż Arctus jest domem dla szerokiej gamy miejsc zbudowanych w harmonii z ziemią, a twoim celem jest katalogowanie metod, za pomocą których zostały one zbudowane, zanim zostaną nieodwołalnie zmienione przez falę postępu lub panujący chaos, który obległ region. Każdy dom, ogród i społeczność jest zapisem praktycznej wiedzy, a ty masz zamiar zachować ten rekord.</p></div></section>"
         },
         "Nightwatch": {
             "name": "Straż nocna",
-            "description": "<p>Ogromne i starożytne miasta-państwa Kalmezanu to góry stworzone przez ludzi, zbudowane warstwa po warstwie, tworząc odrębne, samowystarczalne osady zamieszkane przez ogromną liczbę mieszkańców. Większość tych warstw jest praktycznie niemożliwa do opanowania, zwłaszcza im głębiej się zapuszczasz, a jedyną nadzieją na utrzymanie porządku jest nieustanne poświęcenie Straży Nocnej, która patroluje korytarze i zaułki. Być może kiedyś trenowałeś z członkami Straży Nocnej lub pomagałeś im w niekończących się wyprawach w głąb, ucząc się, jak wtopić się w ciemność i poruszać się błyskawicznie w miejskim środowisku.</p><p>Wiesz, jak badać wszelkiego rodzaju dziwne zdarzenia, takie jak przestępstwa, lub śledzić wątki spiskowe. Być może posiadasz również wrodzoną zdolność do zbierania informacji od zwłok lub ciał śmiertelników i ustalania, co ich zabiło.</p>"
+            "description": "<p>Kolosalne i starożytne miasta Kelmezian są nieśmiertelne góry, zbudowane w warstwach na szczycie siebie, aby stworzyć osiedla z ogromnymi populacjami. Większość ich warstw są prawie nie do opanowania, zwłaszcza jak zagłębiać się głębiej, i tylko wściekłe poświęcenie grupy zwanej Nocny Wzgórze, który włóczy się po causeways i alejki, ma jakąkolwiek nadzieję na utrzymanie pokoju. Być może kiedyś przeszkolony z członkami Nocnego Wzgórza lub pomógł z ich niekończących się poszukiwań w głąb, ucząc się, jak wtopić się w ciemność i poruszać się jak błyskawica przez środowisko miejskie.</p><p>Wiesz, jak badać wszelkie dziwne zdarzenia, takie jak przestępstwa, lub śledzić wątki spisku. Możesz również mieć wrodzoną zdolność do gromadzenia informacji z ciał lub śmiertelnych ciał i określenia, co ich zabił.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"huntFugitive\"><p><strong>Hunt Furitive.</strong> Kiedyś ścigał zabójcę przez niższe warstwy miasta Kelmezian, przez pieczary, przez dachy, i tunele, które nie widział światła słonecznego od pokoleń. Zabójca uciekł z miasta, zanim mógł zakończyć swoją pracę, ale plotki teraz umieścić je w tym regionie pod inną nazwą.</p></div><div class=\"origin-story\" data-origin-story=\"evadeCapture\"><p><strong>Ucieczka Kapustą.</strong> Łowca stał się ścigany: wrobiony w przestępstwo, którego nie popełniłeś, byłeś zmuszony do ucieczki z Kelmezian City States. Twoi towarzysze w Nocnej Straży będzie ścigać cię z fanatyczną intensywnością. Pewnego dnia, złapią cię. Ale nie dzisiaj.</p></div><div class=\"origin-story\" data-origin-story=\"traceConspiracy\"><p><strong>Ślad Spisek.</strong> W najniższych głębinach Starego Karynty, zaczął śledzić krawędzie spisku, który wydawało się rozciągnąć świat, jeden z udziałem Shard Bogów, dziwne związki alchemiczne i skorumpowanych polityków. Chociaż przełożeni nazywali cię szalony, czułeś się zmuszony zostawić Old Carinth za i podjąć dochodzenie za granicą.</p></div></section>"
         },
         "Nir'ae": {
             "name": "Nir'ae",
@@ -462,12 +455,12 @@
         },
         "Nir'ae Lineage": {
             "name": "Rodowód Nir'ae",
-            "description": "<p>Znasz <strong>Runę Światłości</strong> i możesz jej używać do rzucania zaklęć.</p><p>Twoje opalizujące znamiona dają ci niezwykłą zdolność unikania lub instynktownego przekierowywania wrogiej magii. Ataki zaklęciami skierowane przeciwko tobie otrzymują <strong>+2 korzyści</strong>.</p>",
+            "description": "<p>Twoje opalizujące znamiona dają ci niezwykłą zdolność unikania lub instynktownego przekierowywania wrogiej magii. Ataki zaklęciami skierowane przeciwko tobie otrzymują <strong>+2 korzyści</strong>.</p>",
             "actions": {
-                "Prescient Reflection": {
+                "prescientReflection": {
                     "name": "Przewidująca myśl",
-                    "condition": "Zaklęcie skierowane bezpośrednio przeciwko tobie powoduje krytyczną porażkę.",
-                    "description": "<p>Gdy zaklęcie skierowane bezpośrednio przeciwko tobie zostanie odeprze z krytyczną porażką, możesz instynktownie przekierować energię zaklęcia, powodując, że zamiast tego rozproszy się ono lub dotknie inny cel znajdujący się w zasięgu zaklęcia, inny niż jego pierwotny rzucający.</p><p>Ten inny cel musi wówczas bronić się przed zaklęciem, a wszelkie efekty zaklęcia zostaną zastosowane wobec niego. Jeśli nie zostanie wybrany żaden inny cel, energia zaklęcia rozproszy się bez szkody.</p>"
+                    "description": "<p>Gdy zaklęcie skierowane bezpośrednio przeciwko tobie zostanie odeprze z krytyczną porażką, możesz instynktownie przekierować energię zaklęcia, powodując, że zamiast tego rozproszy się ono lub dotknie inny cel znajdujący się w zasięgu zaklęcia, inny niż jego pierwotny rzucający.</p><p>Ten inny cel musi wówczas bronić się przed zaklęciem, a wszelkie efekty zaklęcia zostaną zastosowane wobec niego. Jeśli nie zostanie wybrany żaden inny cel, energia zaklęcia rozproszy się bez szkody.</p>",
+                    "condition": "Zaklęcie skierowane bezpośrednio przeciwko tobie powoduje krytyczną porażkę."
                 }
             }
         },
@@ -477,29 +470,24 @@
         },
         "Obsidian Antiquary": {
             "name": "Obsydianowy antykwariusz",
-            "description": "<p>Odległy, skąpany w słońcu kontynent Kessia, położony daleko na południu, jest miejscem pełnym niebezpiecznych cudów i starożytnych tajemnic. Ci, którzy przemierzają smagane wiatrem głębie zepsutej Pustyni Obsydianowej, są w równym stopniu odważni, co nierozsądni. Być może fascynują cię starożytne, straszne tajemnice i artefakty odkryte w czarnych piaskach. Być może spędziłeś lata przemierzając pustynię w poszukiwaniu odpowiedzi lub zbierając i badając ją oraz jej sekrety z daleka. Prawdopodobnie odkryłeś przerażające prawdy podczas swoich badań i zostawiły one w tobie psychiczne blizny. </p><p>Masz bardzo ograniczoną wiedzę na temat Otchłani, choć prawdopodobnie nazywasz ją inaczej. Potrafisz określić właściwości niektórych starożytnych artefaktów magicznych. Wiesz również o leczniczej i promiennej energii Lantyr, która wydaje się przeciwstawiać się energiom Otchłani.<br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Odległy, słoneczny kontynent Kesji, daleko na południe, posiada niebezpieczne cuda i starożytne tajemnice. Ci, którzy podróżują w przemijanych głębinach skorumpowanej pustyni Obsidian są odważni i głupi w równej mierze. Możesz być zafascynowany starożytnymi, strasznymi tajemnicami i artefaktami odkrytymi w czarnych piaskach. Być może spędziłeś lata na przemierzaniu pustyni szukając odpowiedzi lub zbierając i badając pustynię i jej sekrety z daleka. Prawdopodobnie odkryłeś przerażające prawdy z twoich badań i zostały śmiertelnie poszarpane przez ich skutki. </p><p>Znacie całun i jego rzadszą, bardziej śmiercionośną nazwę: Abyss. Możecie określić właściwości niektórych starożytnych artefaktów magicznych. Zdajecie sobie również sprawę z uzdrawiającej i promiennej energii Lantyra, która wydaje się przeciwstawiać energii Abyssal.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"healThyself\"><p><strong>Uzdrowisko.</strong> Poradziłeś sobie wystarczająco skorumpowane relikwie, aby wiedzieć, że niektóre rany nie goją się z czasem. Jednak widziałeś również promienistą moc Lantyra osłabić dziwny wpływ przylegający do obiektów odzyskanych z czarnych piasków. Jeśli światło Lantyra może oczyścić obiekt, dlaczego nie dusza? Szukasz łaski samego Lantyra, mając nadzieję, że wielki czyn oczyści duszę szaleństwa.</p></div><div class=\"origin-story\" data-origin-story=\"blackGlass\"><p><strong>Czarne szkło.</strong> Spędziłeś lata katalogując relikwie wyciągnięte z Obsidian Desert, ucząc się rozpoznawać subtelne znaki pozostawione przez cokolwiek korupcja zatruła ziemię. Ostatnio, artefakt, który odzyskałeś przekroczył swoją ścieżkę, nosząc te same znaki, nawet jeśli znalazłeś je daleko od Kesji. Starasz się odkryć, jak coś dotknięte przez pustynię mogło podróżować tak daleko - lub czy ta sama korupcja leży gdzieś w pobliżu. Wciąż nosisz ten odłamek Czarnego Szkła, i każdego dnia szepty jeść na swój umysł, jak szukasz odpowiedzi.</p></div><div class=\"origin-story\" data-origin-story=\"cursedArchive\"><p><strong>Przeklęty Archiwum.</strong> Przekonany Abyss szeptanie w umyśle jest fragmentaryczne kosmiczne proroctwo, polować na artefakty nie zniszczyć je, ale ułożyć je razem i ujawnić tajemnice potrzebne do powstrzymania przerażającej przyszłości. Aby utrzymać swój umysł od rozpętania w absolutnym szaleństwie, musisz stale podróżować z miejsca na miejsce, szukać każdego przeklętego artefaktu można, i studiować je szczegółowo, pomimo zagrożeń dla swojej psychiki.</p></div></section>"
         },
         "Orbis Attunement": {
             "name": "Dostrajanie Orbisa",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.zkmWSB32y8Fbc4UL]{Orbisa}, Duchowego Księżyca, i jego filozoficznego ideału <strong>Spontaniczności</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia <strong>Psychiczne</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberOrbisAttune orbisChaoticRefraction], która nasyca twoją następną akcję losowymi Korzyściami i Zgubami.</p></li><li><p><strong>Ranga 3</strong>: Twoje maksymalne <strong>Morale</strong> zwiększa się na każdym poziomie o 2 za każdą rangę dostrojenia powyżej 2 (+2 na Randze 3, +4 na Randze 4, +6 na Randze 5).</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Orbisową</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Duszy</strong>. Runa Duszy zadaje wrogom obrażenia <strong>Psychiczne</strong>, jednocześnie nadal zapewniając odnowę Morale sojusznikom.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberOrbisAttune orbisPandemonium], która atakuje umysły pobliskich wrogów obłędną energią psychiczną.</p></li></ul>",
             "actions": {
-                "Chaotic Refraction": {
+                "orbisChaoticRefraction": {
                     "name": "Chaotyczne refleksje",
-                    "description": "<p>Wykorzystujesz nieprzewidywalne duchowe prądy Orbis, by wpłynąć na swoją następną akcję przed końcem kolejnej tury za pomocą spontanicznych przypływów szczęścia lub pecha. Twoja następna akcja zyskuje <strong>+1k4 korzyści</strong> oraz <strong>+1k4-1 zgub</strong>. W przypadku użycia Chaotycznej refleksji na celach w stanie @Condition[confused], obowiązują wyłącznie korzyści, a zguby są odrzucane.</p>",
+                    "description": "<p>Wykorzystujesz nieprzewidywalne prądy duchowe Orbis, aby wpłynąć na swoje następne działanie przed końcem następnego Turn z spontanicznych skoków fortuny lub nieszczęścia. Twoje następne działanie zyskuje <strong>+1d4 Boons</strong> i <strong>+1d4-1 Banes</strong>. Podczas spożywania Chaotyczne Refraction przeciwko @Condition[confused] cele, tylko Boons stosuje i Banes są odrzucane.</p>",
                     "effects": [
                         {
                             "name": "Chaotyczne refleksje"
                         }
                     ]
                 },
-                "Pandemonium": {
+                "orbisPandemonium": {
                     "name": "Pandemonium",
-                    "description": "<p>Zdezorientowane duchy atakują wszystkich wrogów w obszarze, atakując <strong>Wolę</strong> oraz zadając <strong>Wzmocnione</strong> obrażenia psychiczne, które obniżają <strong>Morale</strong> i powodują stan @Condition[confused]. Ta akcja skaluje się w zależności od najwyższej wartości <strong>Mądrości</strong>, <strong>Charyzmy</strong> lub <strong>Intelektu</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Pandemonium"
-                        }
-                    ]
+                    "description": "<p>Zdezorientowane duchy atakują wszystkich wrogów w obszarze, atakując <strong>Wolę</strong> oraz zadając <strong>Wzmocnione</strong> obrażenia psychiczne, które obniżają <strong>Morale</strong> i powodują stan @Condition[confused]. Ta akcja skaluje się w zależności od najwyższej wartości <strong>Mądrości</strong>, <strong>Charyzmy</strong> lub <strong>Intelektu</strong>.</p>"
                 }
             }
         },
@@ -509,11 +497,23 @@
         },
         "Passionate Trader": {
             "name": "Zapalony inwestor",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Ordinani mówią, że każdy rynek ma kupca, który chce dokładnie to, co nosisz; sztuczką jest znalezienie ich. Podczas @Rule[actions.rest] w ugodzie można @Action[Compendium.ember.crucible-character.Item.emberPassionateT strikeBargain] za towary trzeba sprzedać.</p>",
+            "actions": {
+                "strikeBargain": {
+                    "name": "Dobij targu",
+                    "description": "<p>Spędzasz dwie godziny na rynkach ugody szukając kupca dla jednego niewyposażonego przedmiotu, lub jednego stosu elementów. Wykonujesz @Rule[skill.diplomacy], @Rule[skill.society], lub @Rule[skill.deception] sprawdzić, w zależności od tego, co jest najlepsze, na trudności ustalone przez rzadkość przedmiotu. Większe ugody przyznać do @Rule[dice.boon]{+3 Korzyści}, i przyjacielskie ugody granty @Rule[dice.boon]{+2 Korzyści}, podczas gdy nieprzyjazny nakłada @Rule[dice.bane]{+2 Zguby}.</p><p>Każdy kupiec zapłaci połowę ceny z listy pozycji. Każdy punkt, w którym czek przekracza trudności podnosi ofertę o kolejne 10% ceny listy, do maksymalnej 150%. Możesz przyjąć lub odrzucić ofertę. Mistrz Gry decyduje, czy ugoda handluje na tyle, aby znaleźć kupca.</p>"
+                }
+            }
         },
         "Personalized Crafting": {
             "name": "Indywidualne rzemiosło",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Arkturyjscy rzemieślnicy zmieniają swój sprzęt aż pasuje do właściciela jak druga skóra. Podczas @Rule[actions.rest] można @Action[Compendium.ember.crucible-character.Item.emberCraftPerson personalizeEquipment] dla siebie lub innego stworzenia.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Personalizacja nie jest jeszcze zautomatyzowana. Śledź godziny spędzone na każdym elemencie samodzielnie; kiedy element osiągnie następny poziom, Mistrz Gry podnosi jego <strong>Jakość</strong> ręcznie.</p>",
+            "actions": {
+                "personalizeEquipment": {
+                    "name": "Personalizacja wyposażenia",
+                    "description": "<p>Spędzasz dwie godziny zmieniając jeden element sprzętu, aby odpowiadał precyzyjnym potrzebom i preferencjom pojedynczego stworzenia, które może być tobą. Po spędzeniu wystarczająco dużo godzin personalizacji elementu, jego <strong>Jakość</strong> zwiększa się o jeden poziom, wraz z jego zdolnością do trzymania Afiliksów. Wymagane prace zależą od poziomu, do którego produkt osiąga:</p><ul><li>Standard: 4 godzin</li><li>Grzywna: 8 godzin</li><li>Superior: 16 godzin</li><li>Masterwork: 32 godzin</li></ul><p>Element może być spersonalizowany tylko raz, a każde stworzenie może mieć tylko jeden element spersonalizowany na raz. Personalizowany element nie może być już używany przez nikogo innego niż stworzenie, dla którego został zindywidualizowany.</p>"
+                }
+            }
         },
         "Preeminent Survivalist": {
             "name": "Wybitny specjalista od przetrwania",
@@ -521,31 +521,26 @@
         },
         "Primalist Disciple": {
             "name": "Uczeń prymalisty",
-            "description": "<p>Głęboko pod potężnymi drzewami Lasu Jasnego Rdzenia, w samym sercu znanego świata, grasują zmiennokształtni i czczący naturę prymaliści. Być może spędziłeś trochę czasu wędrując po obrzeżach lasu i spotkałeś nawet prymalistę, który opowiedział ci o swoich wierzeniach oraz o tym, jak w pewien sposób nawiązywać kontakt ze zwierzętami. Ponadto mogłeś dowiedzieć się o licznych starożytnych lewiatanach, które wciąż rządzą rozległymi obszarami świata, a dzięki swojej więzi z naturą potrafisz je wyczuwać i rozumieć lepiej niż przeciętny śmiertelnik. </p><p>Potrafisz w pewnym stopniu rozumieć zwierzęta i bestie oraz masz wrodzoną więź ze światem przyrody. Ponadto posiadasz pewną wiedzę na temat Lewiatanów.</p><p><br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Głęboko pod kolosalnymi drzewami lasu Corebright, w centrum znanego świata, krążą kształtowanie i kultywowanie przyrody Prymalistów. Być może spędziliście czas wędrując po krańcach lasu, a nawet napotkaliście Prymalistę, który nauczył was o swoich przekonaniach i jak komunikować się ze zwierzętami w jakiś sposób. Być może dowiedzieliście się również o licznych starożytnych Lewiatanach, które nadal rządzą rozległymi częściami świata, a poprzez wasze połączenie z naturą, możecie je lepiej wyczuć i zrozumieć niż przeciętny śmiertelnik.</p><p>Można zrozumieć zwierzęta i zwierzęta do pewnego stopnia i mają wrodzony związek ze światem naturalnym. Ponadto, masz pewną wiedzę o Lewiatanie.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"seekSleepingLeviathan\"><p><strong>Szukać Śpiącego Lewiatana.</strong> Podczas pobytu z Prymalistami, dowiedziałeś się, że Lewiatany nie są odległe mity, ale stworzenia, które nadal żyją wśród śmiertelników, odizolowane w zacienionych miejscach świata. Chociaż nigdy nie widziałeś żadnego, jesteś zdeterminowany, aby znaleźć jednego, dowiedzieć się, co można, i zdecydować, czy obudzić jego moc lub pozwolić mu kłamać.</p></div><div class=\"origin-story\" data-origin-story=\"wildsongListener\"><p><strong>Dzika Pieśń Listener.</strong> Zawsze czułeś głębokie połączenie z Dzika Pieśń, muzyka samego świata naturalnego, i podążali za jego melodie gdziekolwiek cię prowadziły. Ale ostatnio piosenka stała się dziwna i niepokojąca. Dzicy Bogowie, którzy tworzą piosenkę są odległe lub utracone, w wojnie z wrogami zarówno wewnątrz jak i bez. Aby złagodzić ich cierpienie, musisz szukać źródła ich rozpaczy.</p></div><div class=\"origin-story\" data-origin-story=\"advocateForNature\"><p><strong>Advocate for Nature.</strong> Słyszałeś opowieści o trzęsieniach ziemi, które załamują Płaskowyż Arctus, o ziemi, która jest wynajmowana osobno, oraz o kolosalnych, podziemnych bestii wyłaniających się na powierzchnię świata. Dla ciebie nie są to pojedyncze katastrofy, ale ostrzeżenia od samej natury. Musisz bronić świata naturalnego tam, gdzie to możliwe, i starać się powstrzymać falę chaosu i zniszczenia.</p></div></section>"
         },
         "Primordis Attunement": {
             "name": "Dostrajanie Primordisa",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.16sqn71JsCkghaTt]{Primordis}, Krainy Kapryśnego Czarodziejstwa, i jej filozoficznego ideału <strong>Przebiegłości</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Trucizny</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberPrimordisAt primordisSlipIntoShadow], która pozwala ci zniknąć w ciemności, gdy nie jesteś zaangażowany w walkę.</p></li><li><p><strong>Ranga 3</strong>: Twoja obrona <strong>Refleks</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Pierwotną</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Iluzji</strong>. Przy trafieniu krytycznym stajesz się @Condition[invisible] do początku swojej następnej tury.</p></li> <li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberPrimordisAt primordisPredatorsShadow], która uderza z niewidzialności, zadając niszczycielskie obrażenia od trucizny.</p></li></ul>",
             "actions": {
-                "Slip Into Shadow": {
+                "primordisSlipIntoShadow": {
                     "name": "Wkroczenie w cień",
-                    "condition": "Bezpośrednio po wykonaniu akcji ruchu, gdy znajdujesz się w obszarze ciemności lub słabego światła i nie jesteś w walce z żadnym przeciwnikiem.",
                     "description": "<p>Zaraz po wykonaniu akcji ruchu, jeśli znajdujesz się w obszarze ciemności lub słabego światła i nie jesteś w walce z żadnym przeciwnikiem, na chwilę znikasz w cieniu, uzyskując stan @Condition[invisible] do momentu wykonania akcji <strong>uderzenia</strong> lub <strong>zaklęcia</strong> albo do końca swojej tury.</p>",
+                    "condition": "Bezpośrednio po wykonaniu akcji ruchu, gdy znajdujesz się w obszarze ciemności lub słabego światła i nie jesteś w walce z żadnym przeciwnikiem.",
                     "effects": [
                         {
                             "name": "Wkroczenie w cień"
                         }
                     ]
                 },
-                "Predator's Shadow": {
+                "primordisPredatorsShadow": {
                     "name": "Cień drapieżcy",
-                    "condition": "Jesteś niewidzialny.",
                     "description": "<p>Gdy masz stan @Condition[invisible], atakujesz wroga. Jeśli cię nie wykryje, twój atak ma <strong>+6 korzyści</strong> i jest <strong>Morderczy</strong>. Trafienie krytyczne powoduje nałożenie stanu @Condition[poisoned] na 6 rund.</p>",
-                    "effects": [
-                        {
-                            "name": "Cień drapieżcy"
-                        }
-                    ]
+                    "condition": "Jesteś niewidzialny."
                 }
             }
         },
@@ -553,17 +548,12 @@
             "name": "Dostrajanie Ragen",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.LKptgmc56euSOb0G]{Ragena}, Zwęglonego Księżyca, i jego filozoficznego ideału <strong>Bezpośredniości</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia od <strong>Ognia</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberRagenAttune ragenFurnaceBlast], która odpowiada ogniem, gdy otrzymasz trafienie krytyczne.</p></li><li><p><strong>Ranga 3</strong>: Twoja <strong>Inicjatywa</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2. </p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Rageńską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Płomienia</strong>. Jeśli zaklęcie miałoby wywołać @Condition[burning] u dowolnego wroga, wywołuje @Condition[burning] u wszystkich wrogów.</p></li> <li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberRagenAttune ragenImmolatingRejuvenation], która wydaje twoje pozostałe Zdrowie, aby spalić pobliskich wrogów i zapewnić ci szybką regenerację.</p></li></ul>",
             "actions": {
-                "Furnace Blast": {
+                "ragenFurnaceBlast": {
                     "name": "Wybuch płomienia",
-                    "condition": "Zostałeś trafiony krytycznie przez uderzenie lub zaklęcie.",
                     "description": "<p>Gdy zostaniesz trafiony krytycznie poprzez uderzenie lub zaklęcie, wybuchasz z intensywnością ognia Ragena, wykonując <strong>Osłabiony</strong> atak przeciwko <strong>Wytrzymałości</strong> wszystkich stworzeń w promieniu 3 stóp, który zadaje <strong>Ogniste</strong> obrażenia i powoduje stan @Condition[disoriented]. Podobnie jak miechy podsycające płomień, każdy cel który otrzymał obrażenia i znajduje się w stanie @Condition[burning] natychmiast otrzymuje pełną pozostałą wartość obrażeń w czasie i nie jest już w stanie @Condition[burning]. Ta akcja skaluje się z twoją najwyższą cechą spośród <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Zręczności</strong>.</p>",
-                    "effects": [
-                        {
-                            "name": "Wybuch płomienia"
-                        }
-                    ]
+                    "condition": "Zostałeś trafiony krytycznie przez uderzenie lub zaklęcie."
                 },
-                "Immolating Rejuvenation": {
+                "ragenImmolatingRejuvenation": {
                     "name": "Ożywcze spalenie",
                     "description": "<p>Wykorzystujesz całą swoją wewnętrzną energię, by wykonać niszczycielski atak na <strong>Refleks</strong> pobliskich stworzeń. Twoje <strong>Punkty Zdrowia</strong> spadają do 0 i otrzymujesz stan @Condition[weakened]. Ilość utraconych punktów zdrowia zostaje równo podzielona między wszystkie cele w obszarze; każdy cel, który odniósł obrażenia, otrzymuje tę część jako dodatkowe obrażenia i otrzymuje stan @Condition[burning]. Otrzymujesz stan @Condition[mending] na 10 rund. Ta akcja skaluje się z twoją najwyższą cechą spośród <strong>Siły</strong>, <strong>Wytrzymałości</strong> lub <strong>Zręczności</strong>.</p>",
                     "effects": [
@@ -580,7 +570,18 @@
         },
         "Resolute Legacy": {
             "name": "Nieugięta spuścizna",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Oaken świętować dziedzictwo wytrwałości i męstwa w obliczu strasznego zagrożenia. Podczas @Rule[actions.rest] można podzielić @Action[Compendium.ember.crucible-character.Item.emberResoluteLeg resoluteLegacy] ze swoją drużyną.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Bane nie jest jeszcze zautomatyzowane. Wymień wybraną kategorię stworzenia, gdy używasz tej akcji. Każdy członek drużyny otrzymuje efekt Resolute Legacy, który śledzi jego czas trwania; Mistrz Gry stosuje Bane, gdy stworzenie tej kategorii atakuje tego członka @Rule[defense.willpower].</p>",
+            "actions": {
+                "resoluteLegacy": {
+                    "name": "Opowieści o męstwie",
+                    "description": "<p>Spędzasz dwie godziny dzieląc opowieści o odwadze i heroizmie przeciwko jednej kategorii stworzeń, takich jak Nieumarłych czy Bestii. Przez następne 24 godziny, ataki dokonane przez stworzenia tej kategorii przeciwko @Rule[defense.willpower] członka twojej drużyny cierpi @Rule[dice.bane]{+1 Zguba}.</p>",
+                    "effects": [
+                        {
+                            "name": "Nieugięta spuścizna"
+                        }
+                    ]
+                }
+            }
         },
         "Rhivan": {
             "name": "Rhivan",
@@ -588,35 +589,41 @@
         },
         "Ritual Cooking": {
             "name": "Kuchnia rytualna",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Znasz tradycyjne przepisy Kitylu, którego gotowanie niesie subtelną magię, która leczy ciało i uspokaja umysł. Podczas @Rule[actions.rest] można przygotować @Action[Compendium.ember.crucible-character.Item.emberRitualCooki ritualCooking] dla swojej drużyny.</p>",
+            "actions": {
+                "ritualCooking": {
+                    "name": "Rytualny posiłek",
+                    "description": "<p>Spędzasz cztery godziny przygotowując tradycyjny posiłek Kitil dla swojej drużyny, przedłużając swój odpoczynek o 2 godzin. Każdy członek drużyny usuwa 1 dodatkowe @Rule[resource.wounds] i 1 dodatkowe @Rule[resource.madness].</p>"
+                }
+            }
         },
         "Scion of Darkness": {
             "name": "Potomek ciemności",
-            "description": "<p>Niektórzy twierdzą, że ciemność to po prostu brak światła, ale ci ludzie są głupcami, a ty wiesz lepiej. Ciemność jest siłą równie potężną i uwodzicielską jak każda inna, a ciebie pociąga świat bez światła. Poszukując zrozumienia, być może odkryłeś sposoby na przywołanie demona i zawarcie z nim paktu w zamian za wiedzę i moc, i jesteś zdecydowany służyć jego celom, przemierzając świat śmiertelników. Twój pakt oznacza, że po śmierci otrzymasz wieczne życie w mrocznej krainie Signary i będziesz mógł zgłębiać tajemnice lub angażować się w niekończące się waśnie i gry do woli. </p><p>Masz ograniczoną wiedzę na temat Wewnętrznej Krainy Signary, demonów rządzących jej mrocznymi salami oraz ich sług, potworów. Wiedza ta może być zniekształcona przez twoje własne postrzeganie lub wypaczone rozumienie i może różnić się od prawdy, którą odkrywasz w świecie.</p><p><br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Niektórzy mówią, że ciemność jest po prostu brakiem światła, ale ci ludzie są głupcami, a ty wiesz lepiej. Ciemność jest siłą tak potężną i uwodzicielską jak każdy inny, a ty znalazłeś się przyciągnięty do nieoświetlonych miejsc. W poszukiwaniu zrozumienia, mogłeś znaleźć sposoby, aby wezwać Fielda i zawrzeć z nim pakt w zamian za wiedzę i moc, i jesteś zaangażowany w służenie jego celów, jak polujesz śmiertelnika świata. Twój pakt oznacza, że po swojej śmierci, będziesz miał zapewnione życie wieczne na mrocznym królestwie Signara i będzie w stanie badać tajemnice lub angażować się w niekończące się feudy i gry do treści swojego serca. </p><p>Masz ograniczoną wiedzę na temat Wewnętrznej Krainy Signary, demonów rządzących jej mrocznymi salami oraz ich sług, potworów. Wiedza ta może być zniekształcona przez twoje własne postrzeganie lub wypaczone rozumienie i może różnić się od prawdy, którą odkrywasz w świecie.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"collectSoul\"><p><strong>Zbierz Duszę.</strong> Ktoś zawarł pakt z twoim patronem i złamał warunki, uciekając z cenną wiedzą. Zostałeś wysłany, aby je znaleźć, ukarać je, a jeśli to możliwe, ponownie związać swoją duszę z twoim patronem. Ale jedno pytanie zaczęło gryźć na ciebie: co zdecydujesz się zrobić, jeśli podzielą sekret swojej ucieczki?</p></div><div class=\"origin-story\" data-origin-story=\"playGame\"><p><strong>Zagraj w grę.</strong> Twój patron ma wielu rywali wśród Daemos i Fields, i zostały wysłane do śledzenia swoich sług. Zostałeś rozkazany, aby przeciwdziałać ich gry i działki, upokorzyć swoich sług, i udowodnić, że twój patron jest cleverer jeden. Zwycięstwo zarobi ci nagrody w życiu po śmierci na Signara; niepowodzenie zostawi duszę na łasce rywala swojego patrona.</p></div><div class=\"origin-story\" data-origin-story=\"proveDarknessIsNotEvil\"><p><strong>Udowodnić Ciemność nie jest Zło.</strong> Sigara jest wiele rzeczy: ogromny, zimno, ciemno i strażnik ogromnych tajemnic. Ale Niekończący się Ciemność nie jest z natury nikczemny, cokolwiek niektórzy kapłani i przestraszeni mieszkańcy mogą twierdzić. Widziałeś sługi tak zwane światła popełnić okrucieństwa, że żaden prawdziwy student Siggara nigdy nie rozważy. Musisz chodzić otwarcie jako sługa ciemności i udowodnić, że zimno komfort można znaleźć w pocieszającej ciemności Sigara.</p></div></section>"
         },
         "Shadow Walker": {
             "name": "Cienisty wędrowiec",
-            "description": "<p>Gdziekolwiek istnieje światło i ciemność, tam pojawiają się cienie, a od najmłodszych lat poruszanie się w ciszy między drzewami lub budynkami było dla ciebie tak naturalne jak oddychanie. Szczególny spokój odczuwasz o zmierzchu i o świcie, kiedy światło półmroku jest kojące i kuszące. Być może w pewnym momencie swojego życia natknąłeś się na inną istotę w cieniu, tajemniczą Fae, która nauczyła cię jeszcze większych umiejętności w zamian za szeptaną służbę, albo znalazłeś się przed migoczącym portalem, przez który nie mogłeś przejść pomimo swoich desperackich błagań. Niemniej jednak wierzysz, że po śmierci otrzymasz dostęp do Krain Cienia i zostaniesz nagrodzony wiecznym życiem. </p><p>Masz ograniczoną wiedzę na temat Wewnętrznej Krainy Primordis, gdzie w gęstwinach cieni grasują Casia i ich słudzy, Fae. Wiedza ta może być zniekształcona przez twoje własne postrzeganie lub iluzje i może różnić się od prawdy, którą odkryjesz w świecie.</p>"
+            "description": "<p>Gdziekolwiek istnieje światło i ciemność, tam pojawiają się cienie, a od najmłodszych lat poruszanie się w ciszy między drzewami lub budynkami było dla ciebie tak naturalne jak oddychanie. Szczególny spokój odczuwasz o zmierzchu i o świcie, kiedy światło półmroku jest kojące i kuszące. Być może w pewnym momencie swojego życia natknąłeś się na inną istotę w cieniu, tajemniczą Fae, która nauczyła cię jeszcze większych umiejętności w zamian za szeptaną służbę, albo znalazłeś się przed migoczącym portalem, przez który nie mogłeś przejść pomimo swoich desperackich błagań. Niemniej jednak wierzysz, że po śmierci otrzymasz dostęp do Krain Cienia i zostaniesz nagrodzony wiecznym życiem.</p><p>Masz ograniczoną wiedzę na temat Wewnętrznej Krainy Primordis, gdzie w gęstwinach cieni grasują Casia i ich słudzy, Fae. Wiedza ta może być zniekształcona przez twoje własne postrzeganie lub iluzje i może różnić się od prawdy, którą odkryjesz w świecie.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"enterPrimordis\"><p><strong>Enter Primordis.</strong> Lata temu, odkryłeś błyszczący portal pod grodziami starożytnego drzewa, i błagał cokolwiek leżało poza nim, aby pozwolić ci przejść. Portal nie przyznał, ale każda próba ujawniła trochę więcej: las cyklopejski, dziwne stworzenia w cieniu, i wrażenie głodowania rzeczy w ciemności. Poprzez swoje badania, przyszedł do poznania tego miejsca jako Primordis, i szukasz wejścia zawsze od.</p></div><div class=\"origin-story\" data-origin-story=\"faePatron\"><p><strong>The Fae Patron.</strong> A nimfy raz znalazł cię w trudnej sytuacji. Być może byłeś uwięziony lub osaczony w dziczy przez głodującą bestię. Niezależnie od okoliczności, ta nimfa istota rządziła, aby chronić cię w cieniu i wymknąć się z niebezpieczeństwa. W zamian, to czasami prosi o małe usługi: szeptanie wiadomości do śpiących nieznajomych, odblokowując drzwi na zmierzchu, zasłaniając ślady przed świtem. Teraz wysłał cię z nietypowym pilnym; jakoś, stary wróg uciekł z pierwszego lasu, a ty musisz go wyśledzić.</p></div><div class=\"origin-story\" data-origin-story=\"becomeHunter\"><p><strong>Stał się Łowcą.</strong> Dziwne cienie polowały na ciebie w młodości, a ty wcześnie nauczył się maskować się w tych samych cieniach i ciszy; w cieniach, zaczął słyszeć szepty z Primordis, prowadząc swoje kroki, ręce, myśli. Głosy dał ci moc do ochrony siebie, ale boisz się, że ich przednaturalny głód zaraził cię. Nie jesteś już ścigany - nie zdobywa - ale stając się myśliwym, straciłeś coś jeszcze?</p></div></section>"
         },
         "Shard God Devotee": {
             "name": "Wyznawca Boga Odłamków",
-            "description": "<p>Zafascynowany opowieściami o Bogach Odłamków, którzy przemierzają świat wraz ze swoimi wyznawcami, od dawna marzysz o tym, by pewnego dnia stać się sługą bogów. Być może jesteś głęboko wierzący i wyznajesz dogmaty oraz nauki konkretnego bóstwa, wywodząc się ze wspólnoty odległego Boga Odłamka lub jednej z jego świątyń. Możesz też po prostu chcieć czcić konkretnego Boga Odłamków bezpośrednio i spotkać go osobiście, szukając sensu i wiary w niebezpiecznym świecie.</p><p>Twoja wiara dała ci wiedzę o wielu różnych bóstwach, boskich istotach i potężnych byciach, a także o ich różnorodnych praktykach religijnych.</p>"
+            "description": "<p>Oczarowani opowieściami o bogach Shard, którzy chodzą po świecie ze swoimi naśladowcami, staliście się obsesyjni na punkcie stania się sługą bogów pewnego dnia. Możecie być głęboko religijni i trzymać się zasad i nauk szczególnego bóstwa, wywodząc się z gminy odległego Boga Shard lub jednej z ich świątyń. Alternatywnie, możecie chcieć czcić konkretnego Boga Shard bezpośrednio i spotkać się z nimi w ciele, i możecie szukać sensu i wiary w niebezpiecznym świecie.</p><p>Twoja wiara dała ci wiedzę o wielu różnych bóstwach, boskich istotach i potężnych byciach, a także o ich różnorodnych praktykach religijnych.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"seekShardGod\"><p><strong>Szukać Boga odłamek.</strong> Odległy czczenie nigdy cię nie zadowolił. Szukałeś przez całe swoje życie żyjącego, oddychającego boga, który chodzi po świecie z własnych stóp, przyjmuje ofiary własnymi rękami, i mówi przykazaniami w ich własnym głosie. Możesz być śledząc raporty określonego Boga odłamka, lub tylko podążając za jakimkolwiek szlakiem przedstawia się.</p></div><div class=\"origin-story\" data-origin-story=\"becomeShardGod\"><p><strong>Stać się bogiem Shard.</strong> Wiesz, że bogowie Shard rodzą się ze śmiertelników, wznoszących się i niosących wielką moc. Jeśli bogowie Shard były kiedyś coś mniej niż boski, to być może ci odważni lub szczęśliwi wystarczająco, aby odkryć to może osiągnąć boskość. Szukałeś wiedzy boskości i metod osiągnięcia wznoszenia się. Być może w trakcie podróży będziesz miał okazję zapytać Boga Shard osobiście.</p></div><div class=\"origin-story\" data-origin-story=\"testFalseDivinity\"><p><strong>Test fałszywej Boskości.</strong> Plotki dotarły do waszych uszu chaosu i zniszczenia, wielkie akty magii, które przeniknęły na cały świat. Twój boski patron pojawia się w żywym śnie, namawiając was do odróżniania prawdy od fałszu, cudów od podstępu, a boskości od chciwości eldritch. Tylko godni mogą naprawdę twierdzić, że są bogiem, a wy będziecie testować ich twierdzenia, karać tych, którzy czczą fałszywych bogów.</p></div></section>"
         },
         "Signara Attunement": {
             "name": "Dostrajanie Signara",
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.3OvueRrGcFnwtnmw]{Signary}, Krainy Nienasyconej Ciekawości, i jej filozoficznego ideału <strong>Ciekawości</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia <strong>Obuchowe</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberSignaraAttu signaraStudiousCounter], która nakłada Zgubę na każdą akcję, którą znany wróg podejmuje przeciwko tobie.</p></li> <li><p><strong>Ranga 3</strong>: Twoja obrona <strong>Woli</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Signarańską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Kontroli</strong>. Przy trafieniu krytycznym natychmiast zyskujesz <strong>+2 Akcji</strong>, raz na turę.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberSignaraAttu signaraImpartTruth], która przywraca jasność umysłu szalonemu stworzeniu albo rozbija Morale stworzenia zdrowego na umyśle.</p></li></ul>",
             "actions": {
-                "Studious Counter": {
+                "signaraStudiousCounter": {
                     "name": "Analityczna kontra",
-                    "condition": "Posiadasz wiedzę na temat typu docelowego stworzenia.",
                     "description": "<p>Skupiasz swoją uwagę na konkretnym przeciwniku, starając się przeciwdziałać każdemu jego ruchowi. Jeśli posiadasz <strong>Wiedzę</strong> o typie tej istoty, każda jej akcja skierowana przeciwko tobie, wykonana do początku twojej następnej tury, otrzymuje <strong>+1 zguby</strong>. Dodatkowo, podczas gdy istota ta jest badana, twoje zaklęcia z efektem <strong>Signaran</strong> oraz akcja <strong>Objawienie prawdy</strong> zyskują <strong>+1 korzści</strong> przeciwko temu celowi.</p>",
+                    "condition": "Posiadasz wiedzę na temat typu docelowego stworzenia.",
                     "effects": [
                         {
                             "name": "Analityczna kontra"
                         }
                     ]
                 },
-                "Impart Truth": {
+                "signaraImpartTruth": {
                     "name": "Objawienie prawdy",
                     "description": "<p>Łączysz się z umysłem istoty, która znajduje się w stanie @Condition[insane], a ta odzyskuje pełną świadomość, otrzymując przywrócenie <strong>Obłędu</strong> oraz <strong>Morale</strong>, co ustawia każdy z tych zasobów na połowę jego maksymalnej wartości. Jeśli twój cel nie był w stanie @Condition[insane], otrzymuje atak na swoją <strong>Wolę</strong>, który w przypadku powodzenia obniża jego Morale do 0 i pozostawia go w stanie @Condition[broken]. Ta akcja skaluje się z twoją najwyższą umiejętnością <strong>Mądrości</strong>, <strong>Prezencji</strong> lub <strong>Intelektu</strong> i zyskuje <strong>+1 Błogosławieństwo</strong>, gdy zostanie użyta na celu twojej  <strong>Analitycznej kontry</strong>.</p>"
                 }
@@ -628,11 +635,11 @@
         },
         "Signborn Lineage": {
             "name": "Rodowód Znakorodnego",
-            "description": "<p>Oprócz fizycznych kończyn posiadasz dwie eteryczne ręce. Ręce te nie mogą dzierżyć broni, tarcz ani innego wyposażenia. Można ich jednak używać do szybkiego manipulowania przedmiotami jako uzupełnienie zwykłych kończyn. Raz na <strong>rundę</strong> możesz wyposażyć się w przedmiot ze swojego ekwipunku bez wydawania na to żadnych <strong>punktów akcji</strong>.</p><p>Wykorzystując specjalny język i fizjologię Znakorodnych, synchronizujesz swoje eteryczne kończyny z tkanką magii, aby bez wysiłku wykonywać magiczne wyczyny. Znasz unikalną fleksję <strong>Glifomowa</strong>, którą można dodać do zaklęć. Zaklęcie wzbogacone o Glifomowę kosztuje <strong>+1 Heroizm</strong> do rzucenia, ale można je wykonać przy obniżonym koszcie <strong>-2 Akcji</strong>.</p>"
+            "description": "<p>Masz dwie eteryczne ramiona oprócz swoich cielesnych kończyn. Te ramiona nie mogą dzierżyć broni, tarcze, lub innego sprzętu. Mogą one być jednak wykorzystywane do szybkiego manipulowania przedmiotami oprócz swoich regularnych kończyn. Raz na <strong>Runda</strong> można wyposażyć element z inwentarza bez wydawania @Rule[resource.action] punktów, aby to zrobić.</p><p>Korzystając ze specjalnego języka i fizjologii Signborn, synchronizujesz swoje eteryczne kończyny w tkanie pisowni, aby bez wysiłku wykonać wyczyny magii. Znasz unikalne <strong>Glyphspeak</strong> podmuch, który może być dodany do zaklęć. Zaklęcie rozszerzone Glyphspeak kosztuje +1 @Rule[resource.heroism] do odlewania, ale może być wykonywany przy obniżonym koszcie -2 @Rule[resource.action].</p>"
         },
         "Sky Wanderer": {
             "name": "Wędrowiec niebios",
-            "description": "<p>Nieustannie pędzi cię naprzód, by odkrywać odległe horyzonty; potężne poczucie wolności i bezkresne niebo wypełniają twoją duszę. Jesteś kupcem o wyjątkowych umiejętnościach, zdolnym do pokonywania ogromnych odległości bez obaw i zmartwień, a także masz wrodzone wyczucie i zrozumienie dla przedmiotów materialnych oraz ich wartości. Być może swoją swobodę ducha czerpiesz ze starożytnych legend i mitów o Vaznorach oraz ich latających miastach z chmur i żagli.</p><p>Twoja wiedza na temat zaginionej kultury Vaznorów jest bardzo ograniczona. Jesteś również utalentowanym handlarzem, który potrafi wymienić niemal każdy dostępny towar, a ponadto masz wrodzone wyczucie pogody.<br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Jesteś napędzany zawsze dalej, aby zbadać odległe horyzonty; potężne poczucie wolności i niekończące się niebo wypełnia duszę. Jesteś przedsiębiorcą o wyjątkowych umiejętnościach, w stanie podróżować przez ogromne odległości bez opieki i zmartwień, i masz wrodzoną ocenę i zrozumienie przedmiotów materialnych i ich wartości. Możesz wyciągnąć swój wolny duch z starożytnych legend i mitów Vaznor i ich latające miasta chmur i żagle.</p><p>Twoja wiedza na temat zaginionej kultury Vaznorów jest bardzo ograniczona. Jesteś również utalentowanym handlarzem, który potrafi wymienić niemal każdy dostępny towar, a ponadto masz wrodzone wyczucie pogody.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findFallenCity\"><p><strong>Znajdź Upadłe Miasto.</strong> Dorastałeś słysząc opowieści o Vaznor, skrzydlatych ludzi, których miasta płynęły wśród chmur przed spadkiem z nieba i znikając z historii. Większość odrzuca takie opowieści jak stare mity, ale fragmenty dziwnych murów są czasami znaleźć daleko od znanej osady. Śledziłeś plotki o takich fragmentach, mając nadzieję na znalezienie upadłego miasta i dowiedzieć się, co stało się z ludźmi, którzy kiedyś żyli wysoko nad światem.</p></div><div class=\"origin-story\" data-origin-story=\"stormChaser\"><p><strong>Storm Chaser.</strong> Zawsze rozumiałeś pogoda instynktownie, a wkrótce rozwinęła szczególną fascynację burzami - zwłaszcza niszczącą moc, którą trzymają. Ostatnio słyszałeś doniesienia o niemożliwych burzach poruszających się po płaskowyżu Arctus, tych urodzonych nie z natury, ale z arkińskiej energii. Jeśli te burze można zrozumieć, to być może można je kontrolować.</p></div><div class=\"origin-story\" data-origin-story=\"reachHorizon\"><p><strong>Sięgnij do Horizon.</strong> \"Co leży poza pogrubionymi krawędziami świata?\" To jest pytanie, które zafascynowało cię od dzieciństwa, i jak dotąd nie znalazłeś zadowalającej odpowiedzi. Ogromne, niegościnne oceany na świecie wypchnęły swoje najdalej poza badania śmiertelników. Być może Vaznor, z ich latających miast, znał prawdę; musisz przeszukać pozostałości ich upadłej cywilizacji, aby się dowiedzieć.  </p></div></section>"
         },
         "Soulbound": {
             "name": "Związani duszą",
@@ -640,7 +647,7 @@
         },
         "Star Dreamer": {
             "name": "Gwiezdny marzyciel",
-            "description": "<p>Zawsze fascynowały cię światy snów, w których trafiasz podczas snu. Morze Gwiazd wyciąga do ciebie ramiona, by cię ogarnąć, a same lśniące gwiazdy szepczą cicho dziwne opowieści, obdarowując cię wizjami odległych miejsc, czasów i wydarzeń. Być może w tych snach prowadziły cię nawet gigantyczne postacie, które przekazywały ci tajemnicze znaki lub wróżby, rysując w otaczającym je powietrzu piękne, lśniące runy. Być może poświęciłeś czas na studiowanie tych snów i odkryłeś, że te gigantyczne postacie mogą być pozostałością starożytnych wspomnień Shentów, zaginionego ludu, który przestał istnieć tysiące lat temu. </p><p>Twoje sny i badania dały ci pewną wiedzę o starożytnej kulturze Shentów, a także doskonałą znajomość gwiazd na nocnym niebie i ich układów. Być może posiadasz również pewną wiedzę o przepowiedniach i sam masz ograniczoną zdolność widzenia przyszłości.<br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Zawsze byłeś zachwycony snami, w których się znajdujesz, kiedy śpisz. Morze Gwiazd dociera do ciebie, aby owinąć cię w objęcia, a błyszczące Gwiazdy szepczą delikatnie dziwnymi opowieściami, nadając ci wizje odległych miejsc, czasów i wydarzeń. Być może w tych snach kierują tobą olbrzymie postacie, które dają ci tajemnicze znaki, rysując piękne, lśniące runy w powietrzu wokół nich. Być może spędziłeś czas badając te sny i odkryłeś, że gigantyczne figury mogą być pozostałymi starożytnymi wspomnieniami o Shencie, zagubionym człowieku, który spotkał ich koniec tysiące lat temu.  </p><p>Twoje sny i badania dały ci pewną wiedzę o starożytnej kulturze Shentów, a także doskonałą znajomość gwiazd na nocnym niebie i ich układów. Być może posiadasz również pewną wiedzę o przepowiedniach i sam masz ograniczoną zdolność widzenia przyszłości.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"followDream\"><p><strong>Podążaj za marzeniem.</strong> Przez tygodnie marzyłaś o tym samym miejscu: zrujnowanej wieży pod niebem, która płynie jak ocean, olbrzymiej postaci śledzącej świecące runy w powietrzu i czegoś strasznego czekającego tuż za twoim wzrokiem. Każdej nocy wizja staje się jaśniejsza; podążasz za jej trajektorią do tego regionu, mając nadzieję, że odkryjesz, czy sen przepowiada coś, co się jeszcze wydarzy, czy coś, co już się dzieje.</p></div><div class=\"origin-story\" data-origin-story=\"findShent\"><p><strong>Znajdź Shent.</strong> Wierząca postać odwiedziła Twoje marzenia od dzieciństwa, mówiąc w języku nie możesz zrozumieć i pokazując fragmenty cywilizacji utracone podczas Shattering. Wierzysz, że ta obecność jest wspomnieniem Shenta, który jakoś przeżył zniszczenie swoich ludzi. Ich wizje doprowadziły Cię do Płaskowyż Arctus, gdzie masz nadzieję dowiedzieć się, kim byli w życiu - i czego chcą od Ciebie teraz.</p></div><div class=\"origin-story\" data-origin-story=\"fallenStar\"><p><strong>Upadła Gwiazda.</strong> Gwiazda zniknęła z nocnego nieba, a tej samej nocy śniłeś o czymś płonącym przez Morze Gwiazd w kierunku Ember. Od tego czasu, twój sen został wypełniony obrazami spalonej ziemi, burze dziwnej magii i światło pochowane w kamieniu. Podążałeś za tymi wizjami tutaj, mając nadzieję, że znajdziesz to, co spadło przed kimś innym.</p></div></section>"
         },
         "Strider": {
             "name": "Wędrowiec",
@@ -648,11 +655,31 @@
         },
         "Sunfire Descendant": {
             "name": "Potomek Słonecznego Ognia",
-            "description": "<p>Twoja rodzina od niepamiętnych czasów skrywa długą i haniebną tajemnicę; jesteś potomkiem niesławnego dziedzictwa starożytnych Aedirów. Być może twoja rodzina służyła niegdyś Aedirom lub była w jakiś sposób związana z ich kulturą, a może twoi przodkowie w niezwykły sposób przetrwali wydarzenia związane z Wielkim Rozłamem. Obecnie znasz starożytne sekrety Imperium Słonecznego Ognia Aedirów, które niegdyś rządziło światem Ember, i potrafisz rozpoznać ruiny oraz artefakty pozostawione po jego upadku. Być może posiadasz rodzinną pamiątkę lub nauczono cię starożytnego sekretnego hasła.</p><p>Masz ograniczoną wiedzę na temat zaginionej kultury Aedirów, potrafisz określić właściwości niektórych starożytnych artefaktów magicznych i jesteś mistrzem w utrzymywaniu tajemnic oraz intryg. </p><p><br class=\"Apple-interchange-newline\" /></p>"
+            "description": "<p>Twoja rodzina trzymała długi, wstydliwy sekret dla nieliczonych pokoleń; zstępujesz z niesławnego dziedzictwa starożytnego Edytora. Twoja rodzina może kiedyś służył Edytor lub był częścią kultury w jakiś sposób, lub twoi przodkowie mogą w jakiś sposób przetrwały wydarzenia Shattering. Masz teraz starożytne tajemnice Imperium Sunfire Edyra, który kiedyś rządził światem Ember, i można rozpoznać ruiny i artefakty pozostawione po tym spadła. Możesz mieć rodziny dziedzica siebie lub zostały nauczone starożytnej tajemnicy. </p><p>Masz bardzo ograniczoną wiedzę o utraconej kulturze Edytora, może określić właściwości niektórych starożytnych artefaktów magicznych, i są wysoce biegli w utrzymywaniu tajemnic i intrygi.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"reclaimLegacy\"><p><strong>Reclaim Legacy.</strong> Nosisz ciężki ciężar starożytnej linii krwi, wzgardzony przez większość świata za spowodowanie roztrzaskiwania. Przez całe życie, zachowałeś swój rodowód w tajemnicy, ale jesteś zdeterminowany, aby odkryć sekrety Edytora, aby udowodnić, że twoi ludzie nie byli aroganckimi potworami wszyscy twierdzą, że były.</p></div><div class=\"origin-story\" data-origin-story=\"huntingDeceivers\"><p><strong>Polowanie na zwodzicieli.</strong> Podczas gdy inni potomkowie niosą winę i wstyd, twoja dusza płonie z wściekłości na tych, którzy skręcili spuściznę Edytora. Słyszałeś plotki o tych, którzy nie tylko chcą przywrócić Imperium Słonecznego, ale również skręcić go do ich bezbożnych celów. Zatrzymasz się na niczym, aby znaleźć je i zniszczyć je w imię swoich jednorocznych, dumnych i szlachetnych przodków. </p></div><div class=\"origin-story\" data-origin-story=\"unearthSecret\"><p><strong>Uneith the Secret.</strong> Twoja rodzina powiedziała ci kiedyś o długo utrzymanym sekrecie Edytora, magiczne źródło energii powiedział do zasilania wszystkich imperiów technologii. Zagubiony do czasu przez tysiące lat, każdy, kto go znajdzie będzie w stanie dowodzić przytłaczającą moc swoich armii, broni i magii, i szukasz go od tego czasu.</p></div></section>"
         },
         "Tactical Planner": {
             "name": "Taktyk",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Waerd naucza, że bitwa jest wygrana przed pierwszym ostrzem jest rysowana. Podczas @Rule[actions.rest] można @Action[Compendium.ember.crucible-character.Item.emberTacticalPla formulatePlan] dla swojej drużyny, a później @Action[Compendium.ember.crucible-character.Item.emberTacticalPla enactPlan], gdy nadejdzie moment.</p>",
+            "actions": {
+                "formulatePlan": {
+                    "name": "Opracuj plan",
+                    "description": "<p>Spędzasz dwie godziny badając teren przed sobą i mocne strony swoich towarzyszy, przygotowując plan bojowy. Plan pozostaje gotowy na 24 godzin lub do czasu wprowadzenia go.</p>",
+                    "effects": [
+                        {
+                            "name": "Opracowany plan"
+                        }
+                    ]
+                },
+                "enactPlan": {
+                    "name": "Wprowadź plan w życie",
+                    "description": "<p>Jeśli Mistrz Gry zgodzi się, że plan nadal pasuje do sytuacji, każdy członek drużyny zyskuje @Rule[dice.boon]{+1 Korzyść} na czekach na 10 minut.</p>",
+                    "effects": [
+                        {
+                            "name": "Plan bitwy"
+                        }
+                    ]
+                }
+            }
         },
         "Tayan": {
             "name": "Tayanczyk",
@@ -664,12 +691,12 @@
         },
         "Thornling Lineage": {
             "name": "Rodowód Cierniaka",
-            "description": "<p>Biologia włóknista Cierniaków charakteryzuje się niezwykłą odpornością, zapewniając następujące korzyści:</p><ul><li><p>Twój <strong>Pancerz</strong> nie może spaść poniżej 6, niezależnie od rodzaju noszonego wyposażenia.</p></li><li><p>Otrzymane obrażenia od <strong>upadku</strong> zostają zmniejszone o połowę, zanim zostaną zastosowane inne odporności.</p></li></ul>",
+            "description": "<p>Biologia włóknista Cierniaków charakteryzuje się niezwykłą odpornością, zapewniając następujące korzyści:</p><ul><li><p>Twoja obrona @Rule[defense.armor] nie może być poniżej 6 bez względu na to, jaki sprzęt nosisz.</p></li><li><p>Obrażenia od @Rule[actions.fall]{Spadanie} zmniejsz o połowę przed uwzględnieniem pozostałych odporności.</p></li></ul>",
             "actions": {
-                "Thornbark": {
+                "thornbark": {
                     "name": "Cierniowa kora",
+                    "description": "<p>Gdy ktoś atakuje cię wręcz, możesz sprawić, że z twojego ciała wyrosną ostre kolce. Przez minutę otrzymujesz poniższe korzyści.</p><ul><li><p>Gdy wróg zaatakuje cię wręcz, a wynikiem będzie <strong>Trafienie</strong> lub <strong>Draśnięcie</strong>, doznaje w odwecie obrażeń równych wartości twojej cechy @Rule[ability.toughness].</p></li><li><p>Próby <strong>Chwytu</strong> lub <strong>Odepchnięcia</strong> powodują, że otrzymujesz <strong>+2 Zguby</strong>.</p></li></ul><p>Efekty tej akcji dotyczą ataku, który wywołał reakcję.</p><p><strong>ALPHA ONE</strong>: Efekty Cierniowej kory nie są jeszcze w pełni zautomatyzowane.</p>",
                     "condition": "Jesteś celem ataku wręcz.",
-                    "description": "<p>Gdy zostaniesz zaatakowany w walce wręcz, możesz sprawić, że z twojego ciała wyrosną kolczaste wyrostki. Przez jedną minutę zyskujesz następujące korzyści.</p><ul><li><p>Ataki wręcz, które <strong>trafiają</strong> lub powodują <strong>otarcie</strong>, sprawiają, że w odwecie zadajesz atakującemu obrażenia równe twojej wartości cechy <strong>Wytrzymałości</strong>.</p></li><li><p>Próby <strong>Chwytu</strong> lub <strong>Odepchnięcia</strong> powodują, że otrzymujesz <strong>+2 Zguby</strong>.</p></li></ul><p>Efekty tej akcji dotyczą ataku, który wywołał reakcję.</p><p><strong>ALPHA ONE</strong>: Efekty Cierniowej kory nie są jeszcze w pełni zautomatyzowane.</p>",
                     "effects": [
                         {
                             "name": "Cierniowa kora"
@@ -684,23 +711,19 @@
         },
         "Underworld Mechanic": {
             "name": "Mechanik podziemia",
-            "description": "<p>Przeżyłeś lub spędziłeś czas w mrocznych zakamarkach jednej z największych tajemnic świata – kolosalnej miejskiej struktury znanej jako Sfera. Nauczyłeś się naprawiać, konserwować i konstruować wszelkiego rodzaju maszyny, urządzenia i mechanizmy. Obejmuje to konstrukcje, ale także urządzenia wytwarzające energię lub dokonujące cudownych wyczynów inżynieryjnych, przypominających magię. Niestety, być może prowadziłeś również przestępcze życie, robiąc wszystko, by przetrwać politykę gangów, która nęka mroczną ciemność, którą kiedyś nazywałeś domem, i po drodze nauczyłeś się kilku bardziej wątpliwych umiejętności.<br /><br />Posiadasz wiedzę na temat wielu różnych rodzajów maszyn i potrafisz je naprawiać, konserwować lub utrzymywać w dobrym stanie łatwiej niż inni śmiertelnicy. Ponadto potrafisz rozpoznawać pułapki i masz wrodzoną umiejętność radzenia sobie w niebezpiecznych sytuacjach.</p>"
-        },
-        "Urban Resourcefulness": {
-            "name": "Miejska zaradność",
-            "description": "<p><strong>BETA TWO</strong>: Ta umiejętność nie została jeszcze dostosowana do mechaniki trybu Crucible.</p>"
+            "description": "<p>Przetrwałeś lub spędziłeś czas w podziemiach jednej z największych tajemnic świata, kolosalnej struktury miasta znanej jako Sfera. Nauczyłeś się jak naprawić, utrzymać i skonstruować wszystkie rodzaje maszyn, urządzeń i urządzeń. Obejmuje to konstrukcje, jak również urządzenia, które produkują moc lub wykonują wspaniałe wyczyny inżynieryjne podobne do magii. Niestety, można również żyć życiem przestępczym, robiąc wszystko, aby przetrwać gangsterskiej polityki, która plaga mroczne ciemności kiedyś nazywany domem, i nauczył się kilka bardziej wątpliwych umiejętności po drodze. <br><br>Znasz wiele rodzajów maszyn i możesz je naprawić, naprawić lub utrzymać łatwiej niż inni śmiertelnicy. Możesz również rozpoznać pułapki i mieć wrodzoną zdolność do radzenia sobie w niebezpiecznych sytuacjach.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"escapingUnderworld\"><p><strong>Ucieczka Zaświatów.</strong> Przetrwałeś labiryntowe warstwy Sfery, naprawiając maszyny dla każdego, kto mógł sobie pozwolić na Ciebie, i przez pewien czas cieszył się miarą sukcesu - ale jeśli pobyt w grze wystarczająco długo, trzeba stracić, i stracił duży. Ty majstrował z czymś nigdy nie powinien był znaleźć, i byłeś zmuszony do ucieczki. Niestety, ktoś lub coś ze Sfery wydaje się, że poszedł za tobą.</p></div><div class=\"origin-story\" data-origin-story=\"understandSphere\"><p><strong>Zrozumienie Sfery.</strong> Każdy w Sfery uczy się żyć wokół swoich obcych maszyn. Nauczyłeś się koksować tajne korytarze otwarte, obudzić uśpione konstrukcje i utrzymać starożytnych mechanizmów pompowania, ale nic z tego nie powiedział, kto zbudował to miejsce, lub dlaczego. Zmęczony byciem otoczonym przez nieuprzejme umysły, wyruszył się znaleźć prawdę w odległych ziemiach wśród tych z wiedzą o przeszłości i tajemnic kosmosu.</p></div><div class=\"origin-story\" data-origin-story=\"traceParts\"><p><strong>Ślad Części.</strong> Spędziłeś lata trzymając kawałki Sfery żywe, nie rozumiejąc nigdy, co zostały zbudowane do zrobienia. Ostatnio widziałeś szkice starożytnego mechanizmu, zbudowany z komponentów szokująco podobne do tych pochowanych głęboko w Sfery. Przybyłeś, aby znaleźć ten mechanizm i ustalić, czy podobieństwo jest tylko zbiegiem okoliczności... lub dowody, że Sfera nie jest tak unikalny, jak wszyscy wierzą.</p></div></section>"
         },
         "Vrjnhar": {
-            "name": "Vrinhar",
+            "name": "Vrjnhar",
             "description": "<p>@Embed[JournalEntry.emberAncestries0.JournalEntryPage.0YvoRkcs1BxtRiQz inline overview]</p>"
         },
         "Vrjnhar Lineage": {
             "name": "Rodowód Vrinhar",
             "description": "<p>Gdy atak skierowany przeciwko tobie kończy się <strong>otarciem</strong>, chronisz się, przyjmując cios na swoją wspaniałą brodę, która w pełni zabezpiecza cię przed obrażeniami, jakie w innym przypadku zadałoby ci otarcie.</p>",
             "actions": {
-                "Formidable Stamina": {
+                "formidableStamina": {
                     "name": "Niezwykła wytrzymałość",
-                    "description": "<p>Czerpiesz z niesamowitych rezerw energii, by walczyć dalej, nawet gdy jesteś już wyczerpany. Przez pewien czas, za każdym razem, gdy wyczerpiesz swój zapas <strong>punktów akcji</strong>, masz 25% szansy na natychmiastowe odzyskanie jednego <strong>punktu akcji</strong>.</p>",
+                    "description": "<p>Czerpiesz z niewiarygodnych rezerw energii, aby utrzymać walkę poza punktem wyczerpania. Przez pewien czas, za każdym razem, gdy wyczerpiesz swój basen @Rule[resource.action] punktów, masz 25% szansę natychmiast odzyskać jeden @Rule[resource.action] punktów.</p>",
                     "effects": [
                         {
                             "name": "Niezwykła wytrzymałość"
@@ -725,9 +748,9 @@
             "name": "Rodowód Wirruna",
             "description": "<p>Jesteś odporny na działanie ekstremalnego zimna. Twoje widzenie nie jest ograniczone przez mgłę, zamglenie, śnieg ani inne zjawiska atmosferyczne.</p><p><strong>Alpha One:</strong> Ten efekt widzenia nie został jeszcze zautomatyzowany.</p>",
             "actions": {
-                "Implacable Hunter": {
+                "implacableHunter": {
                     "name": "Nieustępliwy łowca",
-                    "description": "<p>Wybierasz jedną widoczną dla ciebie istotę jako swój cel.</p><ul><li><p>Otrzymujesz <strong>+2 korzyści </strong>do każdego rzutu <strong>Świadomości</strong>lub <strong>Dziczy</strong>, który dotyczy ustalenia jej lokalizacji.</p></li><li><p>Kiedy w swojej turze zbliżysz się do swojej ofiary, zyskujesz <strong>+2 korzyści</strong> do następnego rzutu ataku wykonanego przeciwko ofierze w tej samej turze.</p></li></ul>",
+                    "description": "<p>Wybierasz jedną widoczną dla ciebie istotę jako swój cel.</p><ul><li><p>Zyskujesz <strong>+2 Boons</strong> do każdego @Rule[skill.awareness] lub @Rule[skill.wilderness] rolki, która dotyczy identyfikacji jej lokalizacji.</p></li><li><p>Kiedy w swojej turze zbliżysz się do swojej ofiary, zyskujesz <strong>+2 korzyści</strong> do następnego rzutu ataku wykonanego przeciwko ofierze w tej samej turze.</p></li></ul>",
                     "effects": [
                         {
                             "name": "Nieustępliwy łowca"
@@ -737,34 +760,38 @@
             }
         },
         "Zeph": {
-            "name": "Zef",
+            "name": "Zeph",
             "description": "<p>@Embed[JournalEntry.emberAncestries0.JournalEntryPage.eyvVaX4c1rMos0ws inline overview]</p>"
         },
         "Zeph Lineage": {
             "name": "Rodowód Zefa",
-            "description": "<p>Znasz <strong>Runę Burzy</strong> i potrafisz jej używać do tworzenia zaklęć.</p><p>Maska Zefa posiada ograniczoną zdolność do nadprzyrodzonej plastyczności. Możesz nieznacznie zmieniać swoją maskę, aby ułatwić komunikację i wyrazić emocje. Po śmierci pozostaje tylko twoja maska. Twoja maska traktowana jest jako twoje szczątki fizyczne w przypadku zaklęć lub efektów magicznych skierowanych przeciwko zmarłej istocie.</p><p>Niezgłębiona natura twojej maski utrudnia odgadnięcie twoich intencji. Podczas wyzwań społecznych, <strong>testy Świadomości</strong> mające na celu odgadnięcie twoich motywów otrzymują <strong>+2 zguby</strong>.</p>",
+            "description": "<p>Twoje ciało jest wirlingiem gale związane z maską w jego jądrze. Kiedy umrzesz, tylko maska pozostaje, i liczy się jako swoje fizyczne pozostałości do celów zaklęć lub efektów magicznych, które skierowane zmarłego stworzenia.</p><p>Poza walką, możesz zmienić maskę w jedną z trzech wizji, które trzymasz, dopóki nie ukształtujesz drugiej.</p>",
             "actions": {
-                "Inscrutable Visage": {
+                "windborneEscape": {
+                    "name": "Ucieczka z wiatrem",
+                    "description": "<p>Magiczne wiatry runy Storm mieszają się z twoim ciałem, które rozprzestrzenia się w blasku i regeneruje gdzieś w pobliżu. Przesuwasz się do swojego <strong>Stride</strong> bez wydawania @Rule[resource.action] lub swobodnego ruchu, a ten ruch nie prowokuje żadnego @Action[default reactiveStrike].</p><p>W trakcie reform, jesteś wolny od @Condition[overrun], @Condition[prone], @Condition[restrained], @Condition[slowed], @Condition[staggered] i @Condition[stunned] warunków. Możesz użyć tej akcji podczas @Condition[restrained].</p>"
+                },
+                "inscrutableVisage": {
                     "name": "Niezgłębiona twarz",
-                    "description": "<p>Twoja maska przybiera nieodgadniony wyraz twarzy.</p><ul><li><p>Zyskujesz <strong>+2 korzyści</strong> do wszystkich zastosowań umiejętności <strong>Oszustwa</strong>.</p></li><li><p>Twój <strong>refleks</strong> wzrasta o +2.</p></li></ul><p>W danym momencie możesz mieć aktywny tylko jeden wyraz twarzy maski.</p>",
+                    "description": "<p>Twoja maska zamienia się w nieczytelny spokój. Zyskujesz <strong>+2 Boons</strong> do @Rule[skill.deception] czeków i +1 do swojej @Rule[defense.reflex] obrony.</p>",
                     "effects": [
                         {
                             "name": "Niezgłębiona twarz"
                         }
                     ]
                 },
-                "Menacing Visage": {
+                "menacingVisage": {
                     "name": "Groźne spojrzenie",
-                    "description": "<p>Twoja maska przybiera groźny wyraz twarzy.</p><ul><li><p>Zyskujesz <strong>+2 korzyści</strong> do wszystkich zastosowań umiejętności <strong>Zastraszania</strong>.</p></li><li><p>Twoja <strong>Wytrwałość</strong> wzrasta o +2.</p></li></ul><p>W danym momencie możesz mieć aktywny tylko jeden wyraz twarzy maski.</p>",
+                    "description": "<p>Twoja maska zamienia się w przerażający szał. Zyskujesz <strong>+2 Boons</strong> do @Rule[skill.intimidation] czeków i +1 do swojej @Rule[defense.fortitude] obrony.</p>",
                     "effects": [
                         {
                             "name": "Groźne spojrzenie"
                         }
                     ]
                 },
-                "Beguiling Visage": {
+                "beguilingVisage": {
                     "name": "Urzekająca twarz",
-                    "description": "<p>Twoja maska przybiera urzekający wyraz twarzy.</p><ul><li><p>Zyskujesz <strong>+2 korzyści</strong> do wszystkich zastosowań umiejętności <strong>Perswazja</strong>.</p></li><li><p>Twoja <strong>Wola</strong> wzrasta o +2.</p></li></ul><p>W danym momencie możesz mieć aktywny tylko jeden wyraz twarzy maski.</p>",
+                    "description": "<p>Twoja maska zmiękcza ciepły, rozbrajający uśmiech. Zyskujesz <strong>+2 Boons</strong> do @Rule[skill.diplomacy] czeków i +1 do swojej @Rule[defense.willpower] obrony.</p>",
                     "effects": [
                         {
                             "name": "Urzekająca twarz"
@@ -775,10 +802,30 @@
         }
     },
     "mapping": {
-        "description": "system.description",
+        "description": {
+            "path": "system.description",
+            "converter": "emberDescription"
+        },
         "actions": {
             "path": "system.actions",
-            "converter": "actions_converter"
+            "converter": "emberActions"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "document",
+            "documentType": "ActiveEffect",
+            "cardinality": "many",
+            "mapping": {
+                "adjective": "system.adjective",
+                "actions": {
+                    "path": "system.actions",
+                    "converter": "emberActions"
+                },
+                "changes": {
+                    "path": "system.changes",
+                    "converter": "emberEffectLabels"
+                }
+            }
         }
     }
 }

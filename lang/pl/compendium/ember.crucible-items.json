@@ -5,9 +5,50 @@
         "Consumables": "Przedmioty eksploatacyjne",
         "Equipment": "Wyposażenie",
         "Ingredients": "Składniki",
-        "Plot Items": "Elementy fabuły",
+        "Plot Items": "Przedmioty fabularne",
         "Tools": "Narzędzia",
         "Treasure": "Skarb",
         "Weapons": "Bronie"
+    },
+    "entries": {
+        "Drake Scales": {
+            "name": "Łuski draka",
+            "description": {
+                "public": "<p>Szorstka, bladozielona skóra pokryta grubymi, zachodzącymi na siebie łuskami. Jest twarda jak gotowana skóra. Płatnerze cenią ją jako materiał na pancerz łuskowy.</p>"
+            }
+        },
+        "V'mar Antlers": {
+            "name": "Poroże V'mara",
+            "description": {
+                "public": "<p>Stwardniałe poroże V'mara. Nasycono je magiczną energią, która chroni je przed fizycznymi uszkodzeniami.</p>"
+            }
+        }
+    },
+    "mapping": {
+        "description": {
+            "path": "system.description",
+            "converter": "emberDescription"
+        },
+        "actions": {
+            "path": "system.actions",
+            "converter": "emberActions"
+        },
+        "effects": {
+            "path": "effects",
+            "converter": "document",
+            "documentType": "ActiveEffect",
+            "cardinality": "many",
+            "mapping": {
+                "adjective": "system.adjective",
+                "actions": {
+                    "path": "system.actions",
+                    "converter": "emberActions"
+                },
+                "changes": {
+                    "path": "system.changes",
+                    "converter": "emberEffectLabels"
+                }
+            }
+        }
     }
 }
