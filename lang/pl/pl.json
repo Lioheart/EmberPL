@@ -165,7 +165,7 @@
   "NextTooltip": "Wymagane do awansu na następną rangę"
 },
 "EMBER.CALENDAR": {
-  "ADVANCE": "Naprzód",
+  "ADVANCE": "Przesuń czas",
   "REWIND": "Wstecz",
   "WORLD": "Mapa świata",
   "COSMOS": "Mapa kosmosu",

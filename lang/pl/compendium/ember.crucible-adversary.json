@@ -434,7 +434,7 @@
         },
         "Sight Without": {
             "name": "Widzenie bez oczu",
-            "description": "<p>@ref[actor.name]{Stworzenie} nie ma oczu, uszu ani ust. Nie można jej objąć stanami @Condition[blinded], @Condition[silenced] ani @Condition[deafened]. Posiada zasięg ślepowidzenia wynoszący 60 stóp i może porozumiewać się telepatycznie z dowolną jedną lub wszystkimi istotami znajdującymi się w promieniu 120 stóp od niej.</p>"
+            "description": "<p>@ref[actor.name]{Stworzenie} nie ma oczu, uszu ani ust. Nie podlega stanom @Condition[blinded], @Condition[silenced] ani @Condition[deafened]. Ma ślepowidzenie w zasięgu 60 stóp. Może porozumiewać się telepatycznie z pojedynczymi istotami albo ze wszystkimi istotami w promieniu 120 stóp.</p>"
         },
         "Sitherian": {
             "name": "Sitherian",

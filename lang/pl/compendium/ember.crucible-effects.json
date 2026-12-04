@@ -58,8 +58,8 @@
             "description": "<p>Ciało dotkniętej istoty powoli przekształca się w świecącą, krystaliczną substancję pod wpływem dotyku Tajemniczej Relikwii. Przemiana ta jest bolesna i postępująca – powoduje twardnienie kończyn i nieubłaganie rozprzestrzenia się w kierunku rdzenia.</p><ul><li><p>Osoba dotknięta tym efektem cierpi z powodu stanu @Condition[slowed], gdy krystaliczna sztywność ogarnia jej ciało.</p></li><li><p>Kruchy kryształ łatwo ulega rozbiciu i korozji: osoba dotknięta tym efektem jest <strong>Podatna</strong> na obrażenia <strong>obuchowe</strong> i <strong>kwasowe</strong>, a jej odporność na każde z nich wynosi -5.</p></li><li><p>Z drugiej strony świecący kryształ pochłania światło, zapewniając +10 Odporności na <strong>promieniowanie</strong>.</p></li></ul>"
         },
         "The Bewilderment": {
-            "name": "Zdezorientowanie",
-            "description": "<p>Umysł dotkniętej istoty ogarnia @UUID[JournalEntry.pod4PApXHuZgXwHo.JournalEntryPage.jw0mOUcqhJPRajUY]{Zdezorientowanie} – pełzający, tajemniczy zamęt, który nie ustępuje.</p><ul><li><p>Osoba dotknięta klątwą cierpi na stan @Condition[disoriented] tak długo, jak długo trwa klątwa.</p></li><li><p>Maksymalne <strong>Morale</strong> dotkniętej istoty zostaje zmniejszona o połowę.</p></li><li><p>Osłabione mechanizmy obronne umysłu sprawiają, że dotknięta istota staje się <strong>Podatna</strong> na obrażenia od <strong>Zepsucia</strong>, tracąc -5 do odporności.</p></li></ul>"
+            "name": "Zamęt",
+            "description": "<p>Umysł istoty opanowuje @UUID[JournalEntry.pod4PApXHuZgXwHo.JournalEntryPage.jw0mOUcqhJPRajUY]{Zamęt}, magiczna mgła, która stopniowo spowija myśli i nie ustępuje.</p><ul><li><p>Istota pozostaje w stanie @Condition[disoriented], dopóki trwa klątwa.</p></li><li><p>Maksymalne <strong>Morale</strong> istoty spada o połowę.</p></li><li><p>Klątwa osłabia obronę umysłu. Istota jest <strong>Podatna</strong> na obrażenia od <strong>Zepsucia</strong> i otrzymuje karę -5 do odporności na te obrażenia.</p></li></ul>"
         },
         "Blessing of Aythorn": {
             "name": "Błogosławieństwo Aythorna",

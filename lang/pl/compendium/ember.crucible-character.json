@@ -1,7 +1,7 @@
 {
     "label": "Opcje postaci Ember",
     "folders": {
-        "Ancestries": "Pochodzenia",
+        "Ancestries": "Pochodzenie",
         "Ancestry Features": "Zdolności pochodzenia",
         "Attunements": "Dostrojenia",
         "Culture Features": "Kultury pochodzenia",
@@ -34,7 +34,7 @@
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.3Oywe0peo57dQT9j]{Akona}, Roztrzaskanego Księżyca, i jego filozoficznego ideału <strong>Dyscypliny</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia <strong>Kłute</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberAkonAttunem akonForesight], która pozwala ci przewidzieć wynik rzutu i odzyskać <strong>Skupienie</strong>, jeśli masz rację.</p></li><li><p><strong>Ranga 3</strong>: Twoja obrona <strong>Parowanie</strong> wzrasta o 1 za każdą rangę dostrojenia powyżej 2.</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Akońską</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Kinetyki</strong>. Zaklęcie automatycznie zadaje ten typ obrażeń fizycznych, na który wróg jest najbardziej podatny.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz reakcję @Action[Compendium.ember.crucible-character.Item.emberAkonAttunem akonInevitability], która oznacza wroga i wymusza ujawnienie jego strategii na początku każdej Rundy.</p></li></ul>",
             "actions": {
                 "akonForesight": {
-                    "name": "Przewidywanie",
+                    "name": "Profetyzm",
                     "description": "<p>Zanim jakakolwiek postać wykona akcję w rundzie walki, ogłoś na głos konkretną prognozę: określona postać wykona określoną akcję i osiągnie jeden z dwóch wyników: <strong>Sukces</strong> lub <strong>Porażka</strong>. Jeśli prognoza się sprawdzi, możesz wykorzystać tę reakcję, aby odzyskać <strong>+1 punkt skupienia</strong>.</p>",
                     "condition": "Stworzenie wykonuje akcję, którą wcześniej zadeklarowałeś."
                 },
@@ -60,7 +60,7 @@
             "actions": {
                 "tyraphicTransformation": {
                     "name": "Transformacja tyraficzna",
-                    "description": "<p>Możesz przybrać tymczasowy wygląd i zdolności Tyrafema, przyjmując nieziemską postać. Podczas przemiany zyskujesz następujące korzyści.</p><ul><li><p>Zyskujesz odporność na <strong>Radiant</strong> uszkodzenia równe 2 razy twój poziom.</p></li><li><p>Twoje ataki dają dodatkowe <strong>Radiant</strong> szkody równe połowie @Rule[ability.presence].</p></li><li><p>Zyskujesz <strong>+2 Boons</strong> do korzystania z @Rule[skill.intimidation] umiejętności.</p></li></ul><p>Możesz zakończyć tę przemianę przed upływem pełnego czasu trwania w swojej turze bez żadnych kosztów.</p>",
+                    "description": "<p>Możesz przybrać tymczasowy wygląd i zdolności Tyrafema, przyjmując nieziemską postać. Podczas przemiany zyskujesz następujące korzyści.</p><ul><li><p>Zyskujesz odporność na <strong>Radiant</strong> uszkodzenia równe 2 razy twój poziom.</p></li><li><p>Twoje ataki dają dodatkowe <strong>Radiant</strong> szkody równe połowie @Rule[ability.presence].</p></li><li><p>Zyskujesz <strong>+2 Korzyści</strong> w testach umiejętności @Rule[skill.intimidation].</p></li></ul><p>Możesz zakończyć tę przemianę przed upływem pełnego czasu trwania w swojej turze bez żadnych kosztów.</p>",
                     "effects": [
                         {
                             "name": "Transformacja tyraficzna"
@@ -120,7 +120,7 @@
         },
         "Caravanner": {
             "name": "Karawaniarz",
-            "description": "<p>Handel między wieloma miastami Ember i jego różnorodne i rozproszone kultury jest często podejmowane przez niekończący się marsz różnych i różnych lądowych przyczep kempingowych. Być może podróżowałeś na długie odległości z karawanem w przeszłości, ucząc się wirować monetę w dłoni lub ponownie grupy z opowieścią. Jesteś również prawdopodobnie keen- eyes, a po latach skanowania horyzontu na niebezpieczeństwo, można wyczuć kłopoty z odległości mili.</p><p>Masz bystre oko i potrafisz dostrzec ukryte zagrożenia wokół siebie, zarówno te bliskie, jak i dalekie. Masz silny instynkt przetrwania i potrafisz utrzymać się przy życiu podczas podróży po dzikich terenach.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findMissingCaravan\"><p><strong>Znajdź zaginioną karawanę.</strong> Karawana, z którą kiedyś podróżowałeś nigdy nie dotarł do miejsca przeznaczenia. Może to mieć ze sobą przyjaciela, ważną paczkę, lub coś innego cennego dla Ciebie. Podążasz szlakiem do niekontrolowanej granicy, często wrogo nastawiony dla podróżników - jednak pomimo niebezpieczeństwa, czułeś się zmuszony przyjść tutaj i zbadać zniknięcie. Z szczęściem, można odzyskać coś z tego, co zostało utracone.</p></div><div class=\"origin-story\" data-origin-story=\"openNewRoute\"><p><strong>Otwórz nową trasę.</strong> Pochodzisz z odległej ziemi, jednej geograficznie odłączonej od Płaskowyż Arctus i bogactwo Humain. W imieniu obcej władzy, merkantylnej gildii lub ambitnego patrona, masz zamiar stworzyć nową formalną trasę handlową z jednym z wielkich domów handlowych.</p></div><div class=\"origin-story\" data-origin-story=\"deliverLastParcel\"><p><strong>Dostarczenie Ostatniej Parcel.</strong> Przed rozstaniem się z starym karawanem, zostały powierzone z paczki, która nie została dostarczona. Być może jego właściciel zmarł, cel zmienił ręce, lub to, co wewnątrz okazało się więcej kłopotów niż było warte. Nadal nosić go, owinięte i zapieczętowane, czekając na właściwą osobę... lub właściwej ceny. </p></div></section>"
+            "description": "<p>Handel między wieloma miastami Ember i jego różnorodne i rozproszone kultury jest często podejmowane przez niekończący się marsz różnych i różnych lądowych przyczep kempingowych. Być może podróżowałeś na długie odległości z karawanem w przeszłości, ucząc się wirować monetę w dłoni lub ponownie grupy z opowieścią. Jesteś również prawdopodobnie keen- eyes, a po latach skanowania horyzontu na niebezpieczeństwo, można wyczuć kłopoty z odległości mili.</p><p>Masz bystre oko i potrafisz dostrzec ukryte zagrożenia wokół siebie, zarówno te bliskie, jak i dalekie. Masz silny instynkt przetrwania i potrafisz utrzymać się przy życiu podczas podróży po dzikich terenach.</p><section class=\"origin-stories\"><h3>Opowieści o pochodzeniu</h3><div class=\"origin-story\" data-origin-story=\"findMissingCaravan\"><p><strong>Znajdź zaginioną karawanę.</strong> Karawana, z którą kiedyś podróżowałeś nigdy nie dotarł do miejsca przeznaczenia. Może to mieć ze sobą przyjaciela, ważną paczkę, lub coś innego cennego dla Ciebie. Podążasz szlakiem do niekontrolowanej granicy, często wrogo nastawiony dla podróżników - jednak pomimo niebezpieczeństwa, czułeś się zmuszony przyjść tutaj i zbadać zniknięcie. Z szczęściem, można odzyskać coś z tego, co zostało utracone.</p></div><div class=\"origin-story\" data-origin-story=\"openNewRoute\"><p><strong>Otwórz nową trasę.</strong> Pochodzisz z odległej ziemi, jednej geograficznie odłączonej od Płaskowyż Arctus i bogactwo Ordain. W imieniu obcej władzy, merkantylnej gildii lub ambitnego patrona, masz zamiar stworzyć nową formalną trasę handlową z jednym z wielkich domów handlowych.</p></div><div class=\"origin-story\" data-origin-story=\"deliverLastParcel\"><p><strong>Dostarczenie Ostatniej Parcel.</strong> Przed rozstaniem się z starym karawanem, zostały powierzone z paczki, która nie została dostarczona. Być może jego właściciel zmarł, cel zmienił ręce, lub to, co wewnątrz okazało się więcej kłopotów niż było warte. Nadal nosić go, owinięte i zapieczętowane, czekając na właściwą osobę... lub właściwej ceny. </p></div></section>"
         },
         "Cascilian": {
             "name": "Kaskilijczyk",
@@ -193,7 +193,7 @@
         },
         "Drakon Lineage": {
             "name": "Rodowód Drakona",
-            "description": "<p>Jesteś niezwykle odporny na wpływ Necromancy i magii śmierci. Zaklęcia przy użyciu @UUID[Compendium.crucible.talent.Item.runeDeath0000000]{Runa śmierci} mają <strong>+2 Banes</strong> do ich zaklęcie atak rolls przeciwko tobie.</p><p>Znasz unikalne <strong>Drakonfire</strong> przegięcie, które można dodać do zaklęć za pomocą @UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Runa płomienia}. Zaklęcie rozszerzone Drakonfire kosztuje +1 @Rule[resource.heroism] do odlewania i jest @Rule[action.deadly]. Wykorzystuje swój @Rule[ability.toughness] bonus zdolności, jeśli to jest lepsze niż jego zwykłe skalowanie, i ignoruje ilość każdego celu <strong>Fire</strong> odporność do @Rule[ability.toughness] wynik.</p>"
+            "description": "<p>Masz wyjątkową odporność na nekromancję i magię śmierci. Zaklęcia wykorzystujące @UUID[Compendium.crucible.talent.Item.runeDeath0000000]{Runę śmierci} otrzymują <strong>+2 Zguby</strong> do rzutów ataku przeciwko tobie.</p><p>Znasz unikalne <strong>Drakonfire</strong> przegięcie, które można dodać do zaklęć za pomocą @UUID[Compendium.crucible.talent.Item.runeFlame0000000]{Runa płomienia}. Zaklęcie rozszerzone Drakonfire kosztuje +1 @Rule[resource.heroism] do odlewania i jest @Rule[action.deadly]. Wykorzystuje swój @Rule[ability.toughness] bonus zdolności, jeśli to jest lepsze niż jego zwykłe skalowanie, i ignoruje ilość każdego celu <strong>Fire</strong> odporność do @Rule[ability.toughness] wynik.</p>"
         },
         "Exceptional Taste": {
             "name": "Wyjątkowy smak",
@@ -327,7 +327,7 @@
         },
         "Keth Lineage": {
             "name": "Rodowód Keth",
-            "description": "<p>Czerpiesz radość z nieprzewidywalności i masz talent do przekształcania niekorzystnych sytuacji w korzystne.</p><ul><li><p>Jeśli nie używasz <strong>Umiejętności</strong> działania, Twoja następna akcja zyskuje korzyść <strong>+1 Boon</strong> do rozpoczęcia następnego <strong>Turn</strong>.</p></li><li><p>Jeśli nie trafisz podczas akcji <strong>Ataku</strong>, twoja następna akcja zyskuje <strong>+1 Korzyści</strong> do początku twojej następnej <strong>Tury</strong>.</p></li></ul>",
+            "description": "<p>Czerpiesz radość z nieprzewidywalności i masz talent do przekształcania niekorzystnych sytuacji w korzystne.</p><ul><li><p>Jeśli poniesiesz porażkę podczas akcji wykorzystującej <strong>umiejętność</strong>, następna akcja zyskuje <strong>+1 Korzyść</strong>. Korzyść przepada z początkiem twojej następnej <strong>tury</strong>.</p></li><li><p>Jeśli nie trafisz podczas akcji <strong>Ataku</strong>, twoja następna akcja zyskuje <strong>+1 Korzyści</strong> do początku twojej następnej <strong>Tury</strong>.</p></li></ul>",
             "actions": {
                 "suddenBite": {
                     "name": "Nagłe ugryzienie",
@@ -341,7 +341,7 @@
         },
         "Kiska Lineage": {
             "name": "Rodowód Kiski",
-            "description": "<p>Wtapiasz się bez wysiłku w ciemność. Podczas gdy stoisz w ciemnościach lub ciemnościach, otrzymujesz <strong>+2 Boons</strong> do @Rule[skill.stealth] czeki, w tym te wykonane do @UUID[Compendium.crucible.talent.Item.hide000000000000]{Ukrycie} lub @UUID[Compendium.crucible.talent.Item.sneak00000000000]{Przekradanie}.</p>",
+            "description": "<p>Bez trudu zlewasz się z mrokiem. Gdy przebywasz w słabym świetle lub ciemności, zyskujesz <strong>+2 Korzyści</strong> w testach @Rule[skill.stealth], w tym przy akcjach @UUID[Compendium.crucible.talent.Item.hide000000000000]{Ukrycie} i @UUID[Compendium.crucible.talent.Item.sneak00000000000]{Przekradanie}.</p>",
             "actions": {
                 "nimbleLeap": {
                     "name": "Zwinny skok",
@@ -424,7 +424,7 @@
         },
         "Mistrust of Magic": {
             "name": "Nieufność wobec magii",
-            "description": "<p>Kaskalijczycy są notorycznie nieufni magii, i uczą swoich towarzyszy, aby strzegli swoich umysłów przed nią. Podczas @Rule[actions.rest] można zachować @Action[Compendium.ember.crucible-character.Item.emberMistrustOfM mistrustOfMagic] nad swoją drużyną.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Bane nie jest jeszcze zautomatyzowany. Każdy członek drużyny otrzymuje efekt Nieufności Magii, który śledzi jego czas trwania; Mistrz Gry stosuje Bane, gdy zaklęcie ma na celu tego członka @Rule[defense.willpower].</p>",
+            "description": "<p>Kaskalijczycy są notorycznie nieufni magii, i uczą swoich towarzyszy, aby strzegli swoich umysłów przed nią. Podczas @Rule[actions.rest] można zachować @Action[Compendium.ember.crucible-character.Item.emberMistrustOfM mistrustOfMagic] nad swoją drużyną.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Zgubę stosuje ręcznie Mistrz Gry. Każdy członek drużyny otrzymuje efekt „Nieufność wobec magii”, który odmierza czas jego trwania. Zguba obowiązuje, gdy czar obiera na cel @Rule[defense.willpower] tego członka drużyny.</p>",
             "actions": {
                 "mistrustOfMagic": {
                     "name": "Czujna warta",
@@ -477,11 +477,11 @@
             "description": "<p>Twoja dusza rezonuje z dostrojeniem do @UUID[JournalEntry.emberCosmos00000.JournalEntryPage.zkmWSB32y8Fbc4UL]{Orbisa}, Duchowego Księżyca, i jego filozoficznego ideału <strong>Spontaniczności</strong>.</p><p>Zyskujesz następujące korzyści, które poprawiają się wraz z twoją rangą dostrojenia.</p><ul><li><p><strong>Ranga 1</strong>: Zyskujesz odporność na obrażenia <strong>Psychiczne</strong> równą 2 razy twoja ranga dostrojenia.</p></li><li><p><strong>Ranga 2</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberOrbisAttune orbisChaoticRefraction], która nasyca twoją następną akcję losowymi Korzyściami i Zgubami.</p></li><li><p><strong>Ranga 3</strong>: Twoje maksymalne <strong>Morale</strong> zwiększa się na każdym poziomie o 2 za każdą rangę dostrojenia powyżej 2 (+2 na Randze 3, +4 na Randze 4, +6 na Randze 5).</p></li><li><p><strong>Ranga 4</strong>: Odblokowujesz <strong>Orbisową</strong> fleksję Czaroznastwa, którą można zastosować do zaklęć używających runy <strong>Duszy</strong>. Runa Duszy zadaje wrogom obrażenia <strong>Psychiczne</strong>, jednocześnie nadal zapewniając odnowę Morale sojusznikom.</p></li><li><p><strong>Ranga 5</strong>: Odblokowujesz akcję @Action[Compendium.ember.crucible-character.Item.emberOrbisAttune orbisPandemonium], która atakuje umysły pobliskich wrogów obłędną energią psychiczną.</p></li></ul>",
             "actions": {
                 "orbisChaoticRefraction": {
-                    "name": "Chaotyczne refleksje",
-                    "description": "<p>Wykorzystujesz nieprzewidywalne prądy duchowe Orbis, aby wpłynąć na swoje następne działanie przed końcem następnego Turn z spontanicznych skoków fortuny lub nieszczęścia. Twoje następne działanie zyskuje <strong>+1d4 Boons</strong> i <strong>+1d4-1 Banes</strong>. Podczas spożywania Chaotyczne Refraction przeciwko @Condition[confused] cele, tylko Boons stosuje i Banes są odrzucane.</p>",
+                    "name": "Chaotyczne załamanie",
+                    "description": "<p>Czerpiesz z nieprzewidywalnych prądów duchowych Orbisa. Do końca następnej tury możesz wykorzystać przypływ szczęścia lub pecha w swojej następnej akcji. Otrzymujesz do niej <strong>+1d4 Korzyści</strong> i <strong>+1d4-1 Zgub</strong>. Gdy wykorzystujesz Chaotyczne załamanie przeciw celom @Condition[confused], stosujesz wyłącznie Korzyści.</p>",
                     "effects": [
                         {
-                            "name": "Chaotyczne refleksje"
+                            "name": "Chaotyczne załamanie"
                         }
                     ]
                 },
@@ -570,7 +570,7 @@
         },
         "Resolute Legacy": {
             "name": "Nieugięta spuścizna",
-            "description": "<p>Oaken świętować dziedzictwo wytrwałości i męstwa w obliczu strasznego zagrożenia. Podczas @Rule[actions.rest] można podzielić @Action[Compendium.ember.crucible-character.Item.emberResoluteLeg resoluteLegacy] ze swoją drużyną.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Bane nie jest jeszcze zautomatyzowane. Wymień wybraną kategorię stworzenia, gdy używasz tej akcji. Każdy członek drużyny otrzymuje efekt Resolute Legacy, który śledzi jego czas trwania; Mistrz Gry stosuje Bane, gdy stworzenie tej kategorii atakuje tego członka @Rule[defense.willpower].</p>",
+            "description": "<p>Oaken świętować dziedzictwo wytrwałości i męstwa w obliczu strasznego zagrożenia. Podczas @Rule[actions.rest] można podzielić @Action[Compendium.ember.crucible-character.Item.emberResoluteLeg resoluteLegacy] ze swoją drużyną.</p><h3 class=\"divider\">Uwagi z testów</h3><p>Zgubę stosuje ręcznie Mistrz Gry. Przy użyciu akcji wskaż kategorię stworzeń. Każdy członek drużyny otrzymuje efekt „Nieugięta spuścizna”, który odmierza czas jego trwania. Zguba obowiązuje, gdy stworzenie z wybranej kategorii atakuje @Rule[defense.willpower] tego członka drużyny.</p>",
             "actions": {
                 "resoluteLegacy": {
                     "name": "Opowieści o męstwie",
@@ -750,7 +750,7 @@
             "actions": {
                 "implacableHunter": {
                     "name": "Nieustępliwy łowca",
-                    "description": "<p>Wybierasz jedną widoczną dla ciebie istotę jako swój cel.</p><ul><li><p>Zyskujesz <strong>+2 Boons</strong> do każdego @Rule[skill.awareness] lub @Rule[skill.wilderness] rolki, która dotyczy identyfikacji jej lokalizacji.</p></li><li><p>Kiedy w swojej turze zbliżysz się do swojej ofiary, zyskujesz <strong>+2 korzyści</strong> do następnego rzutu ataku wykonanego przeciwko ofierze w tej samej turze.</p></li></ul>",
+                    "description": "<p>Wybierasz jedną widoczną dla ciebie istotę jako swój cel.</p><ul><li><p>Zyskujesz <strong>+2 Korzyści</strong> w rzutach @Rule[skill.awareness] lub @Rule[skill.wilderness] wykonywanych w celu ustalenia położenia celu.</p></li><li><p>Kiedy w swojej turze zbliżysz się do swojej ofiary, zyskujesz <strong>+2 korzyści</strong> do następnego rzutu ataku wykonanego przeciwko ofierze w tej samej turze.</p></li></ul>",
                     "effects": [
                         {
                             "name": "Nieustępliwy łowca"
@@ -773,7 +773,7 @@
                 },
                 "inscrutableVisage": {
                     "name": "Niezgłębiona twarz",
-                    "description": "<p>Twoja maska zamienia się w nieczytelny spokój. Zyskujesz <strong>+2 Boons</strong> do @Rule[skill.deception] czeków i +1 do swojej @Rule[defense.reflex] obrony.</p>",
+                    "description": "<p>Twoja maska przybiera niewzruszony wyraz. Zyskujesz <strong>+2 Korzyści</strong> w testach @Rule[skill.deception] oraz +1 do obrony @Rule[defense.reflex].</p>",
                     "effects": [
                         {
                             "name": "Niezgłębiona twarz"
@@ -782,7 +782,7 @@
                 },
                 "menacingVisage": {
                     "name": "Groźne spojrzenie",
-                    "description": "<p>Twoja maska zamienia się w przerażający szał. Zyskujesz <strong>+2 Boons</strong> do @Rule[skill.intimidation] czeków i +1 do swojej @Rule[defense.fortitude] obrony.</p>",
+                    "description": "<p>Twoja maska przybiera groźny wyraz. Zyskujesz <strong>+2 Korzyści</strong> w testach @Rule[skill.intimidation] oraz +1 do obrony @Rule[defense.fortitude].</p>",
                     "effects": [
                         {
                             "name": "Groźne spojrzenie"
@@ -791,7 +791,7 @@
                 },
                 "beguilingVisage": {
                     "name": "Urzekająca twarz",
-                    "description": "<p>Twoja maska zmiękcza ciepły, rozbrajający uśmiech. Zyskujesz <strong>+2 Boons</strong> do @Rule[skill.diplomacy] czeków i +1 do swojej @Rule[defense.willpower] obrony.</p>",
+                    "description": "<p>Twoja maska nabiera ciepłego, rozbrajającego wyrazu. Zyskujesz <strong>+2 Korzyści</strong> w testach @Rule[skill.diplomacy] oraz +1 do obrony @Rule[defense.willpower].</p>",
                     "effects": [
                         {
                             "name": "Urzekająca twarz"

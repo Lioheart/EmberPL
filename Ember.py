@@ -80,6 +80,7 @@ ADVENTURE_MAPPING = {
     "journals": documents("journal", "JournalEntry", {
         "pages": documents("pages", "JournalEntryPage", {
             **PAGE_FIELDS,
+            "encounterTokenNames": converter("system.encounter.tokens", "emberEncounterTokens"),
             "outcomes": converter(
                 "system.outcomes", "structured", cardinality="many", key="id",
                 mapping={"label": "label", "summary": "summary"},
@@ -228,9 +229,13 @@ def export_actor(actor):
 
 def export_page(page):
     entry = text_fields(page, {"name": "name", **PAGE_FIELDS})
+    system = page.get("system", {})
+    encounter = system.get("encounter") or {}
+    spawns = [spawn for group in encounter.get("tokens", []) for spawn in group.get("actors", [])]
+    add(entry, "encounterTokenNames", labels(spawns, "tokenData.name"))
     add(entry, "outcomes", {
         outcome["id"]: texts(outcome, "label", "summary")
-        for outcome in page.get("system", {}).get("outcomes", [])
+        for outcome in system.get("outcomes", [])
         if texts(outcome, "label", "summary")
     })
     return entry
