@@ -34,7 +34,7 @@
     },
     "disableDynamicToken": {
       "label": "Wyłącz token dynamiczny",
-      "hint": "Zapobiega zastępowaniu tokenu tego aktora dynamicznym tokenem Ember. Użyj tej opcji w przypadku własnych tokenów statycznych, żetonów lub dynamicznych pierścieni tokenów Foundry."
+      "hint": "Zapobiega zastępowaniu tokenu tego aktora tokenem dynamicznym Ember. Użyj tej opcji w przypadku własnych tokenów statycznych, tokenów POG lub dynamicznego pierścienia tokenów Foundry."
     },
     "character": {
       "ancestry": {
@@ -90,6 +90,16 @@
     "PORTRAIT": "Portret",
     "TOKEN": "Token"
   }
+},
+"EMBER.Legend": "Ember",
+"EMBER.TOKEN_EQUIPMENT": {
+  "FIELDS": {
+    "tokenPart": {
+      "label": "Element tokenu dynamicznego",
+      "hint": "Element tokenu dynamicznego przedstawiający ten przedmiot, gdy nosi go aktor z włączoną synchronizacją ekwipunku."
+    }
+  },
+  "DefaultPart": "Domyślny ({part})"
 },
 "EMBER.ADVENTURE": {
   "WARNINGS": {
@@ -221,7 +231,7 @@
   "InteractionToggle": "Interakcja z obiektami",
   "HexHUD": "Przełącz HUD heksu",
   "SpawnsToggle": "Wizualizacja obszarów pojawiania się",
-  "Teleport": "Teleport Tokena",
+  "Teleport": "Teleportuj token",
   "VistaConfig": "Konfiguracja Perspektywy",
   "VistaComposition": "Zmiana kompozycji"
 },
@@ -237,6 +247,10 @@
     "material": {
       "label": "Materiał",
       "hint": "Materiał nawierzchni określa brzmienie kroków na niej."
+    },
+    "materialPriority": {
+      "label": "Priorytet materiału",
+      "hint": "Gdy regiony z materiałami nakładają się na siebie, obowiązuje najwyższy priorytet. Zwiększaj go tylko w małym regionie z dodatkowym detalem, który leży na większym regionie bazowym."
     },
     "materialVolume": {
       "label": "Materiał wypełnia region",
@@ -302,6 +316,19 @@
     "environment": {
       "label": "Motyw otoczenia",
       "hint": "Domyślne odgłosy otoczenia odtwarzane podczas wyświetlania tej sceny, gdy działa tło dźwiękowe Ember."
+    }
+  }
+},
+"EMBER.WALL": {
+  "Legend": "Crucible",
+  "FIELDS": {
+    "pick": {
+      "label": "ST otwarcia zamka",
+      "hint": "Stopień trudności testu Skradania się przy otwieraniu zamka tych drzwi w Crucible, gdy drzwi są zamknięte na klucz."
+    },
+    "force": {
+      "label": "ST wyważenia drzwi",
+      "hint": "Stopień trudności testu Atletyki przy wyważaniu tych drzwi w Crucible, gdy drzwi są zamknięte na klucz."
     }
   }
 },

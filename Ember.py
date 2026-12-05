@@ -2,6 +2,7 @@ import json
 import os
 import pathlib
 import shutil
+from tempfile import TemporaryDirectory
 
 import plyvel
 
@@ -206,7 +207,7 @@ def prepare_local_ember_source(
         shutil.rmtree(results_folder)
 
     results_folder.mkdir(parents=True, exist_ok=True)
-    OUTPUT_COMPENDIUM_FOLDER.mkdir(parents=True, exist_ok=True)
+    (results_folder / "compendium").mkdir(parents=True, exist_ok=True)
 
     shutil.copy2(source_lang_file, results_folder / "en.json")
     print(f"Skopiowano plik językowy: {source_lang_file} -> {results_folder / 'en.json'}")
@@ -245,22 +246,23 @@ def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
         output_folder = os.path.join(leveldb_path, sub_folder).replace('\\', '/')
         os.makedirs(output_json_path, exist_ok=True)
 
-        db = None
         try:
-            db = plyvel.DB(output_folder, create_if_missing=False)
             data = []
+            with TemporaryDirectory(prefix="ember-leveldb-") as temp_folder:
+                snapshot = pathlib.Path(temp_folder) / sub_folder
+                shutil.copytree(output_folder, snapshot, ignore=shutil.ignore_patterns("LOCK"))
+                with plyvel.DB(str(snapshot), create_if_missing=False) as db:
+                    for key, value in db:
+                        try:
+                            value_str = value.decode('utf-8', errors='ignore')
+                            try:
+                                value_data = json.loads(value_str)
+                            except json.JSONDecodeError:
+                                value_data = {"name": value_str}
 
-            for key, value in db:
-                try:
-                    value_str = value.decode('utf-8', errors='ignore')
-                    try:
-                        value_data = json.loads(value_str)
-                    except json.JSONDecodeError:
-                        value_data = {"name": value_str}
-
-                    data.append(value_data)
-                except Exception as e:
-                    print(f"Błąd dekodowania dla klucza {key}: {e}")
+                            data.append(value_data)
+                        except Exception as e:
+                            print(f"Błąd dekodowania dla klucza {key}: {e}")
 
             with open(output_file, 'w', encoding='utf-8') as json_file:
                 json.dump(data, json_file, ensure_ascii=False, indent=4)
@@ -269,9 +271,6 @@ def read_leveldb_to_json(leveldb_path: str, output_json_path: str) -> None:
 
         except Exception as e:
             raise RuntimeError(f"Wystąpił błąd read_leveldb_to_json dla {output_folder}: {e}") from e
-        finally:
-            if db is not None:
-                db.close()
 
 
 def sort_entries(input_dict):

@@ -4,7 +4,7 @@
   "description": "Polskie tłumaczenie Ember dla systemu Crucible",
   "version": "vDev",
   "compatibility": {
-    "minimum": "14.370",
+    "minimum": "14.371",
     "verified": "14.371",
     "maximum": "14"
   },
@@ -20,8 +20,8 @@
         "id": "crucible",
         "type": "system",
         "compatibility": {
-          "minimum": "0.11.3",
-          "verified": "0.11.3"
+          "minimum": "0.12.0",
+          "verified": "0.12.0"
         }
       }
     ],
@@ -30,8 +30,8 @@
         "id": "ember",
         "type": "module",
         "compatibility": {
-          "minimum": "0.6.4",
-          "verified": "0.6.4"
+          "minimum": "0.6.5",
+          "verified": "0.6.5"
         }
       },
       {

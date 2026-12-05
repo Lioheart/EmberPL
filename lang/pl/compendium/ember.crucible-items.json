@@ -22,6 +22,25 @@
             "description": {
                 "public": "<p>Stwardniałe poroże V'mara. Nasycono je magiczną energią, która chroni je przed fizycznymi uszkodzeniami.</p>"
             }
+        },
+        "Suarrok Eye": {
+            "name": "Oko suarroka",
+            "description": {
+                "public": "<p>Jedyne oko groźnego suarroka.</p>",
+                "private": "<p>Oko młodego suarroka zapewnia <strong>niewielkie</strong> zaklinanie, a oko dorosłego <strong>wybitne</strong>.</p>"
+            }
+        },
+        "Suarrok Plumage": {
+            "name": "Upierzenie suarroka",
+            "description": {
+                "public": "<p>Gęste, sztywne pióra suarroka. Są zaskakująco wytrzymałe jak na swoją wagę.</p>"
+            }
+        },
+        "Vile Dragon Molt": {
+            "name": "Wylinka plugawego smoka",
+            "description": {
+                "public": "<p>Duży płat bladej, łuskowatej skóry wycięty z wylinki plugawego smoka. Giętka i wyjątkowo wytrzymała skóra to rzadki materiał na zbroje i inne części wyposażenia noszone na ciele.</p>"
+            }
         }
     },
     "mapping": {

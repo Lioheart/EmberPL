@@ -50,7 +50,7 @@
             "actions": {
                 "abyssalRemains": {
                     "name": "Szczątki z Otchłani",
-                    "description": "<p>Po śmierci @ref[actor.name]{stworzenie} rozpływa się w kałużę stopionego cienia, rozprzestrzeniającą się w promieniu 4 stóp od miejsca, w którym się znajdowało. Pozostałości te utrzymują się w tym miejscu przez miesiąc lub do momentu ich usunięcia.</p><p>Każda istota znajdująca się w tym obszarze lub wchodząca do niego w kolejnej turze musi wytrzymać atak na swój <strong>Refleks</strong> lub odnieść obrażenia od <strong>Zepsucia</strong>, które dodatkowo dotkną ją Przeklętym Wzrokiem.</p><p>Pod wpływem Przeklętego wzroku nie są w stanie dostrzec źródeł słabego światła, a źródła jasnego światła wydają się im słabe.</p><p><strong>Uwagi z testów</strong>: Przeklęty wzrok nie jest jeszcze zautomatyzowany, ale zostanie to zrobione wkrótce po ustabilizowaniu się wersji 14 Foundry VTT.</p>",
+                    "description": "<p>Po śmierci @ref[actor.name]{stworzenie} rozpływa się w kałużę stopionego cienia o promieniu 4 stóp wokół miejsca, w którym zginęło. Kałuża pozostaje tam przez miesiąc lub do oczyszczenia.</p><p>Każda istota znajdująca się w tym obszarze lub wkraczająca do niego w kolejnej turze musi odeprzeć atak przeciwko @Rule[defense.reflex]{Refleksowi}. W przeciwnym razie otrzymuje @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.corruption]{Zepsucia} i zostaje dotknięta Przeklętym Wzrokiem.</p><p>Istota dotknięta Przeklętym Wzrokiem nie widzi źródeł słabego światła, a źródła jasnego światła postrzega jako słabe.</p><p><strong>Uwagi z testów</strong>. Przeklęty Wzrok ma zostać zautomatyzowany jakiś czas po ukazaniu się stabilnej wersji 14 Foundry VTT.</p>",
                     "condition": "Natychmiast po śmierci",
                     "effects": [
                         {
@@ -194,7 +194,7 @@
             "actions": {
                 "oozeElectrifiedPseudopod": {
                     "name": "Zelektryfikowana nibynóżka",
-                    "description": "<p>Uderzenie przeciwko <strong>Wytrwałości</strong>. Wyładowanie przeskakuje między maksymalnie trzema celami znajdującymi się w odległości do 3 stóp od siebie. Ten <strong>osłabiony</strong> atak zadaje <strong>elektryczne</strong> obrażenia <strong>Morale</strong>.</p><p>Przy trafieniu krytycznym cel otrzymuje stan <strong>Porażony</strong> na 2 tury.</p>"
+                    "description": "<p>@Rule[action.strike] przeciwko @Rule[defense.fortitude]{Wytrwałości} przeskakuje między maksymalnie trzema celami znajdującymi się w odległości do 3 stóp od siebie. Ten @Rule[action.slight]{lekki} atak zadaje @Rule[resource.morale]{Morale} obrażenia od @Rule[damageType.electricity]{Elektryczności}.</p><p>Przy @Rule[dice.criticalSuccess]{trafieniu krytycznym} cel otrzymuje stan @Condition[shocked] na 2 tury.</p>"
                 }
             }
         },
@@ -243,7 +243,7 @@
             "actions": {
                 "frenziedClaws": {
                     "name": "Szaleńcze pazury",
-                    "description": "<p>@ref[actor.name]{Stworzenie} atakuje w szaleńczym natarciu ostrymi pazurami. Wykonuje trzy uderzenia pazurami. Jeśli którekolwiek z nich zakończy się trafieniem krytycznym, powoduje stan @Condition[bleeding].</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} rzuca się do ataku, wykonując pazurami trzy @Rule[action.slight]{lekkie} @Rule[action.strike]{uderzenia}. Jeśli którekolwiek zakończy się @Rule[dice.criticalSuccess]{trafieniem krytycznym}, cel otrzymuje stan @Condition[bleeding].</p>",
                     "effects": [
                         {
                             "name": "Szaleńcze pazury"
@@ -270,7 +270,7 @@
             "actions": {
                 "graspingForm": {
                     "name": "Chwytna forma",
-                    "description": "<p>Stworzenie chwyta wszystkie pobliskie istoty niezliczoną ilością macków, których dotyk wypełnia cię straszliwą rozpaczą, zadając <strong>Zimne</strong> obrażenia <strong>Morale</strong>. Każdy cel musi wykonać rzut na <strong>Refleks</strong>, aby wyrwać się z uścisku, albo zostanie @Condition[restrained]] (ucieczka: 4 akcje lub [[/skillCheck athletics 17]]). </p><p>Jeśli stworzenie porusza się, mając w ten sposób unieruchomione cele, cele te również zostają przesunięte tak, aby pozostały w odległości do 15 stóp od stworzenia.</p>",
+                    "description": "<p>Stworzenie chwyta wszystkie pobliskie istoty kłębowiskiem macek. Ich dotyk budzi przeraźliwą rozpacz i zadaje @Rule[resource.morale]{Morale} @Rule[action.slight]{lekkie} obrażenia od @Rule[damageType.cold]{Zimna}. Każdy cel musi wymknąć się mackom dzięki @Rule[defense.reflex]{Refleksowi} albo otrzyma stan @Condition[restrained]. Uwolnienie kosztuje 4 akcje lub wymaga zdania testu [[/skillCheck athletics 17]].</p><p>Gdy stworzenie się przemieszcza, schwytane w ten sposób cele także się przemieszczają, by pozostać w odległości do 15 stóp od niego.</p>",
                     "effects": [
                         {
                             "name": "Chwytna forma"
@@ -434,7 +434,7 @@
         },
         "Sight Without": {
             "name": "Widzenie bez oczu",
-            "description": "<p>@ref[actor.name]{Stworzenie} nie ma oczu, uszu ani ust. Nie podlega stanom @Condition[blinded], @Condition[silenced] ani @Condition[deafened]. Ma ślepowidzenie w zasięgu 60 stóp. Może porozumiewać się telepatycznie z pojedynczymi istotami albo ze wszystkimi istotami w promieniu 120 stóp.</p>"
+            "description": "<p>@ref[actor.name]{Stworzenie} postrzega otoczenie i porozumiewa się bez udziału wzroku, słuchu czy głosu. Nie podlega stanom @Condition[blinded], @Condition[silenced] ani @Condition[deafened]. Ma ślepowidzenie w zasięgu 60 stóp. Może porozumiewać się telepatycznie z pojedynczą istotą albo ze wszystkimi istotami w promieniu 120 stóp.</p>"
         },
         "Sitherian": {
             "name": "Sitherian",
@@ -450,7 +450,7 @@
         },
         "Suarrok": {
             "name": "Suarrok",
-            "description": "<p>Potworne, skrzydlate drapieżniki, które gniazdują na wysokich, skalistych urwiskach. Suarroki to niezwykle dziwne stworzenia, obdarzone pojedynczym okiem, piórami, skrzydłami podobnymi do nietoperzych, dwoma ogonami oraz długim, kłutym dziobem. Pomimo swojej dziwnej postaci są zaskakująco zwinne, a ich oczy posiadają znaczną moc magiczną, pozwalającą im wyrządzać krzywdę innym stworzeniom samym tylko spojrzeniem.</p>"
+            "description": "<p>Suarroki to potworne skrzydlate drapieżniki, które gnieżdżą się wysoko, wśród skalnych turni. Mają niezwykły wygląd. Każdy ma jedno oko, pióra, skrzydła nietoperza, dwa ogony i długi, ostro zakończony dziób. Mimo osobliwej budowy poruszają się z zaskakującą zwinnością. W ich oczach tkwi potężna magia, dzięki której potrafią skrzywdzić istotę samym spojrzeniem.</p>"
         },
         "Subterranean Vine": {
             "name": "Podziemna winorośl",
@@ -474,7 +474,7 @@
             "actions": {
                 "swallowedScreams": {
                     "name": "Pochłonięte krzyki",
-                    "description": "<p>@ref[actor.name]{Stworzenie} wykonuje atak <strong>Występów</strong> na <strong>Wolę</strong> pojedynczego celu znajdującego się w promieniu 30 stóp; jeśli cel nie oprze się atakowi, zostaje objęty stanem @Condition[silenced] na 1 minutę.</p>",
+                    "description": "<p>@ref[actor.name]{Stworzenie} wykonuje atak <strong>Oszustwem</strong> przeciwko <strong>Woli</strong> jednego celu w promieniu 30 stóp. Jeśli cel nie oprze się atakowi, otrzymuje stan @Condition[silenced] na 1 minutę.</p>",
                     "effects": [
                         {
                             "name": "Pochłonięte krzyki"
@@ -534,6 +534,21 @@
         "V'mar": {
             "name": "V'mar",
             "description": "<p>Wieczna klątwa odmieniła ciała V'marów na stałe i skazała ich na niemal nieustanny gniew oraz ból. Rozdarci między rozumem istot humanoidalnych a drapieżnymi instynktami, trzymają się z dala od cywilizacji, próbując oprzeć się niepohamowanej żądzy krwi. Gdy spotkają zwykłych śmiertelników, śledzą ich z góry, a następnie atakują w brutalnym szale.</p>"
+        },
+        "Abyssal Echo": {
+            "name": "Echo Otchłani",
+            "description": "<p>Echa Otchłani to potwory czystego zła, istoty przepełnione wypaczoną nienawiścią, pochodzące spoza świata Ember. Dysponują one okrutną, prymitywną inteligencją, która pozwala im tropić i polować na naturalne stworzenia zamieszkujące Ember, zasadzając się na nie w ciemnościach i rozrywając je na strzępy.</p>"
+        },
+        "Fatal Contingency": {
+            "name": "Śmiertelne zabezpieczenie",
+            "description": "<p>@ref[actor.name]{Stworzenie} ma za zębami alchemiczną kapsułkę z żrącą trucizną. Gdy otrzymuje stan @Condition[dead] lub @Condition[broken], przegryza kapsułkę. Żrąca substancja niszczy mu jamę ustną i gardło. Stworzenie ginie i nie da się go przesłuchać.</p><p>Jeśli w chwili upadku stworzenie znajduje się w stanie @Condition[stunned], @Condition[paralyzed], @Condition[restrained] lub @Condition[incapacitated], nie może przegryźć kapsułki. Można ją wtedy wyjąć, zanim stworzenie dojdzie do siebie.</p>",
+            "actions": {
+                "fatalContingency": {
+                    "name": "Śmiertelne zabezpieczenie",
+                    "condition": "Stworzenie otrzymuje stan Martwy.",
+                    "description": "<p>Z ust istoty typu @ref[actor.name]{stworzenie} zaczyna sączyć się piana. Słychać syk i czuć gryzący odór, gdy kwas błyskawicznie wypala jamę ustną i gardło.</p>"
+                }
+            }
         }
     },
     "mapping": {
