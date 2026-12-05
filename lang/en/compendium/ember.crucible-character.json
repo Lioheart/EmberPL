@@ -115,7 +115,7 @@
                 },
                 "Boundless": {
                     "name": "Boundless",
-                    "description": "<p>You can fly and cannot be afflicted by the @Condition[slowed], @Condition[prone], @Condition[restrained], @Condition[staggered], @Condition[stunned], or @Condition[paralyzed] conditions for 6 Rounds. While Boundless is active, all spells you cast with the <strong>Storm</strong> rune are <strong>Empowered</strong>.</p>",
+                    "description": "<p>You can fly and cannot be afflicted by the @Condition[slowed], @Condition[prone], @Condition[restrained], @Condition[staggered], @Condition[stunned], or @Condition[paralyzed] conditions for 6 Rounds. While Boundless is active, all spells you cast with the <strong>Storm</strong> rune are @Rule[action.massive].</p>",
                     "effects": [
                         {
                             "name": "Boundless"
@@ -185,7 +185,7 @@
                 },
                 "Graviturgic Crush": {
                     "name": "Graviturgic Crush",
-                    "description": "<p>You create a gravitational vortex that attacks the <strong>Fortitude</strong> of all creatures within. Those who do not resist are pulled to the center, take <strong>Empowered</strong> <strong>Bludgeoning</strong> damage, and become @Condition[staggered]. This action scales with your highest ability of <strong>Strength</strong>, <strong>Toughness</strong>, or <strong>Intellect</strong>.</p>",
+                    "description": "<p>You create a gravitational vortex that attacks the @Rule[defense.fortitude] of all creatures within. Those who do not resist are pulled to the center, take @Rule[action.massive] @Rule[damageType.bludgeoning] damage, and become @Condition[staggered]. This action scales with your highest ability of @Rule[ability.strength], @Rule[ability.toughness], or @Rule[ability.intellect].</p>",
                     "effects": [
                         {
                             "name": "Graviturgic Crush"
@@ -424,7 +424,7 @@
                 },
                 "Tyraphic Crusade": {
                     "name": "Tyraphic Crusade",
-                    "description": "<p>You leap into the sky, landing at a point you can see within 120 feet. All creatures within the area of a 10-foot Blast face an <strong>Empowered</strong> attack against their <strong>Reflex</strong> dealing <strong>Radiant</strong> damage. You gain <strong>+1 Action</strong> for each target that suffers damage. Damaged targets that were already @Condition[exposed] become @Condition[stunned] for 1 round. This action scales with your highest ability of <strong>Strength</strong>, <strong>Toughness</strong>, or <strong>Dexterity</strong>.</p>"
+                    "description": "<p>You leap into the sky, landing at a point you can see within 120 feet. All creatures within the area of a 10-foot Blast face an @Rule[action.massive] attack against their @Rule[defense.reflex] dealing @Rule[damageType.radiant] damage. You gain @Rule[resource.action]{+1 Action} for each target that suffers damage. Damaged targets that were already @Condition[exposed] become @Condition[stunned] for 1 round. This action scales with your highest ability of @Rule[ability.strength], @Rule[ability.toughness], or @Rule[ability.dexterity].</p>"
                 }
             }
         },
@@ -435,11 +435,11 @@
                 "Restorative Redirection": {
                     "name": "Restorative Redirection",
                     "condition": "You resist an incoming Spell.",
-                    "description": "<p>When you resist an incoming <strong>Spell</strong>, you redirect a portion of the resisted spell's energy toward an ally you can see within 30 feet, providing them with <strong>Weakened</strong> restoration to whichever resource was targeted by the original spell. This action scales with your highest ability of <strong>Wisdom</strong>, <strong>Presence</strong>, or <strong>Intellect</strong>.</p>"
+                    "description": "<p>When you resist an incoming <strong>Spell</strong>, you redirect a portion of the resisted spell's energy toward an ally you can see within 30 feet, providing them with @Rule[action.slight] restoration to whichever resource was targeted by the original spell. This action scales with your highest ability of @Rule[ability.wisdom], @Rule[ability.presence], or @Rule[ability.intellect].</p>"
                 },
                 "Restoration of the Deep": {
                     "name": "Restoration of the Deep",
-                    "description": "<p>You unleash a surge of cleansing waters in a 30-foot ray that is 20 feet wide. Allies in the area receive <strong>Empowered</strong> restoration to their <strong>Health</strong> and are immediately cleansed of any effects which deal damage over time. This action scales with your highest ability of <strong>Wisdom</strong>, <strong>Presence</strong>, or <strong>Intellect</strong>.</p>"
+                    "description": "<p>You unleash a surge of cleansing waters in a 30-foot ray that is 20 feet wide. Allies in the area receive @Rule[action.massive] restoration to their @Rule[resource.health] and are immediately cleansed of any effects which deal damage over time. This action scales with your highest ability of @Rule[ability.wisdom], @Rule[ability.presence], or @Rule[ability.intellect].</p>"
                 }
             }
         },
@@ -512,7 +512,7 @@
                 },
                 "Pandemonium": {
                     "name": "Pandemonium",
-                    "description": "<p>Bewildering spirits assail all enemies within the area, attacking their <strong>Willpower</strong> and inflicting <strong>Empowered </strong>Psychic damage to <strong>Morale</strong> and the @Condition[confused] condition. This action scales with your highest ability of <strong>Wisdom</strong>, <strong>Presence</strong>, or <strong>Intellect</strong>.</p>",
+                    "description": "<p>Bewildering spirits assail all enemies within the area, attacking their @Rule[defense.willpower] and inflicting @Rule[action.massive] @Rule[damageType.psychic] damage to @Rule[resource.morale] and the @Condition[confused] condition. This action scales with your highest ability of @Rule[ability.wisdom], @Rule[ability.presence], or @Rule[ability.intellect].</p>",
                     "effects": [
                         {
                             "name": "Pandemonium"
@@ -586,7 +586,7 @@
                 "Furnace Blast": {
                     "name": "Furnace Blast",
                     "condition": "You are critically hit by a Strike or Spell.",
-                    "description": "<p>When you are critically hit by a Strike or Spell, you burst forth with the intensity of Ragen's fire, making a <strong>Weakened</strong> attack against the <strong>Fortitude</strong> of all creatures within 3 feet which deals <strong>Fire</strong> damage and causes the @Condition[disoriented] condition. Like bellows stoking a flame, any damaged target that is @Condition[burning] suffers its full remaining damage-over-time immediately and is no longer @Condition[burning]. This action scales with your highest ability of <strong>Strength</strong>, <strong>Toughness</strong>, or <strong>Dexterity</strong>.</p>",
+                    "description": "<p>When you are critically hit by a Strike or Spell, you burst forth with the intensity of Ragen's fire, making a @Rule[action.slight] attack against the @Rule[defense.fortitude] of all creatures within 3 feet which deals @Rule[damageType.fire] damage and causes the @Condition[disoriented] condition. Like bellows stoking a flame, any damaged target that is @Condition[burning] suffers its full remaining damage-over-time immediately and is no longer @Condition[burning]. This action scales with your highest ability of @Rule[ability.strength], @Rule[ability.toughness], or @Rule[ability.dexterity].</p>",
                     "effects": [
                         {
                             "name": "Furnace Blast"

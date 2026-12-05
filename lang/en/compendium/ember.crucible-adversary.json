@@ -9,12 +9,12 @@
         "Elemental": "Elemental",
         "Archetypes": "Archetypes",
         "Constructs": "Constructs",
+        "Humanoids": "Humanoids",
         "Beast": "Beast",
         "Elementals": "Elementals",
         "Fiend": "Fiend",
         "Humanoid": "Humanoid",
         "Dragon": "Dragon",
-        "Humanoids": "Humanoids",
         "Taxonomies": "Taxonomies",
         "Monstrosity": "Monstrosity",
         "Monstrosities": "Monstrosities",
@@ -29,6 +29,10 @@
         "Aburyx": {
             "name": "Aburyx",
             "description": "<p>Aburyx are sometimes described as soldiers of flame and light, and can be found in several historical and mythical texts across Ember. From the work of scholars on these creatures, it is believed that their role (whether actual or metaphorical) is primarily as ground troops in larger battles on Luxarum, but descriptions of them as aides and messengers suggest that they have some way of elevating themselves in status by distinguishing themselves on and off the battlefield.</p>"
+        },
+        "Abyssal Echo": {
+            "name": "Abyssal Echo",
+            "description": "<p>Abyssal Echoes are monsters of pure evil, beings of twisted hatred from beyond the world of Ember. They possess a cruel basic intelligence that enables them to seek out and hunt natural creatures of Ember, ambushing them in the darkness and tearing them apart.</p>"
         },
         "Abyssal Harbinger": {
             "name": "Abyssal Harbinger",
@@ -51,7 +55,7 @@
                 "Abyssal Remains": {
                     "name": "Abyssal Remains",
                     "condition": "Immediately upon death",
-                    "description": "<p>Upon death, the @ref[actor.name]{creature} spreads into a melted pool of shadow spreading in a 4 foot radius from its position. This residue remains in place for one month or unless otherwise cleansed.</p><p>Any creature within the area or who enters it upon a subsequent turn must withstand an attack against their <strong>Reflex</strong> defense or suffer <strong>Corruption</strong> damage which also afflicts them with Cursed Vision.</p><p>While affected by Cursed Vision, they cannot perceive sources of dim light and sources of bright light appear dim.</p><p><strong>Playtest Notes</strong>: Cursed Vision is not yet automated, but will be some time after Foundry VTT version 14 becomes stable.</p>",
+                    "description": "<p>Upon death, the @ref[actor.name]{creature} spreads into a melted pool of shadow spreading in a 4 foot radius from its position. This residue remains in place for one month or unless otherwise cleansed.</p><p>Any creature within the area or who enters it upon a subsequent turn must withstand an attack against their @Rule[defense.reflex] defense or suffer @Rule[action.slight] @Rule[damageType.corruption] damage which also afflicts them with Cursed Vision.</p><p>While affected by Cursed Vision, they cannot perceive sources of dim light and sources of bright light appear dim.</p><p><strong>Playtest Notes</strong>: Cursed Vision is not yet automated, but will be some time after Foundry VTT version 14 becomes stable.</p>",
                     "effects": [
                         {
                             "name": "Cursed Vision"
@@ -192,17 +196,13 @@
             "name": "Crystallath",
             "description": "<p>Towering crystalline elementals of dark stone threaded with veins of living gem: intelligent, patient, and rare. A Crystallath has no true anatomy, only mineral, and the magical energy held in its facets blunts incoming spells. It bends earth and gravity to hurl stone, hold foes, and crush them from afar.</p>"
         },
-        "Echo": {
-            "name": "Echo",
-            "description": "<p>Abyssal Echoes are monsters of pure evil, beings of twisted hatred from beyond the world of Ember. They possess a cruel basic intelligence that enables them to seek out and hunt natural creatures of Ember, ambushing them in the darkness and tearing them apart.</p>"
-        },
         "Electrified Pseudopod": {
             "name": "Electrified Pseudopod",
             "description": "<p>This @ref[actor.name]{ooze} courses with currents of electricity which it can emanate in a violent blast of electrical force.</p>",
             "actions": {
                 "Electrified Pseudopod": {
                     "name": "Electrified Pseudopod",
-                    "description": "<p>A Strike which targets <strong>Fortitude</strong> and arcs between up to three targets that are within 3 feet of each other. This <strong>Weakened</strong> attack deals <strong>Electricity</strong> damage to <strong>Morale</strong>.</p><p>On a Critical Hit it inflicts the <strong>Shocked</strong> condition for 2 Turns.</p>",
+                    "description": "<p>A @Rule[action.strike] which targets @Rule[defense.fortitude] and arcs between up to three targets that are within 3 feet of each other. This @Rule[action.slight] attack deals @Rule[damageType.electricity] damage to @Rule[resource.morale].</p><p>On a @Rule[dice.criticalSuccess] it inflicts the @Condition[shocked] condition for 2 Turns.</p>",
                     "effects": [
                         {
                             "name": "Electrified Pseudopod"
@@ -265,13 +265,24 @@
                 }
             }
         },
+        "Fatal Contingency": {
+            "name": "Fatal Contingency",
+            "description": "<p>The @ref[actor.name]{creature} carries an alchemical capsule of corrosive poison lodged behind its teeth. When it becomes @Condition[dead] or @Condition[broken], it bites down on the capsule, and the corrosive destroys its mouth and throat, killing it and leaving nothing to question.</p><p>If the creature falls while @Condition[stunned], @Condition[paralyzed], @Condition[restrained], or @Condition[incapacitated], it cannot bite down, and the capsule can be pried free before it recovers.</p>",
+            "actions": {
+                "Fatal Contingency": {
+                    "name": "Fatal Contingency",
+                    "condition": "The creature becomes Dead.",
+                    "description": "<p>The @ref[actor.name]{creature}'s mouth begins to foam and hiss, emitting a noxious smell as acid rapidly corrodes its mouth and throat.</p>"
+                }
+            }
+        },
         "Frenzied Claws": {
             "name": "Frenzied Claws",
             "description": "<p>The @ref[actor.name]{creature} attacks rapidly with its claws, dealing multiple raking blows against a single target.</p>",
             "actions": {
                 "Frenzied Claws": {
                     "name": "Frenzied Claws",
-                    "description": "<p>The @ref[actor.name]{creature} attacks in a frenzied flurry of sharp claws. It performs three Strikes with its claws. If any results in a Critical Success, it inflicts the @Condition[bleeding] condition.</p>",
+                    "description": "<p>The @ref[actor.name]{creature} attacks in a frenzied flurry of sharp claws. It performs three @Rule[action.slight] @Rule[action.strike]{Strikes} with its claws. If any results in a @Rule[dice.criticalSuccess], it inflicts the @Condition[bleeding] condition.</p>",
                     "effects": [
                         {
                             "name": "Frenzied Claws"
@@ -298,7 +309,7 @@
             "actions": {
                 "Grasping Form": {
                     "name": "Grasping Form",
-                    "description": "<p>The creature grasps all nearby creatures with a myriad mass of tendrils whose touch fills you with dreadful despair dealing <strong>Cold</strong> damage to <strong>Morale</strong>. Each target must use <strong>Reflex</strong> to elude their grasp or become @Condition[restrained]] (escape 4 Action or [[/skillCheck athletics 17]]).</p><p>If the creature moves while it has targets grappled in this way, those targets are also moved to remain within 15 feet of the creature.</p>",
+                    "description": "<p>The creature grasps all nearby creatures with a myriad mass of tendrils whose touch fills you with dreadful despair dealing @Rule[action.slight] @Rule[damageType.cold] damage to @Rule[resource.morale]. Each target must use @Rule[defense.reflex] to elude their grasp or become @Condition[restrained] (escape 4 Action or [[/skillCheck athletics 17]]).</p><p>If the creature moves while it has targets grappled in this way, those targets are also moved to remain within 15 feet of the creature.</p>",
                     "effects": [
                         {
                             "name": "Grasping Form"
@@ -486,7 +497,7 @@
         },
         "Sight Without": {
             "name": "Sight Without",
-            "description": "<p>The @ref[actor.name]{creature} has no eyes, ears, or mouth. It cannot be @Condition[blinded], @Condition[silenced], or @Condition[deafened]. It has 60ft of blindsight and can speak telepathically to any one or all creatures within 120 feet of it.</p>"
+            "description": "<p>The @ref[actor.name]{creature} perceives and communicates without relying on sight, hearing, or voice. It cannot be @Condition[blinded], @Condition[silenced], or @Condition[deafened]. It has 60ft of blindsight and can speak telepathically to any one or all creatures within 120 feet of it.</p>"
         },
         "Sitherian": {
             "name": "Sitherian",
@@ -502,7 +513,7 @@
         },
         "Suarrok": {
             "name": "Suarrok",
-            "description": "<p>Monstrous winged predators that nest in high, rocky crags. Suarrok are exceeding strange creatures, with singular eye, feathers, bat-like wings, two tails, and a long, piercing beak. They are surprisingly agile despite their strange form, and their eyes possess considerable magical power, capable of harming creatures through simple stares alone.</p>"
+            "description": "<p>Monstrous winged predators that nest in high, rocky crags. Suarrok are exceedingly strange creatures, with a singular eye, feathers, bat-like wings, two tails, and a long, piercing beak. They are surprisingly agile despite their strange form, and their eyes possess considerable magical power, capable of harming creatures through simple stares alone.</p>"
         },
         "Subterranean Vine": {
             "name": "Subterranean Vine",
@@ -526,7 +537,7 @@
             "actions": {
                 "Swallowed Screams": {
                     "name": "Swallowed Screams",
-                    "description": "<p>The @ref[actor.name]{creature} makes a <strong>Performance</strong> attack against the <strong>Willpower</strong> of a single target within 30 feet, unless the attack is resisted the target becomes @Condition[silenced] for 1 minute.</p>",
+                    "description": "<p>The @ref[actor.name]{creature} makes a <strong>Deception</strong> attack against the <strong>Willpower</strong> of a single target within 30 feet, unless the attack is resisted the target becomes @Condition[silenced] for 1 minute.</p>",
                     "effects": [
                         {
                             "name": "Swallowed Screams"
@@ -568,7 +579,7 @@
         "description": "system.description",
         "effects": {
             "path": "effects",
-            "converter": "itemEffectsConverter"
+            "converter": "embeddedEffectsConverter"
         },
         "actions": {
             "path": "system.actions",

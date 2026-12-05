@@ -15,7 +15,6 @@
 
 "TYPES.RegionBehavior.ember.trapTrigger": "Trap Trigger",
 "TYPES.RegionBehavior.ember.areaEffect": "Area Effect",
-"TYPES.RegionBehavior.ember.footstepSurface": "Footstep Surface",
 "TYPES.RegionBehavior.ember.suppressEnvironmentFilter": "Suppress Environment Filter",
 
 "TABLE.ACTIONS.Draw": "Result",
@@ -94,6 +93,17 @@
     "PORTRAIT": "Portrait",
     "TOKEN": "Token"
   }
+},
+
+"EMBER.Legend": "Ember",
+"EMBER.TOKEN_EQUIPMENT": {
+  "FIELDS": {
+    "tokenPart": {
+      "label": "Dynamic Token Part",
+      "hint": "The dynamic token part which depicts this item when equipped by an actor with equipment sync enabled."
+    }
+  },
+  "DefaultPart": "Default ({part})"
 },
 
 "EMBER.ADVENTURE": {
@@ -251,6 +261,10 @@
       "label": "Material",
       "hint": "What this surface is made of, which determines how footfalls on it sound."
     },
+    "materialPriority": {
+      "label": "Material Priority",
+      "hint": "Where material Regions overlap, the highest priority wins. Raise it only on a small accent Region placed over a larger base Region."
+    },
     "materialVolume": {
       "label": "Material Fills Volume",
       "hint": "The material fills the Region's whole elevation range, like a body of water, rather than lying only on its surfaces."
@@ -319,6 +333,19 @@
     "environment": {
       "label": "Environment Theme",
       "hint": "The Ember environment theme which plays by default while this Scene is viewed and the Ember Soundscape is playing."
+    }
+  }
+},
+"EMBER.WALL": {
+  "Legend": "Crucible",
+  "FIELDS": {
+    "pick": {
+      "label": "Door Pick DC",
+      "hint": "The DC for a Stealth skill check to pick this door's lock in Crucible, if locked."
+    },
+    "force": {
+      "label": "Door Force DC",
+      "hint": "The DC for an Athletics skill check to force this door open in Crucible, if locked."
     }
   }
 },

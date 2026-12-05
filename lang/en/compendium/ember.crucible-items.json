@@ -17,10 +17,29 @@
                 "public": "<p>A rough hide of thick, interlocking scales, pale white-green and tough as boiled leather. Prized by armorers as a material for scaled armor.</p>"
             }
         },
+        "Suarrok Eye": {
+            "name": "Suarrok Eye",
+            "description": {
+                "public": "<p>The singular eye of a formidable Suarrok.</p>",
+                "private": "<p>The eye obtained from a Juvenile Suarrok has a <strong>Minor</strong> enchantment, while the eye obtained from an Adult Suarrok provides a <strong>Superior</strong> enchantment.</p>"
+            }
+        },
+        "Suarrok Plumage": {
+            "name": "Suarrok Plumage",
+            "description": {
+                "public": "<p>The thickly bristled plumage of a suarrok, surprisingly durable for its weight.</p>"
+            }
+        },
         "V'mar Antlers": {
             "name": "V'mar Antlers",
             "description": {
                 "public": "<p>The hardened antlers of a V'mar, infused with magical energy that makes them resistant to physical harm.</p>"
+            }
+        },
+        "Vile Dragon Molt": {
+            "name": "Vile Dragon Molt",
+            "description": {
+                "public": "<p>A broad section of pale, scaled hide cut from the shed skin of a vile dragon. Supple yet remarkably tough, it is a rare material for crafting armor and other wearable equipment.</p>"
             }
         }
     },
